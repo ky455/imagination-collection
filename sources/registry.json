@@ -1,0 +1,60 @@
+{
+ "sources": [
+  {
+   "id": "sindresorhus-awesome",
+   "repo": "sindresorhus/awesome",
+   "url": "https://github.com/sindresorhus/awesome",
+   "license": "CC0（仓库徽章声明）",
+   "scope": "各主题 Awesome 清单索引，含生活类主题",
+   "absorbed": "全量链接",
+   "checked_at": "2026-12-23",
+   "adapter": "public-collection",
+   "last_run_at": "2026-12-23",
+   "cursor": null,
+   "content_hash": "465cd781335e44587d238f666800104b63d4fc8ba2395d6422974dcba421c616",
+   "consecutive_failures": 0
+  },
+  {
+   "id": "awesome-selfhosted",
+   "repo": "awesome-selfhosted/awesome-selfhosted",
+   "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+   "license": "CC-BY-SA-3.0",
+   "scope": "自托管自由软件服务",
+   "absorbed": "每分类首2条（小批）",
+   "checked_at": "2026-12-23",
+   "adapter": "public-collection",
+   "last_run_at": "2026-12-23",
+   "cursor": null,
+   "content_hash": "b089853b6b083f105da1f7433ad44c0a73493a00a2815db230b7fbc8aa9db979",
+   "consecutive_failures": 0
+  },
+  {
+   "id": "public-apis",
+   "repo": "public-apis/public-apis",
+   "url": "https://github.com/public-apis/public-apis",
+   "license": "MIT",
+   "scope": "免费 API",
+   "absorbed": "每分类首2条（小批）",
+   "checked_at": "2026-12-23",
+   "adapter": "public-collection",
+   "last_run_at": "2026-12-23",
+   "cursor": null,
+   "content_hash": "554a737678929b3b4d8138cc3e485e845a7d25f69dfa7909ef721a37b55af716",
+   "consecutive_failures": 0
+  },
+  {
+   "id": "free-for-dev",
+   "repo": "ripienaar/free-for-dev",
+   "url": "https://github.com/ripienaar/free-for-dev",
+   "license": "未找到许可证文件，仅收链接事实并标注来源",
+   "scope": "有免费档的 SaaS/PaaS/IaaS",
+   "absorbed": "每分类首2条（小批）",
+   "checked_at": "2026-12-23",
+   "adapter": "public-collection",
+   "last_run_at": "2026-12-23",
+   "cursor": null,
+   "content_hash": "ec816a54dd72e90eec67218ac7b82149a27529b574f4db5165c55df2470c35df",
+   "consecutive_failures": 0
+  }
+ ]
+}
