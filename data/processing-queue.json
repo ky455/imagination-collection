@@ -1,5 +1,5 @@
 {
- "count": 1318,
+ "count": 1477,
  "note": "Candidates for processing into the private library. Processing = dedupe, verify entry, tag, assign node.",
  "entries": [
   {
@@ -25042,6 +25042,3027 @@
     "health"
    ],
    "content_hash": "ced1f28bdaf1d1accebc575c1d1b223a9eb9b6732e17f713fbb9f5879e581fb3",
+   "in_private_library": false
+  },
+  {
+   "title": "Adobe Creative Cloud Student Plan",
+   "intro": "",
+   "entry_url": "https://www.adobe.com/education/students/creativecloud.html",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "a7570c6e8f8ba192e230e701142e95009d5841f661a9e8f4cfd92db023e3b284",
+   "in_private_library": false
+  },
+  {
+   "title": "AWS Educate",
+   "intro": "",
+   "entry_url": "https://aws.amazon.com/education/awseducate/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b7ce22e42456a30e364288c8dd386bd41e95b30cdd583c73769f031be0495bd0",
+   "in_private_library": false
+  },
+  {
+   "title": "Evernote Student Discount",
+   "intro": "",
+   "entry_url": "https://evernote.com/unidays",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b8b214d94fc70e557469fa8c98e6648446c225434d098130a16d8558674f259e",
+   "in_private_library": false
+  },
+  {
+   "title": "IBM Academic Initiative",
+   "intro": "",
+   "entry_url": "https://www.ibm.com/academic/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "88bc5052ef225388be89dd7b59ca7e44a6e8eaea6e0894f3a87c4d4e433d30bf",
+   "in_private_library": false
+  },
+  {
+   "title": "JetBrains Student License",
+   "intro": "",
+   "entry_url": "https://sales.jetbrains.com/hc/en-gb/articles/11558649766674-How-do-I-apply-for-a-free-educational-license",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b1a248516cbe6ecbe40669261b09ba5d39e8c3c284edbb03254ccfe54362dfa8",
+   "in_private_library": false
+  },
+  {
+   "title": "MATLAB Student Version",
+   "intro": "",
+   "entry_url": "https://www.mathworks.com/academia/students.html",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b5d65d2cf3a9d700764c5945d0e08ed04b811c171947342275d6726d7bfec7c0",
+   "in_private_library": false
+  },
+  {
+   "title": "Microsoft Azure for Students",
+   "intro": "",
+   "entry_url": "https://azure.microsoft.com/en-us/free/students/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "cadc87db5bdc6d2b30a62b0f965629018f818dfac1fe6e3787efc86f4801a0bb",
+   "in_private_library": false
+  },
+  {
+   "title": "Notion for Education",
+   "intro": "",
+   "entry_url": "https://www.notion.com/product/notion-for-education",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2fbb3d529773870da6292ec0e1b90d1ffee0c8fae0ff2fddf8c602a856bb5270",
+   "in_private_library": false
+  },
+  {
+   "title": "Overleaf Student Plan",
+   "intro": "",
+   "entry_url": "https://www.overleaf.com/user/subscription/plans",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "61d9aa2dcfbc5e358daffcbe16b788b1f5d2b396c708673f6a7bf9d30286011c",
+   "in_private_library": false
+  },
+  {
+   "title": "Raycast Pro Student Discount",
+   "intro": "",
+   "entry_url": "https://www.raycast.com/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "cf145f097724e22667972f3c89a4719e8c4eacab25d1fb7b5657b0b273851e9a",
+   "in_private_library": false
+  },
+  {
+   "title": "Sketch for Education",
+   "intro": "",
+   "entry_url": "https://www.sketch.com/education/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "eee63250c634921dd33f61fc6e46ff6e336ab2297c8373a9ae4140a08b020855",
+   "in_private_library": false
+  },
+  {
+   "title": "Ulysses Student Plan",
+   "intro": "",
+   "entry_url": "https://ulysses.app/students/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "01238c7d971616e7a05e9b5123191912fe9ca21469572e17ece3b53738a426cb",
+   "in_private_library": false
+  },
+  {
+   "title": "Amazon Prime for Young Adults",
+   "intro": "",
+   "entry_url": "https://www.amazon.com/Amazon-Student/b?ie=UTF8&node=668781011",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4f566ceac71498b5fd156fc1abe1402dd157a9f147d1b65e896e15a96e6f4f69",
+   "in_private_library": false
+  },
+  {
+   "title": "StudentUniverse for Prime Student Members",
+   "intro": "",
+   "entry_url": "https://www.studentbeans.com/student-discount/us/studentuniverse",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4a711bd88d3041ad4b09ce830009f88ba1eabd06381bdc134bda2701ea7c99b3",
+   "in_private_library": false
+  },
+  {
+   "title": "Disney+ Student Discount",
+   "intro": "",
+   "entry_url": "https://www.myunidays.com/US/en-US",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "bbba3c27a0fe559a4c5528aaee48c487d966341f370ef2414bf155b6d4a1ed41",
+   "in_private_library": false
+  },
+  {
+   "title": "Hulu Student Plan",
+   "intro": "",
+   "entry_url": "https://www.hulu.com/student",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7ec09297676be6081d44059bdb39e70174b84c37a3ccce37b49d24ea4d1589e1",
+   "in_private_library": false
+  },
+  {
+   "title": "Paramount+ Student Plan",
+   "intro": "",
+   "entry_url": "https://www.paramountplus.com/account/signup/edu-offer/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "1592ae9e96ebae890a410cfe869719e5ef13b201b65c41c62a7eca2c838c689f",
+   "in_private_library": false
+  },
+  {
+   "title": "Peacock Premium for Students",
+   "intro": "",
+   "entry_url": "https://www.peacocktv.com/student",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "187e682f243eb76d09e77a32dbf9905c60e2f6c76a462b0a94ef01d0aaeb298b",
+   "in_private_library": false
+  },
+  {
+   "title": "Scribd Student Discount",
+   "intro": "",
+   "entry_url": "https://www.scribd.com/student-discount",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "32d21d8e6adef89454bfc21e4e6020e233cd198597a64bb8a3f24c894ddc3f36",
+   "in_private_library": false
+  },
+  {
+   "title": "Spotify Premium Student + Hulu",
+   "intro": "",
+   "entry_url": "https://www.spotify.com/us/student/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "352959b7ab6dadca53969baac8f78372d0d32894677b1a9a7c1e03aca2af6155",
+   "in_private_library": false
+  },
+  {
+   "title": "TIDAL Student Discount",
+   "intro": "",
+   "entry_url": "https://tidal.com/plans/student",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "6c62f6d42689f5c2862618cf1094c21179cf304bf3bdc072a4daee8cb220c883",
+   "in_private_library": false
+  },
+  {
+   "title": "YouTube Premium Student Plan",
+   "intro": "",
+   "entry_url": "https://www.youtube.com/premium/student",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c54bc7d11cd0977d1bfcc005e897962e3827f279d7fc2ea18dbf5c4a3c2d3fc4",
+   "in_private_library": false
+  },
+  {
+   "title": "WNBA League Pass Student Discount",
+   "intro": "",
+   "entry_url": "https://www.wnba.com/leaguepass",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "dfc82030bf3c7e57cc71bd7a81c304ee386433db108b499ad0f2b94b1088336c",
+   "in_private_library": false
+  },
+  {
+   "title": "NBA League Pass Student Discount",
+   "intro": "",
+   "entry_url": "https://www.nba.com/watch/league-pass-stream",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "da7ce8efbd2530e5bfd92654a66524d8bb58d4dfbdfc7af34857ad01cbe0baf6",
+   "in_private_library": false
+  },
+  {
+   "title": "Max (formerly HBO Max) Student Discount",
+   "intro": "",
+   "entry_url": "https://www.max.com/student",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Entertainment (Music, Video & Streaming)",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "0b4597c2574528b8c07afa48cfef5ced1bcdb90b0ecbae501972b15d3faad24d",
+   "in_private_library": false
+  },
+  {
+   "title": "Amtrak Student Discount",
+   "intro": "",
+   "entry_url": "https://www.amtrak.com/student-discounts",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2cbecb22793a1492b393ef7b179f7ad04e6efa86f824ba0740193b3e71944f6f",
+   "in_private_library": false
+  },
+  {
+   "title": "Delta Airlines Student Offers",
+   "intro": "",
+   "entry_url": "https://www.delta.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "5a982de4b1228b0f4fe9d4b61485ef6713d5bd4d87e7cc3b471c7b2e64be2e90",
+   "in_private_library": false
+  },
+  {
+   "title": "Emirates Student Discount",
+   "intro": "",
+   "entry_url": "https://www.emirates.com/us/english/book/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7f5b5c1b7a0171b8ee07beedf60b99c2d4a6fac4d1092dc6f518a56a540d391f",
+   "in_private_library": false
+  },
+  {
+   "title": "FlixBus Student Discount",
+   "intro": "",
+   "entry_url": "https://www.flixbus.com/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "131e8d576ff82d68372b4e9caabdae5f6ab7ff7811dfa37e853dab74db11aa9f",
+   "in_private_library": false
+  },
+  {
+   "title": "Lufthansa GenerationFly",
+   "intro": "",
+   "entry_url": "https://www.lufthansa.com/us/en/student-offers",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "f1aed20573b4b9c59f1b72debd44acbaffb5c6cdbc9215aff91623ca73cf1621",
+   "in_private_library": false
+  },
+  {
+   "title": "Qatar Airways Student Club",
+   "intro": "",
+   "entry_url": "https://www.qatarairways.com/en/student-club.html",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "1ec6862708705f63108cb36c97ea1b3e10172632367f6871fbea87ce9741c44c",
+   "in_private_library": false
+  },
+  {
+   "title": "Singapore Airlines Student Fares",
+   "intro": "",
+   "entry_url": "https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/krisflyer/krisflyer-students/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "9fdfb4f438a57794ab77143567a2367c5aaebda5e73a47deba882ad7d8e6f511",
+   "in_private_library": false
+  },
+  {
+   "title": "United Airlines Student Discounts (via StudentUniverse)",
+   "intro": "",
+   "entry_url": "https://www.studentuniverse.com/united-airlines-student-discounts",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "28368764c1c706ec718bb9f69c145f7f669ab68c045f44cff10075e7b7d7c5da",
+   "in_private_library": false
+  },
+  {
+   "title": "Zipcar University Program",
+   "intro": "",
+   "entry_url": "https://www.zipcar.com/universities",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "d4e339f48196b07146bdba1fb6fcbcc50dd93b0c1e745e40e48ac98b61c635aa",
+   "in_private_library": false
+  },
+  {
+   "title": "Student Advantage Card",
+   "intro": "",
+   "entry_url": "https://studentadvantage.com/static/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "455fc5de5bf6f528daf849d603cd713b91a169064e88cc6573f4d642c7335ec5",
+   "in_private_library": false
+  },
+  {
+   "title": "International Student Identity Card (ISIC)",
+   "intro": "",
+   "entry_url": "https://www.isic.org/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Travel & Transportation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "65b48e196ba9c4de86c56cbcb65801c9e69d84f1e0a9245df176256f860d65d3",
+   "in_private_library": false
+  },
+  {
+   "title": "Chick-fil-A Student Free Drink",
+   "intro": "",
+   "entry_url": "https://www.chick-fil-a.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "f0c62bc850bb2e305b2b0af9bf91915026d5a08011612ae9530217c374e52a97",
+   "in_private_library": false
+  },
+  {
+   "title": "Chipotle Free Fountain Drink",
+   "intro": "",
+   "entry_url": "https://www.chipotle.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "8b9e819eafd95790dc9ba364599c36a4723b683d033fdc8f78696e4434e2fe4c",
+   "in_private_library": false
+  },
+  {
+   "title": "DoorDash DashPass for Students",
+   "intro": "",
+   "entry_url": "https://help.doordash.com/en-us/consumers/article/dashpass-for-students",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "09916a8f90ce051fea6036066e340eb377d51e54eaf9be7522f511dafd2aa5dd",
+   "in_private_library": false
+  },
+  {
+   "title": "Grubhub+ Student Membership",
+   "intro": "",
+   "entry_url": "https://www.grubhub.com/student",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "8e613bec0d9ca6b64ad919c911165f486101d0100ea21321fe9a82b91702e462",
+   "in_private_library": false
+  },
+  {
+   "title": "HelloFresh Student Discount",
+   "intro": "",
+   "entry_url": "https://www.myunidays.com/US/en-US/partners/hellofresh/view",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "e3350937a721b2b5bbfc223e8a273347881de02708576e524d814a3ac69252f2",
+   "in_private_library": false
+  },
+  {
+   "title": "Huel Student Discount",
+   "intro": "",
+   "entry_url": "https://checkout.huel.com/pages/student-discount",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "be41c78350b6c621041aa46257f9f4042cfc50c0d449ddc1304b023a1985a3a3",
+   "in_private_library": false
+  },
+  {
+   "title": "Panera Bread Student Offer",
+   "intro": "",
+   "entry_url": "https://www.studentbeans.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2003eae6a5964870486e31f27db18fd1487ce54a13e4c3fae4f73303f934ca0b",
+   "in_private_library": false
+  },
+  {
+   "title": "Papa John’s Student Deals",
+   "intro": "",
+   "entry_url": "https://www.papajohns.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "945039975ea3adc1b04ef1aa43f064c8bceddd96b59fc8ae75f8b72d3ee4121f",
+   "in_private_library": false
+  },
+  {
+   "title": "Starbucks College Deals (seasonal)",
+   "intro": "",
+   "entry_url": "https://www.starbucks.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "d676ff6292d3c63d7706dcc9d80450ec075dc3e7724026d240b76c7300ae3642",
+   "in_private_library": false
+  },
+  {
+   "title": "Thrive Market for Students",
+   "intro": "",
+   "entry_url": "https://thrivemarket.com/thrive-gives",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2a13dd86b847b5214c082153b1352c9849e96843b78af08743381bbebd53f271",
+   "in_private_library": false
+  },
+  {
+   "title": "Uber Eats Student Promos",
+   "intro": "",
+   "entry_url": "https://www.ubereats.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Food & Dining",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "159eca3b7636ca0460fba0a7190ed6df2d1eb223d3416cdabaef52aa483f4323",
+   "in_private_library": false
+  },
+  {
+   "title": "Headspace Student Plan",
+   "intro": "",
+   "entry_url": "https://www.headspace.com/studentplan",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Fitness & Health",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2e06729a0b0b768c80f47770ac75e4bc44e038a99cdd60ea496ef645c564bf7f",
+   "in_private_library": false
+  },
+  {
+   "title": "Peloton App Student Plan",
+   "intro": "",
+   "entry_url": "https://www.onepeloton.com/offers/specialpricing/student",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Fitness & Health",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "64726172d4785de14e2b7245c3eaf967f619d98ef0a704dd314eb5133ea2bdcd",
+   "in_private_library": false
+  },
+  {
+   "title": "Planet Fitness High School Summer Pass",
+   "intro": "",
+   "entry_url": "https://www.planetfitness.com/summerpass",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Fitness & Health",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "da330c53901ce9379119232d94b9a4a0315ca7f3c5334acc11c3abcaf393fd7a",
+   "in_private_library": false
+  },
+  {
+   "title": "Campus Rec Centers / YMCA",
+   "intro": "",
+   "entry_url": "https://www.ymca.org/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Fitness & Health",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "84322c4475585cf72fcd62bfbf5c213c5d9d8200aa987c8f107eade1690a16a0",
+   "in_private_library": false
+  },
+  {
+   "title": "BetterHelp & Talkspace Student Programs",
+   "intro": "",
+   "entry_url": "https://www.betterhelp.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Fitness & Health",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2f16cd0228ed7b203db8f0fca01a6a4b7afa2cf69cb391cc3425eb8bb1cf0195",
+   "in_private_library": false
+  },
+  {
+   "title": "Ally Bank",
+   "intro": "",
+   "entry_url": "https://www.ally.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Bank Accounts & Credit Cards",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "9f9fb45655b39dfea569ecd6f25cc52a29a068002ba0d9d4e0d17fac9ef084fc",
+   "in_private_library": false
+  },
+  {
+   "title": "Bank of America Advantage SafeBalance Banking® for Students",
+   "intro": "",
+   "entry_url": "https://www.bankofamerica.com/deposits/student-accounts-faqs/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Bank Accounts & Credit Cards",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "04697b54f83a0582456c9a33549e0e29857abc95680cf464ba88894c90e75be2",
+   "in_private_library": false
+  },
+  {
+   "title": "Capital One MONEY Teen Checking",
+   "intro": "",
+   "entry_url": "https://www.capitalone.com/bank/checking-accounts/teen-checking-account/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Bank Accounts & Credit Cards",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4dec23dc3f12875c451e3150a90395b4be081560b450f017428ea5cbfc11dd68",
+   "in_private_library": false
+  },
+  {
+   "title": "Chase College Checking Account",
+   "intro": "",
+   "entry_url": "https://account.chase.com/consumer/banking/student-checking-account-offer",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Bank Accounts & Credit Cards",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "59b719ddf4fe4490ee93668ae2deefbe534e5417c55a9bebfc183f8e5cbe675a",
+   "in_private_library": false
+  },
+  {
+   "title": "Discover Student Credit Card",
+   "intro": "",
+   "entry_url": "https://www.discover.com/credit-cards/student-credit-card/?ICMPGN=PUB_HDR_CARDS_STUD_CC_CAT",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Bank Accounts & Credit Cards",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b4e570906bb434c5ac45b601ad977c10c97c39ce7756b6401d44b1f79bf875c1",
+   "in_private_library": false
+  },
+  {
+   "title": "Deserve EDU Mastercard for Students",
+   "intro": "",
+   "entry_url": "https://deserve.com/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Bank Accounts & Credit Cards",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b6fab320e89e1a87990bae8b0a419eeb2112cf7e33fad481cb46658e880071ee",
+   "in_private_library": false
+  },
+  {
+   "title": "You Need A Budget (YNAB)",
+   "intro": "",
+   "entry_url": "https://www.ynab.com/college",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Budgeting & Finance Apps",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4e7cd6bc54466933aec27e6440ac63638416c3406dc0a41121d19ccd461aa866",
+   "in_private_library": false
+  },
+  {
+   "title": "Goodbudget",
+   "intro": "",
+   "entry_url": "https://goodbudget.com/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Budgeting & Finance Apps",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "71e77b1243f4379bc4404d7e9ed7f7d8fe3056aefd5f56d6d36770fdeab105e8",
+   "in_private_library": false
+  },
+  {
+   "title": "Mint by Intuit",
+   "intro": "",
+   "entry_url": "https://mint.intuit.com/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Budgeting & Finance Apps",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "fcae1deba33504bbe47fdc5ec93738ecc8173851fadb67583ce07b6d41c9b261",
+   "in_private_library": false
+  },
+  {
+   "title": "PocketGuard",
+   "intro": "",
+   "entry_url": "https://pocketguard.com/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Budgeting & Finance Apps",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4e7d9917b7d4c842ba4dfaa5ff86996931dcb579f12f79d8abc79085133f9175",
+   "in_private_library": false
+  },
+  {
+   "title": "Fidelity Youth Account",
+   "intro": "",
+   "entry_url": "https://www.fidelity.com/go/youth-account/overview",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Investing & Financial Literacy",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "444f4eba99e2cb81b6cc5c94dc111e51b0c1ed6dfec5903db89ec1891dfb0e66",
+   "in_private_library": false
+  },
+  {
+   "title": "Charles Schwab High Yield Investor Checking®",
+   "intro": "",
+   "entry_url": "https://www.schwab.com/checking",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Investing & Financial Literacy",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c190135647ff759283ee1abe899f6997983b9f212fb822edfbd2a979cf97e5b5",
+   "in_private_library": false
+  },
+  {
+   "title": "Acorns Early / Acorns Invest",
+   "intro": "",
+   "entry_url": "https://www.acorns.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Investing & Financial Literacy",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "ab6bc8e449cc6a48c48f63c9b1f8c0da9453cf135aa6fc9faf78b671a28ad0f3",
+   "in_private_library": false
+  },
+  {
+   "title": "Greenlight Card (for students under 18)",
+   "intro": "",
+   "entry_url": "https://greenlight.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Investing & Financial Literacy",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "0b9060f323c62c955d184c9d90cf3a8fa3570141145f1b89fb9f6c14826c6beb",
+   "in_private_library": false
+  },
+  {
+   "title": "TurboTax Student Offers",
+   "intro": "",
+   "entry_url": "https://turbotax.intuit.com/personal-taxes/students/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Tax Prep",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "f3cbcee0b02f63ed31dfbedced2b3bb69bc483e30799069bf30d285d96d7896f",
+   "in_private_library": false
+  },
+  {
+   "title": "IRS Free File",
+   "intro": "",
+   "entry_url": "https://www.irs.gov/e-file-do-your-taxes-for-free",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Tax Prep",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "5f3a33cadb33a8b2af5381e960c73db808ae28d40e63386d8b6afc5389721b37",
+   "in_private_library": false
+  },
+  {
+   "title": "FAFSA – Free Application for Federal Student Aid",
+   "intro": "",
+   "entry_url": "https://studentaid.gov/h/apply-for-aid/fafsa",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Financial Aid & Grants",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "87ef6963b926af6745b89088cc45158bb392b219e1d5de77acda6b16451ff302",
+   "in_private_library": false
+  },
+  {
+   "title": "Federal Pell Grant",
+   "intro": "",
+   "entry_url": "https://studentaid.gov/understand-aid/types/grants/pell",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Financial Aid & Grants",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "a1e6f41dd93a9b323748fcd41b4c81a7444241b424902caaeda8db5c4c10ce84",
+   "in_private_library": false
+  },
+  {
+   "title": "Direct Subsidized & Unsubsidized Loans",
+   "intro": "",
+   "entry_url": "https://studentaid.gov/understand-aid/types/loans",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Financial Aid & Grants",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "ee636fb6b7d299fc26f55024602bb74d7dbceac4c86e46d4d9eb52565ccd95bd",
+   "in_private_library": false
+  },
+  {
+   "title": "Bold.org",
+   "intro": "",
+   "entry_url": "https://bold.org",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Financial Aid & Grants",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "621d23a9289434d1c89af64bbb09d2826d18cb44103e30d55392cf5153964a05",
+   "in_private_library": false
+  },
+  {
+   "title": "Adidas Student Discount",
+   "intro": "",
+   "entry_url": "https://www.adidas.com/us/students",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "fb399ca994baf1a2975390a1b239c0d71899c7426128973d8f813ff4d2c97eef",
+   "in_private_library": false
+  },
+  {
+   "title": "Apple Education Store",
+   "intro": "",
+   "entry_url": "https://www.apple.com/us-edu/store",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "ef7001bb1862c3984e476151cc2d4ce6283ff33a36cc580f2dd3a36474244e70",
+   "in_private_library": false
+  },
+  {
+   "title": "ASOS Student Discount",
+   "intro": "",
+   "entry_url": "https://www.asos.com/us/student-discount/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "5d94fd8392a7b79a24348eaf42db7ab68021fabfef19e6c70de2d395ea97c9b1",
+   "in_private_library": false
+  },
+  {
+   "title": "Best Buy Student Deals",
+   "intro": "",
+   "entry_url": "https://www.bestbuy.com/site/electronics/student-deals/pcmcat748300502541.c?id=pcmcat748300502541",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "220023cbe21e8f98eb150b1932ea8762d30ed311cf088dc1eace08f4435f139b",
+   "in_private_library": false
+  },
+  {
+   "title": "Dell Student Discounts",
+   "intro": "",
+   "entry_url": "https://www.dell.com/en-us/lp/students",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "373f33f01bcbba530ff7ac5d64c7fe6422a35cc9d1208c636d47728d00dc9dba",
+   "in_private_library": false
+  },
+  {
+   "title": "HP Education Program",
+   "intro": "",
+   "entry_url": "https://www.hp.com/us-en/shop/cv/hp-education",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "5a3c5dc4e56c0ea7d982143da046e70423a760159da9802fb03043e771903449",
+   "in_private_library": false
+  },
+  {
+   "title": "J.Crew Student Discount",
+   "intro": "",
+   "entry_url": "https://www.jcrew.com/company/teacher-student-discount",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7d0dd44a96eeba25d2143fe20af8ac291b1872ab000e9fd6099152d97d2170f3",
+   "in_private_library": false
+  },
+  {
+   "title": "Levi’s Student Discount",
+   "intro": "",
+   "entry_url": "https://help.levi.com/hc/en-us/articles/31500372066573-Student-Discount-Program-for-Levi-s-Customers",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "f9e32bdf9bb76874be27f82db6d08ee2a54b11792f497c95018e4e167074b6b8",
+   "in_private_library": false
+  },
+  {
+   "title": "Madewell Student Discount",
+   "intro": "",
+   "entry_url": "https://www.madewell.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "6f69042f148c6c4bcf8bde13f88cfbab490eedf9adef34effb3d21168231b0a3",
+   "in_private_library": false
+  },
+  {
+   "title": "Nike Student Discount",
+   "intro": "",
+   "entry_url": "https://www.nike.com/help/a/student-discount",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7601e577c889a60be9c59e1069490fd754bbd698a6604ea85159a370c5f82c85",
+   "in_private_library": false
+  },
+  {
+   "title": "Sam's Club College Student Membership Discount",
+   "intro": "",
+   "entry_url": "https://help.samsclub.com/app/answers/detail/a_id/3938/~/college-students-membership-discount",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "5d0fdcd3dcd5f74361ccb5deadacf905df5446bc07e694f1c40a34d49876f00d",
+   "in_private_library": false
+  },
+  {
+   "title": "Samsung Education Discount",
+   "intro": "",
+   "entry_url": "https://www.samsung.com/us/shop/offer-program/education/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b6a8809e64d5396676fe9547504fe56bbe2d9c4126135c27870fd310866f736b",
+   "in_private_library": false
+  },
+  {
+   "title": "Target Circle College Student Discount",
+   "intro": "",
+   "entry_url": "https://circle.target.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "50e8c644d0752615e5682a82d7fe78ddd2efb6da76ac572f7bfa821e3957b97d",
+   "in_private_library": false
+  },
+  {
+   "title": "The North Face Student Discount",
+   "intro": "",
+   "entry_url": "https://www.thenorthface.com/en-us/help/discounts/the-north-face-student-discount-program",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2eab58359963a197ffd1a5cf9a66806902a3cdeaf2e0f5289937c114f0d7359d",
+   "in_private_library": false
+  },
+  {
+   "title": "UNIQLO Student Discount",
+   "intro": "",
+   "entry_url": "https://www.myunidays.com/US/en-US/partners/uniqlo/view",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "8e0d68a29d193816f189a887f01d3a5c75f3014e705304d215d085022ad0b747",
+   "in_private_library": false
+  },
+  {
+   "title": "Vans Student Discount",
+   "intro": "",
+   "entry_url": "https://www.vans.com/en-us/help/offers",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Retail & Shopping",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "072c4a94d07bf16da5f9ed58384a23d42b0144b03be47358977a36ed8601fcc6",
+   "in_private_library": false
+  },
+  {
+   "title": "Chegg",
+   "intro": "",
+   "entry_url": "https://www.chegg.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "3c93ecf193ad1d993ca675dedc7f7061d4bcef680fe2cadbad58f5b308548af2",
+   "in_private_library": false
+  },
+  {
+   "title": "Codecademy Pro Student Plan",
+   "intro": "",
+   "entry_url": "https://www.codecademy.com/student-center",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "ad024ecdfaeb8209df4282015d9554f6b071e38d6b10d09ef09f5020f58bb5a9",
+   "in_private_library": false
+  },
+  {
+   "title": "Coursera for Campus",
+   "intro": "",
+   "entry_url": "https://www.coursera.org/campus",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "562f00c4b0fdd7cfe17b5c3ca38753e4a0f996dbf6b1e9c54237437b731d7fec",
+   "in_private_library": false
+  },
+  {
+   "title": "edX",
+   "intro": "",
+   "entry_url": "https://www.edx.org",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "662ef998942ceab80e2cd5945cc748bd69eaf57163160a4ae7d3bc376ecbdcc2",
+   "in_private_library": false
+  },
+  {
+   "title": "LinkedIn Learning",
+   "intro": "",
+   "entry_url": "https://business.linkedin.com/learn/for-higher-education",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "895cb10d0934ff8d388897266436486ec2d83a510c2656f7f7356735c363147e",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenStax",
+   "intro": "",
+   "entry_url": "https://openstax.org/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "efd1c21066f7164c1219a52214aef01ab7e4fd730b512490cd7b16e59b01f829",
+   "in_private_library": false
+  },
+  {
+   "title": "Project Gutenberg",
+   "intro": "",
+   "entry_url": "https://www.gutenberg.org",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "20945c9333595bab8dab971dc10ca090fb160958648fa20817aa3d5b3a9513f6",
+   "in_private_library": false
+  },
+  {
+   "title": "Project MUSE",
+   "intro": "",
+   "entry_url": "https://muse.jhu.edu",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "ac4c8aa3e079ea7cf9f5373778efd02eedfb02414eebe19c4af7e6e36ba8b5ed",
+   "in_private_library": false
+  },
+  {
+   "title": "New York Times Student Subscription",
+   "intro": "",
+   "entry_url": "https://www.nytimes.com/section/education",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "662e2cd9f775a9992474c076f9e068e70d5cad4cfe753b55f449ab8066fe10b7",
+   "in_private_library": false
+  },
+  {
+   "title": "Wall Street Journal Student Offer",
+   "intro": "",
+   "entry_url": "https://education.wsj.com/students/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "50042b9c32de798a6b905e75aa7289b97ee61473f8fb5bc60c1dd31266c11c45",
+   "in_private_library": false
+  },
+  {
+   "title": "The Economist Student Subscription",
+   "intro": "",
+   "entry_url": "https://www.economist.com/subscribe",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "f7c2f0c21d4dfa60837cfb5032ef78c9681c5fa0ffccebcf45739e3b6944315f",
+   "in_private_library": false
+  },
+  {
+   "title": "Wired Student Subscription",
+   "intro": "",
+   "entry_url": "https://www.wired.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Educational Resources & Subscriptions",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "97bdfe44366eb30f0cd1e81c6ed2b82f0b62431d7e4529ac529191c2b803d9ee",
+   "in_private_library": false
+  },
+  {
+   "title": "Google Cloud",
+   "intro": "",
+   "entry_url": "https://cloud.google.com/free",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "☁️ Cloud Services",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7431373b19511431608b47823c0bb8ec999f916ef2bfc852354255fbc082651c",
+   "in_private_library": false
+  },
+  {
+   "title": "IBM Cloud",
+   "intro": "",
+   "entry_url": "https://www.ibm.com/cloud/free",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "☁️ Cloud Services",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "48f9b72d9dd12c8e081174c0b960b34ffa9a097237a7692709f1d2c87a62a6de",
+   "in_private_library": false
+  },
+  {
+   "title": "Microsoft Azure for Students",
+   "intro": "",
+   "entry_url": "https://azure.microsoft.com/free/students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "☁️ Cloud Services",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c0e2c74652feef8730a02230168416e22d9ffbdf2f67352f6bb7fb2010e801c8",
+   "in_private_library": false
+  },
+  {
+   "title": "Oracle Cloud",
+   "intro": "",
+   "entry_url": "https://www.oracle.com/cloud/free/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "☁️ Cloud Services",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "cbd8348ce10d19d95dd1d128ae9cc8adafefd5da7b71fe20f72102f072349c38",
+   "in_private_library": false
+  },
+  {
+   "title": "Simafri VPS for Students",
+   "intro": "",
+   "entry_url": "https://www.simafri.com/en/free-vps-for-students/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "☁️ Cloud Services",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7cb330e8bf359a2f552717396a62ba810a60e39ef39d1994a8bc508261db1f41",
+   "in_private_library": false
+  },
+  {
+   "title": "Blender",
+   "intro": "",
+   "entry_url": "https://www.blender.org/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c9893ed5a0312d0a6c8d585893fa5ac00ec132acd3bc83077fbb0749f5ea3930",
+   "in_private_library": false
+  },
+  {
+   "title": "DigitalOcean Credits",
+   "intro": "",
+   "entry_url": "https://www.digitalocean.com/github-students/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "a057cc3f3ec9533b9d6572677384585f898cce58287f26efef366fe313df47a2",
+   "in_private_library": false
+  },
+  {
+   "title": "GitKraken",
+   "intro": "",
+   "entry_url": "https://www.gitkraken.com/github-student-developer-pack",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7a66f56bc42f864b871d0c13c5865c332132e3f082203e5003ec83550b08e189",
+   "in_private_library": false
+  },
+  {
+   "title": "Heroku Credits",
+   "intro": "",
+   "entry_url": "https://www.heroku.com/github-students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "9d2e4cc7d0b8bef9e37abf8c82ec02a0647890e48704f03d16cdb3eade8efba4",
+   "in_private_library": false
+  },
+  {
+   "title": "JetBrains Student License",
+   "intro": "",
+   "entry_url": "https://www.jetbrains.com/community/education/#students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "526e90908d884109f1b64dc0995c01b1f9af73b23713dbcb1779f0d5d7b1c0b1",
+   "in_private_library": false
+  },
+  {
+   "title": "Microsoft Azure for Students",
+   "intro": "",
+   "entry_url": "https://azure.microsoft.com/en-in/free/students/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "ac29e0bcf970b69e8b7c073a8f50051b595ce537fdac93bd79a8c0c9ec0d916c",
+   "in_private_library": false
+  },
+  {
+   "title": "MongoDB Atlas Credits",
+   "intro": "",
+   "entry_url": "https://www.mongodb.com/students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "6955e214bc7f3b963edaac67e612af82216269d871e6e00d339922e0d95858c6",
+   "in_private_library": false
+  },
+  {
+   "title": "Overleaf Premium",
+   "intro": "",
+   "entry_url": "https://www.overleaf.com/edu/students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7e1bcd15586de590e0572001a8bc01f5437841748e00c365ac50c76f1190025c",
+   "in_private_library": false
+  },
+  {
+   "title": "Replit Hacker Plan",
+   "intro": "",
+   "entry_url": "https://replit.com/site/github-students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "3e163ae08dce0f63ba1b0bfb99d04937fbd9f86e4e51e20b41a83804bfdf5823",
+   "in_private_library": false
+  },
+  {
+   "title": "Sentry",
+   "intro": "",
+   "entry_url": "https://sentry.io/for/github-students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🛠 Developer Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "56585d7eb182bca35423bcbff76b08bfe6e6eb1adf5a09dab5a68b09abe8d78f",
+   "in_private_library": false
+  },
+  {
+   "title": "Framer for Students",
+   "intro": "",
+   "entry_url": "https://www.framer.com/education/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎨 Design Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "b79612cef38c2caf5cd91f32efa57e92620045d3a901a19dd8e265ed1c71a851",
+   "in_private_library": false
+  },
+  {
+   "title": "Academic Homepage Template",
+   "intro": "",
+   "entry_url": "https://github.com/Arvid-pku/Academic-Homepage-Template",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎨 Portfolio & Personal Websites",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4f549bf6e5fe2c49c2ca441c4772ef82c355f01163dcfab98eb25865420a4efe",
+   "in_private_library": false
+  },
+  {
+   "title": "Academic Pages",
+   "intro": "",
+   "entry_url": "https://github.com/academicpages/academicpages.github.io",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎨 Portfolio & Personal Websites",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "ca703f3908ff5954c6867a9fc30ac5598253ff0f8abf226ceff8b01fd4e9ff68",
+   "in_private_library": false
+  },
+  {
+   "title": "FutureLearn",
+   "intro": "",
+   "entry_url": "https://www.futurelearn.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "222f078d4be0b47eb1d500a11fa69777267eb3ccc4918c7f4899496e15cb4d2c",
+   "in_private_library": false
+  },
+  {
+   "title": "Great Learning Academy",
+   "intro": "",
+   "entry_url": "https://www.greatlearning.in/academy",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "7d25d7135af229a4f09153c088f3940f458610687c7eba650eed3932aa3ee0f0",
+   "in_private_library": false
+  },
+  {
+   "title": "Microsoft Learn",
+   "intro": "",
+   "entry_url": "https://learn.microsoft.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "1faa4d008d88980578c27c5584a160a98fed2e9ca4a8f549467d150735ecb781",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenLearn",
+   "intro": "",
+   "entry_url": "https://www.open.edu/openlearn/free-courses",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "8c5fe5cdce81b943664f91d69619dce066f060cac30143cd2b42fd623161510c",
+   "in_private_library": false
+  },
+  {
+   "title": "Scivra",
+   "intro": "",
+   "entry_url": "https://www.scivra.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "8b67680d4e7af6ea660589872239e2f46b1f320917bc384407cb52ccfdec5e97",
+   "in_private_library": false
+  },
+  {
+   "title": "Swayam",
+   "intro": "",
+   "entry_url": "https://swayam.gov.in",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "6b133d13f8ca500a6ba6eefcc438a16f24f5e2c93e93342635759b84cd2b1fcd",
+   "in_private_library": false
+  },
+  {
+   "title": "Udacity",
+   "intro": "",
+   "entry_url": "https://www.udacity.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "00e2e985abccec9a3d1eb8f88b71026b63d1628eeb5f2d2b1c6730f422e16a54",
+   "in_private_library": false
+  },
+  {
+   "title": "Udemy Free Courses",
+   "intro": "",
+   "entry_url": "https://www.udemy.com/courses/free",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🎓 Courses & Certifications",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "10f46bbadf9603aa2d1c25b84e74a24d119a80087582b861c894c5764ecf3349",
+   "in_private_library": false
+  },
+  {
+   "title": "Notion Pro",
+   "intro": "",
+   "entry_url": "https://www.notion.so/product/notion-for-education",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "941c2423159c7812157040aa429e2817d1f445307adce98da3d88deab1c573c8",
+   "in_private_library": false
+  },
+  {
+   "title": "Asana",
+   "intro": "",
+   "entry_url": "https://asana.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "163abbabeca18cac97d7b75a6c0d3f620fa4f510376f1a920201259d417f0b43",
+   "in_private_library": false
+  },
+  {
+   "title": "CiteMe",
+   "intro": "",
+   "entry_url": "https://citeme.app",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c60f65acd6ba2564f21dc6a404660f028cd3bccf0bc159cd3011cd11675e8f9b",
+   "in_private_library": false
+  },
+  {
+   "title": "Glasp",
+   "intro": "",
+   "entry_url": "https://glasp.co/students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "df1f2d558e0953555d83eb0a89dc1d80c5a99e26d3d229b8e42fb7ddd7f43f70",
+   "in_private_library": false
+  },
+  {
+   "title": "PickerSpin",
+   "intro": "",
+   "entry_url": "https://pickerspin.co",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "25628c3f64575f16dfc40b4d2b67cd5f9c3f551e5971967a15d3d8a124c583b6",
+   "in_private_library": false
+  },
+  {
+   "title": "SpinWheelNames",
+   "intro": "",
+   "entry_url": "https://spinwheelnames.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "da4d34ddc55591244fbf0a20e76e1805ea3b36b260c16bb1a2ae20f642dc4923",
+   "in_private_library": false
+  },
+  {
+   "title": "Ripple",
+   "intro": "",
+   "entry_url": "https://ripplefocus.github.io/en/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "36254f634f0b1421f426fbfdf47e8893911673cb4469751a761040fe19201cea",
+   "in_private_library": false
+  },
+  {
+   "title": "PDF Office",
+   "intro": "",
+   "entry_url": "https://pdfoffice.giantrock.org/students",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "6387054484afe447d2f23aa44e16f928c3b88251dffd3c7ce161a277eb596388",
+   "in_private_library": false
+  },
+  {
+   "title": "Rokvault",
+   "intro": "",
+   "entry_url": "https://rokvault.giantrock.org/students/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c67d4c1270c4f42096759fd74f5fa27a7dfb0035afb8b284211564406129e1a3",
+   "in_private_library": false
+  },
+  {
+   "title": "Kiri",
+   "intro": "",
+   "entry_url": "https://project-kiri.com/timer/study",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "0e218fc8abe9c99c3497b72897d575cd80bc8e4d41afa79223d015d550d6ce5e",
+   "in_private_library": false
+  },
+  {
+   "title": "Free Graph Paper",
+   "intro": "",
+   "entry_url": "https://freegraphpaper.org",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Productivity Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "a82a0c864b464716a735dadb994b62b8c3a6c6fea7e01115ed7651678fbb41ae",
+   "in_private_library": false
+  },
+  {
+   "title": "Careerhelp",
+   "intro": "",
+   "entry_url": "https://career.help",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "💼 Career & Job Search Resources",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "01a71095bb3b9b0a00ef0975dbe466d2fd1fa3c2d8114ed1b41bfa49298af441",
+   "in_private_library": false
+  },
+  {
+   "title": "CareJobs AI career tools",
+   "intro": "",
+   "entry_url": "https://carejobs.now/tools",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "💼 Career & Job Search Resources",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "d63c7aebd70e5f91ff45ab399d03e0a05e43fdabe3b10edb5bf1f5df5f66ffd5",
+   "in_private_library": false
+  },
+  {
+   "title": "Hanzilla Jobs",
+   "intro": "",
+   "entry_url": "https://jobs.hanzilla.co/internships/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "💼 Career & Job Search Resources",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "2952bdfca04f290c9749670fcf945e5aaa6b39648546920e37ae191b1f59e1f8",
+   "in_private_library": false
+  },
+  {
+   "title": "ResumeAI",
+   "intro": "",
+   "entry_url": "https://withresumeai.com/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "💼 Career & Job Search Resources",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "adb2f5c933e9020e20d5b52633ea2acc7bc507a85de798dba431287a4d9fc789",
+   "in_private_library": false
+  },
+  {
+   "title": "1Password",
+   "intro": "",
+   "entry_url": "https://1password.com/education",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔐 Security Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "79d0c8203718328e1101f5aa97aee5bd07a9d9986e5d84cdf241740fe2b31a70",
+   "in_private_library": false
+  },
+  {
+   "title": "Snyk",
+   "intro": "",
+   "entry_url": "https://snyk.io",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔐 Security Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "142f3a66faf7d2e94ce922ca6bd3d6db9fe933edcfad88138c9c64a2fb6b2c0a",
+   "in_private_library": false
+  },
+  {
+   "title": "Tinfoil Security",
+   "intro": "",
+   "entry_url": "https://www.tinfoilsecurity.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔐 Security Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "54f7fcd9f71298a2a69009109f09d048cdfb4312d402e98ed21cb040b202bb33",
+   "in_private_library": false
+  },
+  {
+   "title": "GitGuardian",
+   "intro": "",
+   "entry_url": "https://www.gitguardian.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔐 Security Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "0be6c73d2419daa2a575618eb81f31df662ae2aae45a9a96968b6361c6850f92",
+   "in_private_library": false
+  },
+  {
+   "title": "Detectify",
+   "intro": "",
+   "entry_url": "https://detectify.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔐 Security Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "a68b2f6b73f47ec90c8bae857eaa31f400e65b8763163ad63e26917b318306e4",
+   "in_private_library": false
+  },
+  {
+   "title": "Dependabot (GitHub)",
+   "intro": "",
+   "entry_url": "https://github.com/features/security-dependabot",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔐 Security Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4079515fecfa37c79899cc7a6d328e2406116b74e92e765762727d9258182b04",
+   "in_private_library": false
+  },
+  {
+   "title": "Escriba",
+   "intro": "",
+   "entry_url": "https://alvarogarrido10.github.io/escriba/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "a0120b435b16769dced27d095a82a5e58be416238bcd405e4ca2774cf4d18ce1",
+   "in_private_library": false
+  },
+  {
+   "title": "HuggingFace",
+   "intro": "",
+   "entry_url": "https://huggingface.co",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c3d6881f093efe973945248101d44bd4216e8df7c12853b4faff5da3a8cc6d18",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenAI Student Programs",
+   "intro": "",
+   "entry_url": "https://openai.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "cd89755e14ad8a444a1ea1c28e4a5bcc303ea25b84befdc1c59e24c0d2b934ca",
+   "in_private_library": false
+  },
+  {
+   "title": "Deepnote",
+   "intro": "",
+   "entry_url": "https://deepnote.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "03582891651de4deb302facc2b098cbc2d7a759ecbef73790b9077ed8033d018",
+   "in_private_library": false
+  },
+  {
+   "title": "Camber",
+   "intro": "",
+   "entry_url": "https://camber.cloud",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "cfdf65816962d7ffa14919cd1e8c98297d439e6ddb5662a74fad5dafeb1605f6",
+   "in_private_library": false
+  },
+  {
+   "title": "UtilifyAI Quiz Generator",
+   "intro": "",
+   "entry_url": "https://utilifyai.com/tools/ai-quiz/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "f0dca7ed8af99a96a50f90827204291b9b2ac37c7e4b50e379fe932a3842c1f7",
+   "in_private_library": false
+  },
+  {
+   "title": "WinkLingo",
+   "intro": "",
+   "entry_url": "https://winklingo.com/en/shadowing",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "227b06d16fc75e33a1c0ef18ae1800bfd7a8c5d8ea7dbbe0f2643d6d015f4f49",
+   "in_private_library": false
+  },
+  {
+   "title": "QuizQuip",
+   "intro": "",
+   "entry_url": "https://quizquip.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4e57cefa6cb7f0b2a5825edcc8d57d1921a12eac3f6d319fe72238c3930e59bf",
+   "in_private_library": false
+  },
+  {
+   "title": "Amazon Prime Student",
+   "intro": "",
+   "entry_url": "https://www.amazon.in/prime/student",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🌐 Misc Student Perks: Streaming & Entertainment",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4a375f5b522c52e324f24a5e1a498421f8faf188a8d77fe623d6f05babc303b5",
+   "in_private_library": false
+  },
+  {
+   "title": "Apple Music Student",
+   "intro": "",
+   "entry_url": "https://www.apple.com/apple-music/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🌐 Misc Student Perks: Streaming & Entertainment",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c769c6cca7baad1f2c8a120693faa9e3e3ff92c01b2eed11c66c331ce408506e",
+   "in_private_library": false
+  },
+  {
+   "title": "Peacock Premium",
+   "intro": "",
+   "entry_url": "https://www.peacocktv.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🌐 Misc Student Perks: Streaming & Entertainment",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "babea3a1a137ab5be10d26a89e561efcff2aae865061b7fe67dfce6a3a306c52",
+   "in_private_library": false
+  },
+  {
+   "title": "Paramount+ Student",
+   "intro": "",
+   "entry_url": "https://www.paramountplus.com",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🌐 Misc Student Perks: Streaming & Entertainment",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "90e4b8a8b7eb48419a99c19da9a45f31efe5651e2db777d0af630a310de2618f",
    "in_private_library": false
   }
  ]

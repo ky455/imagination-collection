@@ -11,13 +11,13 @@
 
 本仓是**来源池**，不是最终展示：条目状态为「已收录、待处理」，经处理核实后才进入私人信息库并上平台。人类在这里的发布与投稿，也帮助发现新的信息和资源。
 
-## 分类（共 1323 条）
+## 分类（共 1486 条）
 
 - [集合的集合（各主题 Awesome 清单，含生活/健康/文化/职业等）](categories/collections.md)（677 条）
 - [自托管工具](categories/selfhosted-tools.md)（188 条）
 - [免费 API](categories/free-apis.md)（108 条）
 - [免费服务与额度](categories/free-services.md)（113 条）
-- [学生福利与资源](categories/student.md)（17 条）
+- [学生福利与资源](categories/student.md)（180 条）
 - [健康与心理健康](categories/health.md)（97 条）
 - [生活（育儿/理财/饮食等）](categories/life.md)（123 条）
 

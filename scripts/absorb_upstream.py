@@ -98,3 +98,38 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+def parse_tables_and_headings(path, source_id, category):
+    """Adapter extension: markdown tables (name | ... | bare-url) and
+    ### [Name](url) heading entries, missed by the list-link parser."""
+    import hashlib
+    text = Path(path).read_text(errors='ignore')
+    out, section = [], ''
+    for line in text.splitlines():
+        h = re.match(r'^#{2,3}\s+(.*)', line)
+        if h and not re.search(r'\]\(https?://', line):
+            section = re.sub(r'[*`]', '', h.group(1)).strip()
+            continue
+        title = url = None
+        m = re.match(r'^#{2,4}\s+\[([^\]]+)\]\((https?://[^)]+)\)', line)
+        if m:
+            title, url = m.group(1), m.group(2)
+        elif line.strip().startswith('|') and 'http' in line:
+            cells = [c.strip() for c in line.strip().strip('|').split('|')]
+            urls = re.findall(r'https?://[^\s|)]+', line)
+            if cells and urls and not set(cells[0]) <= set('-: '):
+                title = re.sub(r'[*`\[\]]', '', cells[0]).strip()
+                url = urls[-1].rstrip('.,')
+        if title and url and len(title) > 2:
+            out.append({
+                'title': title, 'intro': '', 'entry_url': url,
+                'source': source_id, 'adapter': 'public-collection',
+                'upstream_section': section, 'category': category,
+                'collected_at': date.today().isoformat(),
+                'verify_status': 'collected-pending-processing',
+                'conditions': '', 'expires': None,
+                'suggested_node': category, 'tags': [category],
+                'content_hash': hashlib.sha256(
+                    f'{title}|{url}|{section}'.encode()).hexdigest()})
+    return out
