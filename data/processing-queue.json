@@ -1,5 +1,5 @@
 {
- "count": 1082,
+ "count": 1318,
  "note": "Candidates for processing into the private library. Processing = dedupe, verify entry, tag, assign node.",
  "entries": [
   {
@@ -20558,6 +20558,4490 @@
     "free-services"
    ],
    "content_hash": "aaf838b857c531649bf5d2ecd63bb99af384b335dea72d3802e2e5aabaf2df50",
+   "in_private_library": false
+  },
+  {
+   "title": "Compare all Prezi education plan features.",
+   "intro": "",
+   "entry_url": "https://prezi.com/gts/pricing/#feature-matrices",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Software & Productivity Tools",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "c665302cf2d50c3bf6c3d2472bc13514816072997dcd1d6fbe81dec030e444f5",
+   "in_private_library": false
+  },
+  {
+   "title": "figma.com/education",
+   "intro": "",
+   "entry_url": "https://www.figma.com/education/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Free Online Tools via University License",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "e0f4a00ddb3808c2fa30f7274283f44b282fea075f99dae5bbc8a14da39a5f1f",
+   "in_private_library": false
+  },
+  {
+   "title": "Overleaf Campus",
+   "intro": "",
+   "entry_url": "https://www.overleaf.com/edu",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Free Online Tools via University License",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "eabe66ffadfc1bdf775bb442e6d25329f69ebea3b3b0cb148b921f5462a557ba",
+   "in_private_library": false
+  },
+  {
+   "title": "UNiDAYS",
+   "intro": "",
+   "entry_url": "https://www.myunidays.com",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Discount Aggregators",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "26c9b7f74b74a2ba0ce9791353f4a73b88dd4b6d9fc4ea3351ef351820f4bdfc",
+   "in_private_library": false
+  },
+  {
+   "title": "Student Beans",
+   "intro": "",
+   "entry_url": "https://www.studentbeans.com/us",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Discount Aggregators",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4cf93b7117af99063e4cb1cd505b97c55258cfecef7578bff28610e23157b3a3",
+   "in_private_library": false
+  },
+  {
+   "title": "ID.me",
+   "intro": "",
+   "entry_url": "https://www.id.me/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "Discount Aggregators",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "5318be365c34fe7d52ce9d7cdf036a59ccccfd529ee9a00af799e626efef7a5a",
+   "in_private_library": false
+  },
+  {
+   "title": "NBC Selected – 35+ Best College Discounts 2026",
+   "intro": "",
+   "entry_url": "https://www.nbcnews.com/select/shopping/best-college-discounts-2026-rcna590001",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "References & Source Articles",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "0f129a21132acc8774a0c0822e8f8604b4e6078ad2c6fad067c30ac20b1983b6",
+   "in_private_library": false
+  },
+  {
+   "title": "Novorésumé – 99+ Stores with Student Discounts",
+   "intro": "",
+   "entry_url": "https://novoresume.com/career-blog/student-discounts",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "References & Source Articles",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "50b5533831721d0db525c27317e3455df5cd04593012f77007a92ff0709ee5a7",
+   "in_private_library": false
+  },
+  {
+   "title": "A Good Movie to Watch – Streaming Services with Student Discounts",
+   "intro": "",
+   "entry_url": "https://agoodmovietowatch.com/student-discounts-streaming-services/",
+   "source": "sdhutchins-awesome-edu-perks",
+   "adapter": "public-collection",
+   "upstream_section": "References & Source Articles",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4071d1d874a7bdc16aa5b1f579519d025ff088489f0d1c9e31ddeb006532ef08",
+   "in_private_library": false
+  },
+  {
+   "title": "PDF compressor",
+   "intro": "",
+   "entry_url": "https://utilifyai.com/tools/pdf-compress/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🤖 AI Tools for Students",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "3f197a405891158a6462b8c509d7f5dff855b3bed2824f41a3cc9c1ee95b1818",
+   "in_private_library": false
+  },
+  {
+   "title": "Awesome Study Tools",
+   "intro": "",
+   "entry_url": "https://github.com/studyarena-com/awesome-study-tools#readme",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔗 Related Lists",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "236cefd1958ec9a6f671308f1e5b54aa225b65c3b386159c073546e7a3f83095",
+   "in_private_library": false
+  },
+  {
+   "title": "AIGuideDZ",
+   "intro": "",
+   "entry_url": "https://aiguidedz.com/ai-guide.html",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔗 Related Lists",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "adf2e9d0a7b781c74270012cc893e7945ecdb195de9b661f326588a330b1ccf7",
+   "in_private_library": false
+  },
+  {
+   "title": "DevDeals Student Discounts",
+   "intro": "",
+   "entry_url": "https://devdeals.dev/student-discounts",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "🔗 Related Lists",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "73f0de17e19c866781a88d416dbc4826a50abf5925394f83deb57da83df6323c",
+   "in_private_library": false
+  },
+  {
+   "title": "Hashnode",
+   "intro": "",
+   "entry_url": "https://hashnode.com/@Shashwat56",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📚 Documentation",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "4cd13395b29e3ad31306988a4f7b2b3d75ae44829ca2116ddebd5f0b0bf7fbaa",
+   "in_private_library": false
+  },
+  {
+   "title": "<img src=\"https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white\" />",
+   "intro": "",
+   "entry_url": "https://github.com/Shashwat-19",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📌 Find me here:",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "5f0041646098af3172ee80ce191f29ab8b0c3a669cd7943ff5b71f642e2d59a3",
+   "in_private_library": false
+  },
+  {
+   "title": "<img src=\"https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white\" />",
+   "intro": "",
+   "entry_url": "https://www.linkedin.com/in/shashwatk1956/",
+   "source": "shashwat-awesome-student-resources",
+   "adapter": "public-collection",
+   "upstream_section": "📌 Find me here:",
+   "category": "student",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "student-benefits",
+   "tags": [
+    "student"
+   ],
+   "content_hash": "8208d0617f23c96414c90012cec8a47b005fa3eea5e01264ed694e49b6879b79",
+   "in_private_library": false
+  },
+  {
+   "title": "![Awesome",
+   "intro": "",
+   "entry_url": "https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "80b71fd5244439e8694de4f40ba7b576bd7c325e149c9aee6f17f1bf4f5ecb5f",
+   "in_private_library": false
+  },
+  {
+   "title": "Akello",
+   "intro": "",
+   "entry_url": "https://github.com/akello-io/akello",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "EHR",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "ad89e04313b7915c3c733619f1efc4a48f73e60954ab8bcc5cde14c53f7b0824",
+   "in_private_library": false
+  },
+  {
+   "title": "Bahmni",
+   "intro": "",
+   "entry_url": "https://www.bahmni.org",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "EHR",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "1ae5436db483a4ba892f926a2288bbfc81cf5cda070bf63c117243c57c0651eb",
+   "in_private_library": false
+  },
+  {
+   "title": "Beda EMR",
+   "intro": "",
+   "entry_url": "https://github.com/beda-software/fhir-emr",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "EHR",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "262a9a5f9326a7b762d5b8bdd930e110d0a8d7bf872b3fd3f73f76393c482966",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenScribe",
+   "intro": "",
+   "entry_url": "https://github.com/sammargolis/OpenScribe",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Scribe",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "5f8468bb3c8c5276279ef16eedcf9ef2fe6b66fad9b0a32675e08670d35846ff",
+   "in_private_library": false
+  },
+  {
+   "title": "Phlox",
+   "intro": "",
+   "entry_url": "https://github.com/bloodworks-io/phlox",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Scribe",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "0989039c9fa10adce9df007b8cf6bb2c8d032f2b9ec6adf24a9142927d7b34ee",
+   "in_private_library": false
+  },
+  {
+   "title": "Continuity of Care Document",
+   "intro": "",
+   "entry_url": "https://www.hl7.org/implement/standards/product_brief.cfm?product_id=7",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Specifications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "325514efd770f15dfec1334d797686cd79515ba04f052b81d95c0c5dcd70148a",
+   "in_private_library": false
+  },
+  {
+   "title": "DICOM Standards Browser",
+   "intro": "",
+   "entry_url": "https://dicom.innolitics.com/ciods",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Specifications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "7b345c16be594afb4b3c656ee27496840e06973e105248476d8a6961a4ed3106",
+   "in_private_library": false
+  },
+  {
+   "title": "FHIR",
+   "intro": "",
+   "entry_url": "https://www.hl7.org/fhir/",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Specifications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "57f793373cee0a74972c7b24fdf43c07f207b7a5aa0a5768e7d94979d6ca3e81",
+   "in_private_library": false
+  },
+  {
+   "title": "open-eObs",
+   "intro": "",
+   "entry_url": "https://openeobs.github.io/",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Nursing",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "965a3013d81d90feb6b18cc3efcfc2c646a0ec6e3eb6411d574f18064b4fddc6",
+   "in_private_library": false
+  },
+  {
+   "title": "3D Slicer",
+   "intro": "",
+   "entry_url": "https://www.slicer.org",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Imaging",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "de91091461ad3ab44de0aa47aaf2516dd79c8584aa6dabbb5977b8244c418772",
+   "in_private_library": false
+  },
+  {
+   "title": "Cornerstone3D",
+   "intro": "",
+   "entry_url": "https://github.com/cornerstonejs/cornerstone3D",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Imaging",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "f633d7bf0cd662c7c7c8658c05fe13df37e1ed234e53eeb0bd2b292974f6db55",
+   "in_private_library": false
+  },
+  {
+   "title": "dcm2niix",
+   "intro": "",
+   "entry_url": "https://github.com/rordenlab/dcm2niix",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Imaging",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "edced406b14359577b7d09db89599625cc84943b09e6989345a0bc37b5bb5579",
+   "in_private_library": false
+  },
+  {
+   "title": "DentalPin",
+   "intro": "",
+   "entry_url": "https://github.com/martinezsalmeron/dentalpin",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Dental",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "b37b13dbc7d3a907de2d2d85c0cacb15f667b34644b5537264f43219738bfa86",
+   "in_private_library": false
+  },
+  {
+   "title": "Open Dental",
+   "intro": "",
+   "entry_url": "https://www.opendental.com",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Dental",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "d55251c22f1e411579aeaa07b5205dd1c034dd4ab72e63a060bc0285296f7fdf",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenMolar",
+   "intro": "",
+   "entry_url": "https://openmolar.com/",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Dental",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "dcd1758b5d0cad576b17250a149b8ee5b50deeec0c818d9926d99d2566c6f31b",
+   "in_private_library": false
+  },
+  {
+   "title": "MISO",
+   "intro": "",
+   "entry_url": "https://github.com/miso-lims/miso-lims",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Laboratory",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "0a9392541c3ed4bf06979f8a0b5931b29c345229f7bb3d745531937657d04294",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenELIS",
+   "intro": "",
+   "entry_url": "https://openelis-global.org",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Laboratory",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "bbc04c050c3719dc28af2f0de44645072400e0ae6a1138a1865c01df90898658",
+   "in_private_library": false
+  },
+  {
+   "title": "SENAITE",
+   "intro": "",
+   "entry_url": "https://www.senaite.com",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Laboratory",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "8497d5b18c41c475e670548fd1693fc89c97a14dda9fa94412995bebaa3e3868",
+   "in_private_library": false
+  },
+  {
+   "title": "API Server",
+   "intro": "",
+   "entry_url": "https://github.com/smart-on-fhir/api-server",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Frameworks",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "1fd0f8548769c0461d1670fdf185e7a29e91e57a7ae72424081bc25a0922ca5b",
+   "in_private_library": false
+  },
+  {
+   "title": "Blaze",
+   "intro": "",
+   "entry_url": "https://github.com/samply/blaze",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Frameworks",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "12a7dcb050afc408e6c1eaf04304e5508680830fe8e280da793e3ae604eee2ca",
+   "in_private_library": false
+  },
+  {
+   "title": "CareKit",
+   "intro": "",
+   "entry_url": "https://github.com/carekit-apple/CareKit/",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Frameworks",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "13902ef14f565430c125e7c2d08ffe7d63833c5c6849de2b6bf3de135767b690",
+   "in_private_library": false
+  },
+  {
+   "title": "Android FHIR SDK",
+   "intro": "",
+   "entry_url": "https://github.com/google/android-fhir",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Libraries",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "86f1aeaee21ded5adeefdbaac5c6a4ca50d3756d48a3217055facec3b5e5d7ec",
+   "in_private_library": false
+  },
+  {
+   "title": "Archie",
+   "intro": "",
+   "entry_url": "https://github.com/openehr/archie",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Libraries",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "b2414a7467e2da466811942ebd7afdaab2b4972996da40d7687f1dc41af02a37",
+   "in_private_library": false
+  },
+  {
+   "title": "Asymmetrik FHIR API Server",
+   "intro": "",
+   "entry_url": "https://github.com/bluehalo/node-fhir-server-core",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Libraries",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "c1f1bea72fe78760935fa72ca1848801541a57fdd7416dc287d519abb0f64aed",
+   "in_private_library": false
+  },
+  {
+   "title": "AirwayLab",
+   "intro": "",
+   "entry_url": "https://github.com/airwaylab-app/airwaylab",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Applications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "19ea187b12721585d30b15efeb81e11cd6d7ef7f2c7e2765acd667a0f3984273",
+   "in_private_library": false
+  },
+  {
+   "title": "CommCare HQ",
+   "intro": "",
+   "entry_url": "https://github.com/dimagi/commcare-hq",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Applications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "09a3750e02616fa13419d787d65d64000bbf05cf7e8d7158459e161e54b213ff",
+   "in_private_library": false
+  },
+  {
+   "title": "Intervention Engine",
+   "intro": "",
+   "entry_url": "https://github.com/intervention-engine/ie",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Applications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "70c603e646f3dd481512f613eff702aee12e731f6ada01c369cd5649be310407",
+   "in_private_library": false
+  },
+  {
+   "title": "AndroidAPS",
+   "intro": "",
+   "entry_url": "https://github.com/nightscout/AndroidAPS",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "PHR",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "bc3c6855032636c79a6f0081c05b0f93c3c464a8166d7f87276ba8350b86d64f",
+   "in_private_library": false
+  },
+  {
+   "title": "HealthLocker",
+   "intro": "",
+   "entry_url": "https://github.com/healthlocker/healthlocker",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "PHR",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "fd97a05725d56b39f528ad59e6c0c4ff409d18fa391366376620be6e3db2a1d2",
+   "in_private_library": false
+  },
+  {
+   "title": "Loop",
+   "intro": "",
+   "entry_url": "https://github.com/LoopKit/Loop",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "PHR",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "8615d904bfc86364c39827b522bf90c30ec0f33d1cbb54d080c587f7e1208c9c",
+   "in_private_library": false
+  },
+  {
+   "title": "Healthcare worker at home",
+   "intro": "",
+   "entry_url": "https://hcw-at-home.com",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Telemedicine",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "4ea0832b224928d1229896d27676f118d63c0a002fc6678bedff23054de85f1c",
+   "in_private_library": false
+  },
+  {
+   "title": "admiral",
+   "intro": "",
+   "entry_url": "https://github.com/pharmaverse/admiral",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Research",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "e0bc272a940234d3ea853aa269d67c705a24bfe9ec09609b9cbca0827ec303f3",
+   "in_private_library": false
+  },
+  {
+   "title": "i2b2",
+   "intro": "",
+   "entry_url": "https://www.i2b2.org",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Research",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "dd8806df8ff91e0cda4b630abd825ed8d781102eec7a3e50c7f99014405e46fc",
+   "in_private_library": false
+  },
+  {
+   "title": "LabKey Server",
+   "intro": "",
+   "entry_url": "https://www.labkey.com/products-services/labkey-server/",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Research",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "07fca65963037720d85a36e0db3f491199eeb93e0398fc5c01d37974d70b5ea0",
+   "in_private_library": false
+  },
+  {
+   "title": "FHIR Converter",
+   "intro": "",
+   "entry_url": "https://github.com/microsoft/FHIR-Converter",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Integration",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "fec40ba6e536bd27349c203c2b504cb7364005637e1435db2032667da45ca175",
+   "in_private_library": false
+  },
+  {
+   "title": "Google HCLS Data Harmonization",
+   "intro": "",
+   "entry_url": "https://github.com/GoogleCloudPlatform/healthcare-data-harmonization",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Integration",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "52fe0342e6f826ad8f395ea5e5beee8eeffbfa2d54a11508ebe946e8e3038e3b",
+   "in_private_library": false
+  },
+  {
+   "title": "LinuxForHealth HL7v2-FHIR Converter",
+   "intro": "",
+   "entry_url": "https://github.com/LinuxForHealth/hl7v2-fhir-converter",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Integration",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "018e3514af23c651e3458d4950265a27b5ccd54d17ac207fd9485884c53ca02a",
+   "in_private_library": false
+  },
+  {
+   "title": "Gluco",
+   "intro": "",
+   "entry_url": "https://github.com/nebulabio/gluco",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Hardware",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "d7e402e9e29e303e0d41acd2164b697171dc8e5af4d018da894478b34cefb411",
+   "in_private_library": false
+  },
+  {
+   "title": "Murgen",
+   "intro": "",
+   "entry_url": "https://hackaday.io/project/9281-murgen-open-source-ultrasound-imaging",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Hardware",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "f073b4a12a588ace214c66a362d0e214758510e83b44d14da079d3f69de69704",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenAPS",
+   "intro": "",
+   "entry_url": "https://openaps.org/",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Hardware",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "331630ad2dddc2562987c6d03f587cc54c81fab004cf667b6277bbbbd189a620",
+   "in_private_library": false
+  },
+  {
+   "title": "ADAM",
+   "intro": "",
+   "entry_url": "https://github.com/bigdatagenomics/adam",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Bioinformatics",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "bf998e7ff9e35758ebfac22c52998073419ed0d2141074971e828c3ccdd53928",
+   "in_private_library": false
+  },
+  {
+   "title": "Bcbio",
+   "intro": "",
+   "entry_url": "https://github.com/bcbio/bcbio-nextgen",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Bioinformatics",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "9d700a34c98e2a8578b54f5ae215f44a5bf5cca3806b6533265946305dd5e0e1",
+   "in_private_library": false
+  },
+  {
+   "title": "cBioPortal",
+   "intro": "",
+   "entry_url": "https://github.com/cBioPortal/cbioportal",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Bioinformatics",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "c9ef2cd815924e47fde15f0b388cb07b232f3cc156bb0c85ecc6fcea963a5c5f",
+   "in_private_library": false
+  },
+  {
+   "title": "Inspired EHRs",
+   "intro": "",
+   "entry_url": "https://github.com/goinvo/EHR",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "2db4636c487a07762c06088733a1ee9c16df73ab0975234fb2d9d4f92c0bddb6",
+   "in_private_library": false
+  },
+  {
+   "title": "Atlas BI Library",
+   "intro": "",
+   "entry_url": "https://github.com/atlas-bi/Library",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Data",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "e91db544ae492271287526367e4104d6c17848340919ff907646f6f7d9af0fbb",
+   "in_private_library": false
+  },
+  {
+   "title": "Cedar",
+   "intro": "",
+   "entry_url": "https://github.com/mitre/cedar",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Data",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "5de16545eabce6d10fdc191fcda495046e6dd7a0cda74998dac4790edb5c6167",
+   "in_private_library": false
+  },
+  {
+   "title": "cTAKES",
+   "intro": "",
+   "entry_url": "https://ctakes.apache.org/",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Data",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "21c3f38dd3a270e2c8ac354e5b28fa0bb52f4ff4781d3e55a3a45c176f312328",
+   "in_private_library": false
+  },
+  {
+   "title": "Medical Data for Machine Learning",
+   "intro": "",
+   "entry_url": "https://github.com/beamandrew/medical-data",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Datasets",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "4b9abe49a1c063a2511aaaa0ed585327c96d3b441cffec8bfd0f10fe306fd41d",
+   "in_private_library": false
+  },
+  {
+   "title": "Determinants of Health",
+   "intro": "",
+   "entry_url": "https://github.com/goinvo/HealthDeterminants",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Design",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "99a3feffb870fa01ad1fa92c2779d99c427b35c1c0660dbf7d43f81f31f398df",
+   "in_private_library": false
+  },
+  {
+   "title": "Health Icons",
+   "intro": "",
+   "entry_url": "https://github.com/resolvetosavelives/healthicons",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Design",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "c78f6c6ca16dc0cd8578861f359423378b4e7a591a111068afd81ae7a25b078d",
+   "in_private_library": false
+  },
+  {
+   "title": "MEDIC Client Registry RI",
+   "intro": "",
+   "entry_url": "https://github.com/MohawkMEDIC/client-registry",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "EMPI",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "f3b952c386da8e4f6fb35685503a94e30c5eedb3272409a40d20ee58465540d2",
+   "in_private_library": false
+  },
+  {
+   "title": "MedicalGPT",
+   "intro": "",
+   "entry_url": "https://github.com/shibing624/MedicalGPT/blob/main/README_EN.md",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Machine learning",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "05f92facb775ffae52db83ee0d34b0fd4df046a696e2221ae56a976ae3136d3b",
+   "in_private_library": false
+  },
+  {
+   "title": "MONAI",
+   "intro": "",
+   "entry_url": "https://github.com/Project-MONAI/MONAI",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Machine learning",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "dbd2e9b6bfbd292bf15fe0ac38d0747f4c68470b536455f9c6a3f1b4a5a397da",
+   "in_private_library": false
+  },
+  {
+   "title": "nnU-Net",
+   "intro": "",
+   "entry_url": "https://github.com/MIC-DKFZ/nnUNet",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Machine learning",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "059bc49cc230101a0a15f047a674e4c84aab56174121c4df04c970d52aba8e24",
+   "in_private_library": false
+  },
+  {
+   "title": "HealthStack",
+   "intro": "",
+   "entry_url": "https://github.com/the-momentum/healthstack",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Compliance",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "90f163a4df4261b7fd623b41b25c43fdb45d2e7dca11e671b329e3b2e996e0cf",
+   "in_private_library": false
+  },
+  {
+   "title": "Tapirx",
+   "intro": "",
+   "entry_url": "https://github.com/virtalabs/tapirx",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Asset Management",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "97395e12baa9c3e3681d3e168e2df8df8033baef61204cb63cc616e82775b5ae",
+   "in_private_library": false
+  },
+  {
+   "title": "ID3C",
+   "intro": "",
+   "entry_url": "https://github.com/seattleflu/id3c",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Logistics",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "73040c833d8c950c0c8ba4f1f3ad6f7e83c843df97ad3721eda37301dbec6a79",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenBoxes",
+   "intro": "",
+   "entry_url": "https://github.com/openboxes/openboxes",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Logistics",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "d1c07678c1e1f11c3f2f07eab61a56d46649fc7226569cf3e1278fcca05d9af9",
+   "in_private_library": false
+  },
+  {
+   "title": "OpenLMIS",
+   "intro": "",
+   "entry_url": "https://openlmis.org",
+   "source": "kakoni-awesome-healthcare",
+   "adapter": "public-collection",
+   "upstream_section": "Logistics",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "c09b889f039c96b8fc201c047e2ee12841ff58038cfa7d8f069ac294fda3a901",
+   "in_private_library": false
+  },
+  {
+   "title": "To Write Love on Her Arms – Find Help",
+   "intro": "",
+   "entry_url": "https://twloha.com/find-help/international-resources/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "About",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "bac4dd14b1f048db2b56847e9957a3d9fa30ddff38fd75d06a458504b5fb280e",
+   "in_private_library": false
+  },
+  {
+   "title": "International Association for Suicide Prevention – Crisis Centres",
+   "intro": "",
+   "entry_url": "https://www.iasp.info/resources/Crisis_Centres/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "About",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "a08598e860bfc5e611d114af93cfd9c5ebe0f076f72d6ab1f125c66b50ea240e",
+   "in_private_library": false
+  },
+  {
+   "title": "Calm",
+   "intro": "",
+   "entry_url": "https://www.calm.com",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Applications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "0fa07446024c4eea8e1b4c6c7a03876b2e3b31b0408959c6000e939e4fc731a2",
+   "in_private_library": false
+  },
+  {
+   "title": "Cope Notes",
+   "intro": "",
+   "entry_url": "https://www.copenotes.com",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Applications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "7d4b20220689c0d136f82a9bcfe7e34457336ae571b540b0f0a4e67f91293093",
+   "in_private_library": false
+  },
+  {
+   "title": "EmoBay",
+   "intro": "",
+   "entry_url": "https://emobay.org",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Applications",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "63a87ca33bb565ffea208e293acc637b46e7455732cbc87b6d66dbc96ba64f02",
+   "in_private_library": false
+  },
+  {
+   "title": "A Programmers Guide To Stress",
+   "intro": "",
+   "entry_url": "http://codingmindfully.com/a-programmers-guide-to-stress/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Articles",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "be72169613b9f4c64f38b96727cffa9bf606ac28461a18cf07cdc81721b438d9",
+   "in_private_library": false
+  },
+  {
+   "title": "Are You More Than Okay: The State Of Mental Health In Tech In 2016",
+   "intro": "",
+   "entry_url": "https://modelviewculture.com/pieces/are-you-more-than-okay-the-state-of-mental-health-in-tech-in-2016",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Articles",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "0fa25bf3d991220d1f70258c89e846e1fedb151048eff0959d861f2ff75e50b4",
+   "in_private_library": false
+  },
+  {
+   "title": "Beating Burnout: A Guide For Supporting Mental Health At Work",
+   "intro": "",
+   "entry_url": "https://almanac.io/docs/beating-burnout-a-guide-for-supporting-mental-health-at-work-yDLKVF3uJtMdshcZG37HP7OHpAczogYX",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Articles",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "a0177b4a78ba67b0a33e6371a2b3ac994878b56f8919de45ff1293cb005a560f",
+   "in_private_library": false
+  },
+  {
+   "title": "Brotopia: Breaking Up the Boys’ Club of Silicon Valley",
+   "intro": "",
+   "entry_url": "https://www.amazon.com/Brotopia-Breaking-Boys-Club-Silicon-Valley/dp/0735213534",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "76c2b1ad7b8126aec6f1bb9e3fd4eea6162955b0caa2d2cd9a70738f1cc55b17",
+   "in_private_library": false
+  },
+  {
+   "title": "Building a Startup Without Going Crazy",
+   "intro": "",
+   "entry_url": "https://www.amazon.com/Building-Startup-Without-Going-Crazy/dp/946126643X",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "f00177450a946b38accbdffc0bf3df682433a5b8a1fa82bd4be07e0b28754139",
+   "in_private_library": false
+  },
+  {
+   "title": "Burn Rate: Launching a Startup and Losing My Mind",
+   "intro": "",
+   "entry_url": "https://www.amazon.com/Burn-Rate-Launching-Startup-Losing/dp/0593238265",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "57fa156e848e641d9221f09a7729879a2be7f81206fd237b5328e29405d51926",
+   "in_private_library": false
+  },
+  {
+   "title": "Behavioral Health Tech",
+   "intro": "",
+   "entry_url": "https://behavioralhealthtech.com",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Conferences",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "09c5daf295b64b9a88fbabda00a81bee3797e207f676f14aa8916a8076f1ddab",
+   "in_private_library": false
+  },
+  {
+   "title": "Computing And Mental Health",
+   "intro": "",
+   "entry_url": "http://mentalhealth.media.mit.edu/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Conferences",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "661659531b1b493a394b97824a5c60acb767a12137890dda0ba0f1fc2681fb5b",
+   "in_private_library": false
+  },
+  {
+   "title": "Heartifacts",
+   "intro": "",
+   "entry_url": "https://heartifacts.codeandsupply.co/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Conferences",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "685838a87c507466bcee8073e2bbadb08e777458b4d8736d0c9e50e70a400250",
+   "in_private_library": false
+  },
+  {
+   "title": "Berlin Mental Health Support Group",
+   "intro": "",
+   "entry_url": "https://www.meetup.com/berlin-mental-health-support-group/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Meetups",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "bd1e25cd9bf55aa78c41ff836a91263efdb486858960a4d0e2cc8d6d5fed2a7b",
+   "in_private_library": false
+  },
+  {
+   "title": "Thought Tech",
+   "intro": "",
+   "entry_url": "https://www.meetup.com/thought-tech/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Meetups",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "61df61d403e5974cdfb1bf9d46b83dc1678b843ee1b0ef2e2bea25123cd20936",
+   "in_private_library": false
+  },
+  {
+   "title": "Wellness for People in Tech",
+   "intro": "",
+   "entry_url": "https://www.meetup.com/wellness-for-people-in-tech/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Meetups",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "62d0783ac32af909b4ea891e135ceb14ae3fd820a53f354b1499664383718690",
+   "in_private_library": false
+  },
+  {
+   "title": "Black Minds Matter",
+   "intro": "",
+   "entry_url": "http://blackmindsmatter.co.uk/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Organizations",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "efabe538e3a8b93ab8633170a251cc56420dbb1cd6fbb7929a883288e026224c",
+   "in_private_library": false
+  },
+  {
+   "title": "Black Therapists Rock",
+   "intro": "",
+   "entry_url": "https://www.blacktherapistsrock.com/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Organizations",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "ac938f3ea72ea6232885ab9bc88fd299f9b053ffc759041749a882ac9e921ab7",
+   "in_private_library": false
+  },
+  {
+   "title": "The Black, African, and Asian Therapy Network",
+   "intro": "",
+   "entry_url": "https://www.baatn.org.uk/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Organizations",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "5510bd9ce14e4c9f6d44a6196b8b8e9aac7ccc2b0bfd62783c2d218a3b12eb07",
+   "in_private_library": false
+  },
+  {
+   "title": "Destigmatizing Mental Health in the Tech Industry",
+   "intro": "",
+   "entry_url": "https://hanselminutes.com/728",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Podcasts",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "bcee3f10f9754d3a7f7708fc2ce45ab344fe56303e084aada965d3730782f942",
+   "in_private_library": false
+  },
+  {
+   "title": "Emotional Intelligence And Ethics In Tech",
+   "intro": "",
+   "entry_url": "http://happyporchradio.com/season-4-episode-3-april-wensel/",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Podcasts",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "c5a0f29b0d33f8fe57be8e2e0c12b4df8603e07650294b0d377ce6707a3f3a41",
+   "in_private_library": false
+  },
+  {
+   "title": "Mental Health in Tech",
+   "intro": "",
+   "entry_url": "https://anchor.fm/mental-health-in-tech",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Podcasts",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "038a41836f5aef60734ddc69246e1cef6031ea500c67f13365ccb4c9c9c5ec4f",
+   "in_private_library": false
+  },
+  {
+   "title": "A Conversation About Mental Health In Tech - Distill 2014",
+   "intro": "",
+   "entry_url": "https://vimeo.com/105802592",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Talks",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "19b162edabb29ef54b9c8e19919f000bdd1a168f465b265d0255cd06159c35f2",
+   "in_private_library": false
+  },
+  {
+   "title": "Advocating For Mental Health At Work - AnxietyTech 2018",
+   "intro": "",
+   "entry_url": "https://www.youtube.com/watch?v=GfTSrtJgemQ",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Talks",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "e3a6008ed0aef3f559b1e0ef8fab2e85ca0e78d890b3ad42b331851740d9e78f",
+   "in_private_library": false
+  },
+  {
+   "title": "CONTRIBUTING",
+   "intro": "",
+   "entry_url": "https://github.com/dreamingechoes/awesome-mental-health/blob/master/.github/CONTRIBUTING.md",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Contributing",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "7d8d54ed209a20b75a9a93ed5981e6423fa2ec8ec2f0f90f2f6f4ab116916524",
+   "in_private_library": false
+  },
+  {
+   "title": "here",
+   "intro": "",
+   "entry_url": "https://github.com/dreamingechoes/awesome-mental-health/blob/master/CONTRIBUTORS.md",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Contributing",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "f23298fbcb52b2bfa68fbdac706c76f15435cfc6f35424bb83b4bcd6e06166a4",
+   "in_private_library": false
+  },
+  {
+   "title": "Code of Conduct",
+   "intro": "",
+   "entry_url": "https://github.com/dreamingechoes/awesome-mental-health/blob/master/CODE_OF_CONDUCT.md",
+   "source": "dreamingechoes-awesome-mental-health",
+   "adapter": "public-collection",
+   "upstream_section": "Contributing",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "2665c50cbbe4d8d8de0a614daf1184bcf4f75a6cfedce1486088e3bd2784d818",
+   "in_private_library": false
+  },
+  {
+   "title": "Spanish/Castellano",
+   "intro": "",
+   "entry_url": "https://github.com/davidpelayo/awesome-parenting/blob/master/es/README.md",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "b94d4f9ab251c8c0a19ce68bb254769bdc769fc2a9232ba22442368692c4a495",
+   "in_private_library": false
+  },
+  {
+   "title": "Portuguese/Português",
+   "intro": "",
+   "entry_url": "https://github.com/davidpelayo/awesome-parenting/blob/master/pt/README.md",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "82fe585d814e04d1c477622499e3f4bfc15bb2c92f901a7b13e7d261598f81d9",
+   "in_private_library": false
+  },
+  {
+   "title": "French/Français",
+   "intro": "",
+   "entry_url": "https://github.com/davidpelayo/awesome-parenting/blob/master/fr/README.md",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "4b711bd8081ec1d1913f1994edd59d855b5ebaaba9dfd52772eab9a9bfe356e8",
+   "in_private_library": false
+  },
+  {
+   "title": "Italian/Italiano",
+   "intro": "",
+   "entry_url": "https://github.com/davidpelayo/awesome-parenting/blob/master/it/README.md",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "ef48666756db561cd8c48209af82bdf953b64fb68778cf3fd3c2654ceb5315aa",
+   "in_private_library": false
+  },
+  {
+   "title": "Catalan/Català",
+   "intro": "",
+   "entry_url": "https://github.com/davidpelayo/awesome-parenting/blob/master/ca/README.md",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "6b1b7b67766a04a268ffc204dd21d2832647a46c28bf406d9d68e1b119276cac",
+   "in_private_library": false
+  },
+  {
+   "title": "German/Deutsch",
+   "intro": "",
+   "entry_url": "https://github.com/davidpelayo/awesome-parenting/blob/master/de/README.md",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "937e10c0ec78299998bdb453db838b02dc3c12b0c76f1c8db721e113d5d71b7a",
+   "in_private_library": false
+  },
+  {
+   "title": "Ask HN: Any good collaboratively built documentation on good parenting?",
+   "intro": "",
+   "entry_url": "https://news.ycombinator.com/item?id=17023693",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "94d66eea333319bf03d078581984d24a32faaae711e6d92d1066b2853868c627",
+   "in_private_library": false
+  },
+  {
+   "title": "Janet Lansbury - Elevating Child Care",
+   "intro": "",
+   "entry_url": "http://www.janetlansbury.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "65d6e5951c6717d431d232b24d1b5c1f5e2de037714f6a07d3f70eaeb13ec744",
+   "in_private_library": false
+  },
+  {
+   "title": "Hand in Hand Parenting",
+   "intro": "",
+   "entry_url": "https://www.handinhandparenting.org/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "e5c826a9a3623ec1256b017c8ae1b145f86baf039e088f1c08ef3e905a224843",
+   "in_private_library": false
+  },
+  {
+   "title": "Fatherly - Parenting, news and advice for dads",
+   "intro": "",
+   "entry_url": "https://www.fatherly.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "f8e57b7b28029859ecae2d891e10eb38c942c30b72e6c0f870b1358dcb2f5262",
+   "in_private_library": false
+  },
+  {
+   "title": "Dad.info - Support for fathers",
+   "intro": "",
+   "entry_url": "https://dad.info/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "771093067390eab59b1deaf8b744b5819da524f9ff8537ca5ad6482a82c6b350",
+   "in_private_library": false
+  },
+  {
+   "title": "Fathers.com - The National Center for Fathering",
+   "intro": "",
+   "entry_url": "https://fathers.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "e705a3949c401810656df3f551ee8f6d41becc3ce52c070f92b52c888214fc53",
+   "in_private_library": false
+  },
+  {
+   "title": "HealthyChildren.org - American Academy of Pediatrics",
+   "intro": "",
+   "entry_url": "https://www.healthychildren.org/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "1f4433f9d9f6ab350805d384d21760b4e8c6a170f61ecbc400f8b81e01dcb033",
+   "in_private_library": false
+  },
+  {
+   "title": "The Bump",
+   "intro": "",
+   "entry_url": "https://www.thebump.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "a1199f592e892570d42e693b0e10ce027cd9a24285f2732c0b30b799e5765a9e",
+   "in_private_library": false
+  },
+  {
+   "title": "PBS Parents",
+   "intro": "",
+   "entry_url": "https://www.pbs.org/parents/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "9786f2b74ccffea709b189c1e19217784f624b4635dc6d0abe14e21e31830243",
+   "in_private_library": false
+  },
+  {
+   "title": "Parenting Science",
+   "intro": "",
+   "entry_url": "https://parentingscience.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "7f9d152e47001c425baabdc3d20beee839ceb51460580265411b6fcbf1720948",
+   "in_private_library": false
+  },
+  {
+   "title": "parenting.stackexchange.com",
+   "intro": "",
+   "entry_url": "https://parenting.stackexchange.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Platforms",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "531d20f9e3ac958afc05a51b1620f7def594dc03df63ea29a6f15f260e84fbbb",
+   "in_private_library": false
+  },
+  {
+   "title": "Winnie",
+   "intro": "",
+   "entry_url": "https://winnie.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Platforms",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "0f2e0c4710ca8b321bf0c0512bcd4a07b42c58a2f3a18dda664bcbae3e8ca95d",
+   "in_private_library": false
+  },
+  {
+   "title": "Reddit r/daddit",
+   "intro": "",
+   "entry_url": "https://www.reddit.com/r/daddit/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Platforms",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "1aaf2a024e18bc14b491f99a67010440250562bcb403c74ba70788b25c82c8bf",
+   "in_private_library": false
+  },
+  {
+   "title": "Reddit r/NewParents",
+   "intro": "",
+   "entry_url": "https://www.reddit.com/r/NewParents/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Platforms",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "6a265281f60628ca48819f5f23ccc3e44a5efa95efe11fa15e7ed6978b625e64",
+   "in_private_library": false
+  },
+  {
+   "title": "BabyCenter",
+   "intro": "",
+   "entry_url": "https://www.babycenter.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Platforms",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "18fd5e42c676b1d00d440293a9438122da63f432a2d50e6c8cbceaf7cb5bb589",
+   "in_private_library": false
+  },
+  {
+   "title": "What to Expect",
+   "intro": "",
+   "entry_url": "https://www.whattoexpect.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Platforms",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "f67a25d5ffee9d74229e01b95078ac2c25887f62573daa267559ffd626120c2c",
+   "in_private_library": false
+  },
+  {
+   "title": "Between Parent and Child - H. G. Ginott",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/256004.Between_Parent_and_Child",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "a0f50b1aa7f4f30f88cd9df32a7c03fe5f15fb4baab4394308f4f6d887395b54",
+   "in_private_library": false
+  },
+  {
+   "title": "The Pocket Parent - Gail Reichlin & Caroline Winkler",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/581287.The_Pocket_Parent",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "ae9e2e545f62b8befd5ae7a9b1224c5d2e729ecd5688b60304cc2c37067b7116",
+   "in_private_library": false
+  },
+  {
+   "title": "The Gardener and the Carpenter",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/28595855-the-gardener-and-the-carpenter",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "c670160314bf7f5ceb7d93b129440fc445d7535ec9e18a44c9ff9190296890e1",
+   "in_private_library": false
+  },
+  {
+   "title": "Selfish Reasons to Have More Kids",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/10266902-selfish-reasons-to-have-more-kids",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "7480048afd3462476760b7cdac93741081bcae5355f334e70077ab57c0d860bc",
+   "in_private_library": false
+  },
+  {
+   "title": "The Well-Behaved Child: Discipline That Really Works!",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/6908356-the-well-behaved-child",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "886851bd10b79c83d7b913cd5f08da40386c77959ce66ac9d82655be22c86a55",
+   "in_private_library": false
+  },
+  {
+   "title": "Raising An Emotionally Intelligent Child",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/213186.Raising_An_Emotionally_Intelligent_Child",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "26d21d6ac5ee1742f9f7189b850405c9f0a477bf85a4aafef8e73b95bfc3ca38",
+   "in_private_library": false
+  },
+  {
+   "title": "And Baby Makes Three",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/16083932-and-baby-makes-three",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "4f31b7d6ffbe8a49c502d5436fe11f68dd46b92e42df26f309df36bc3ac402e0",
+   "in_private_library": false
+  },
+  {
+   "title": "The Rational Male - Positive Masculinity",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/35832854-the-rational-male---positive-masculinity",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d82f08437c97134573926bc251498e3861209ac23fbf416f4541180512581a74",
+   "in_private_library": false
+  },
+  {
+   "title": "How to Talk so Kids Will Listen. And Listen So Kids Will Talk",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/769016.How_to_Talk_So_Kids_Will_Listen_Listen_So_Kids_Will_Talk",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "17ab9090835e9175dd9fdcc3e840abd801d4d7b59e3c21fc521b14e6a36ed9ef",
+   "in_private_library": false
+  },
+  {
+   "title": "Smart But Scattered",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/6053700-smart-but-scattered",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "87f9f7e99fb6cf3a49497c0194fa9066da6a0e16f1ffeedea42e0782bf50d36b",
+   "in_private_library": false
+  },
+  {
+   "title": "Parent Effectiveness Training",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/165548.Parent_Effectiveness_Training",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "24d4aeff8ea1070864fff4d3e1bcfc1bc3d88c98f7075bc58c662eb90cef89b2",
+   "in_private_library": false
+  },
+  {
+   "title": "The Whole-Brain Child - Daniel J. Siegel",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/10353369-the-whole-brain-child",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "6dc057dd0aa1cb403de36939b746865a64e28b988420d209fa52dad0f17e66a1",
+   "in_private_library": false
+  },
+  {
+   "title": "No-Drama Discipline - Daniel J. Siegel",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/40873423-no-drama-discipline",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "06cea9df942d4bf5199eeb9e4569874b8e66b3e290d78014f9fd935c20a265eb",
+   "in_private_library": false
+  },
+  {
+   "title": "Simplicity Parenting - Kim John Payne",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/6129974-simplicity-parenting",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "bd56f3fd587b3972b727ddacd59bc3d15b69d6e346544c333fca6b76eaff478d",
+   "in_private_library": false
+  },
+  {
+   "title": "The Anxious Generation - Jonathan Haidt",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/171681821-the-anxious-generation",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "209b69d25ffe04d8182ac37cc88f79fa2c8052aab4231fbe223911ca263bee45",
+   "in_private_library": false
+  },
+  {
+   "title": "Siblings Without Rivalry - Adele Faber & Elaine Mazlish",
+   "intro": "",
+   "entry_url": "https://www.goodreads.com/book/show/12816644-siblings-without-rivalry",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Books",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d058670bf81a5fc38676f72737fc5c02cea8bcadb8a538c0d183cc0bd1c055f4",
+   "in_private_library": false
+  },
+  {
+   "title": "Montessori",
+   "intro": "",
+   "entry_url": "https://en.wikipedia.org/wiki/Montessori_education",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Preschool",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "39c6b4186f858df536643b1be67961f0552dbe21f26c6fe3423403e60e380f39",
+   "in_private_library": false
+  },
+  {
+   "title": "Waldorf",
+   "intro": "",
+   "entry_url": "https://en.wikipedia.org/wiki/Waldorf_education",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Preschool",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "85344a61a70bdc1282f20bc2b7308dfd639c7a5cbe1760c9f344c9349a6d1e31",
+   "in_private_library": false
+  },
+  {
+   "title": "Reggio Emilia",
+   "intro": "",
+   "entry_url": "https://en.wikipedia.org/wiki/Reggio_Emilia_approach",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Preschool",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "9c821f7b16f8d3ee1d076cb911217997c5757d957b285655fbcaab1354d406ae",
+   "in_private_library": false
+  },
+  {
+   "title": "Special Time",
+   "intro": "",
+   "entry_url": "https://www.handinhandparenting.org/article/how-special-time-makes-children-content/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "9f67ed57cb89e86e61c8e6420d8187159907886217c48012feb3deb2aa85bc15",
+   "in_private_library": false
+  },
+  {
+   "title": "Staylistening",
+   "intro": "",
+   "entry_url": "https://www.handinhandparenting.org/article/what-to-say-during-staylistening/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "793068fa0bef7b97ac4ea4f9e10b09b0da88acba85f3047003c80d199daa3833",
+   "in_private_library": false
+  },
+  {
+   "title": "Concrete Pictorial Abstract",
+   "intro": "",
+   "entry_url": "https://mathsnoproblem.com/en/the-maths/teaching-methods/concrete-pictorial-abstract/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "b524fb39b823fe1a755b1dfd8c6b41601a498722fc744785ae9d35886fac452e",
+   "in_private_library": false
+  },
+  {
+   "title": "Project Based Education",
+   "intro": "",
+   "entry_url": "https://en.wikipedia.org/wiki/Project-based_learning",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "f0d74f816bf22dbf31e6522cd1d723bb96a3666eeec3453d7bb09eab09deaead",
+   "in_private_library": false
+  },
+  {
+   "title": "Alternative Education",
+   "intro": "",
+   "entry_url": "https://en.wikipedia.org/wiki/Alternative_education",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "51dbea212cce8bf0986085e5a7cdac3154f3e7ef4b7a184934f3e6ebc8dd2d9c",
+   "in_private_library": false
+  },
+  {
+   "title": "Positive Discipline",
+   "intro": "",
+   "entry_url": "https://www.positivediscipline.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "594b4b49523c70a49d6f65c908464ee23fc3518cfb43c8886ca6a128ecaaee96",
+   "in_private_library": false
+  },
+  {
+   "title": "RIE Parenting (Resources for Infant Educarers)",
+   "intro": "",
+   "entry_url": "https://www.rie.org/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "3c666559cd178f33d9989c35891142aa07b6ccd54e34e3e835322d6d51dd17f8",
+   "in_private_library": false
+  },
+  {
+   "title": "Attachment Parenting",
+   "intro": "",
+   "entry_url": "https://www.attachmentparenting.org/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "ac786c43830828a0b8ffc1a83ba99da43b235b3d9f731a7173f96f84d322566a",
+   "in_private_library": false
+  },
+  {
+   "title": "Growth Mindset Parenting",
+   "intro": "",
+   "entry_url": "https://www.mindsetworks.com/parents/growth-mindset-parenting",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "08c262135c89f12d942dd17d1030fff84f9fbd3303ad377aa60d1c781a62934e",
+   "in_private_library": false
+  },
+  {
+   "title": "AQ Kids — Resilience Quiz",
+   "intro": "",
+   "entry_url": "https://ordinarymantrying.com/tools/aq-kids/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Uncategorized",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "6d27b51d67195e35552976ae7c546531cea3525858952ced8bb977781261eefd",
+   "in_private_library": false
+  },
+  {
+   "title": "Scientific Secrets for Raising Kids Who Thrive",
+   "intro": "",
+   "entry_url": "https://www.thegreatcourses.com/courses/scientific-secrets-for-raising-kids-who-thrive.html",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Courses",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "a69482543463b06e5a9118c29fb5798e59c029b78d352e5fde306f0d86b60945",
+   "in_private_library": false
+  },
+  {
+   "title": "Positive Parenting Solutions",
+   "intro": "",
+   "entry_url": "https://www.positiveparentingsolutions.com/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Courses",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "abe82451ede1af6d11c6f50418a28b8ca8904869860ca21e3e391dca25300d7e",
+   "in_private_library": false
+  },
+  {
+   "title": "Coursera - Everyday Parenting: The ABCs of Child Rearing",
+   "intro": "",
+   "entry_url": "https://www.coursera.org/learn/everyday-parenting",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Courses",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "77c0c6debd675a5a8ddd01690523a788697a1f0eccef41a3103621e6eda27430",
+   "in_private_library": false
+  },
+  {
+   "title": "Love and Logic - Online Courses for Parents",
+   "intro": "",
+   "entry_url": "https://www.loveandlogic.com/collections/online-courses-for-parents",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Courses",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "1bd70fb2e4b63b1be77b00813762f96e829461f5606116872e37be5c05d98ee3",
+   "in_private_library": false
+  },
+  {
+   "title": "Active Parenting - Online Parenting Classes",
+   "intro": "",
+   "entry_url": "https://activeparenting.com/for-parents/for-parents-online-parenting-classes/",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Courses",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "24aefa59714523ec577ede8689b613f39676bad3abcf694b439ae80707fac0ef",
+   "in_private_library": false
+  },
+  {
+   "title": "edX - Parenting Courses",
+   "intro": "",
+   "entry_url": "https://www.edx.org/learn/parenting",
+   "source": "davidpelayo-awesome-parenting",
+   "adapter": "public-collection",
+   "upstream_section": "Courses",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "0abce5162c8cb38ff18e0d667e66d2f31bf0001a77970d56ad06e71da9b51467",
+   "in_private_library": false
+  },
+  {
+   "title": "Awesome",
+   "intro": "",
+   "entry_url": "https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "4d9931bd534ad93dcf781e1fb1f1b2a0e1238944b77f94b6574cf2745f6e1dfb",
+   "in_private_library": false
+  },
+  {
+   "title": "![Lint YAML",
+   "intro": "",
+   "entry_url": "https://github.com/ashishb/personal-finance-awesome/actions/workflows/lint-yaml.yaml/badge.svg",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "3b57fa26cdd29c162fd5b89ae25afbc9578d7beee5234453cccc0495baa2564a",
+   "in_private_library": false
+  },
+  {
+   "title": "![Lint Shell scripts",
+   "intro": "",
+   "entry_url": "https://github.com/ashishb/personal-finance-awesome/actions/workflows/lint-shell-script.yaml/badge.svg",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "6b1babd7e2653f384f4c0f101acf9154d668c87d96ee2e4566bfd0e22bc2a381",
+   "in_private_library": false
+  },
+  {
+   "title": "Wealthfront",
+   "intro": "",
+   "entry_url": "https://www.wealthfront.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Robo advisors",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "66a45edcb8355475e6e8c09c29d11a9838d8c6ae093e57caaa7918d3a1d6052d",
+   "in_private_library": false
+  },
+  {
+   "title": "Betterment",
+   "intro": "",
+   "entry_url": "https://www.betterment.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Robo advisors",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "8a877589a462e151a61515ac674ec9ed5057ce60119e685357c7c43a060bc0ce",
+   "in_private_library": false
+  },
+  {
+   "title": "Wise Banyan",
+   "intro": "",
+   "entry_url": "https://wisebanyan.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Robo advisors",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "095dbc142c3e38e109c583f2c58589fad82fb31aa78967e20012f01c916b0f4e",
+   "in_private_library": false
+  },
+  {
+   "title": "Aspiration",
+   "intro": "",
+   "entry_url": "https://www.aspiration.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Non-robo advisors",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "8dd763bd99a8df47d6f766dfc17655f3a7fbe9d1fa738d206ad5a97ec825f089",
+   "in_private_library": false
+  },
+  {
+   "title": "Personal Capital",
+   "intro": "",
+   "entry_url": "https://www.personalcapital.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Non-robo advisors",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "5d792a460a92a61846c851814d095d91d61776f42ccb7e62d78100b510d30fc9",
+   "in_private_library": false
+  },
+  {
+   "title": "Instavest",
+   "intro": "",
+   "entry_url": "https://instavest.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Non-robo advisors",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "82c5d8f4616b779a4bf3482ca40e6d89f0e04bfd563669b1a1c1d437be56b365",
+   "in_private_library": false
+  },
+  {
+   "title": "Vanguard",
+   "intro": "",
+   "entry_url": "https://www.vanguard.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Notable online brokers",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "b431c784cf489e0cc0a2aae17da7d950c162d9499bcff4be56b1ff3b6ed7b59c",
+   "in_private_library": false
+  },
+  {
+   "title": "Loyal3",
+   "intro": "",
+   "entry_url": "https://www.loyal3.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Notable online brokers",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "0fcc1d6838995ebb89cc1a23045e1378b9287cf677acb6deffa194e297dbe426",
+   "in_private_library": false
+  },
+  {
+   "title": "dead",
+   "intro": "",
+   "entry_url": "https://accessipos.com/death-loyal3/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Notable online brokers",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "8e5d7468304ebde72ed923a2692b16ed1c02648510cbad7d4994a576624e7c62",
+   "in_private_library": false
+  },
+  {
+   "title": "Mint",
+   "intro": "",
+   "entry_url": "https://www.mint.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Money management",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "01bf01d0aeaaafbf18dd3a5a39321b1fd5a7be9c3220775553320ca77cf96aa1",
+   "in_private_library": false
+  },
+  {
+   "title": "You Need a Budget YNAB",
+   "intro": "",
+   "entry_url": "https://www.youneedabudget.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Money management",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "c0887edd3beebe7822bd6406b9d19f6ece6eafbcdf167c166f1af50d66c49ba5",
+   "in_private_library": false
+  },
+  {
+   "title": "Kivana",
+   "intro": "",
+   "entry_url": "https://github.com/kivana-software/Kivana",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Money management",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d5d11b996cff51373c9347eda2eb01dd834508073e52233fcd2d67f705a9b5eb",
+   "in_private_library": false
+  },
+  {
+   "title": "Rent-or-Buy-US",
+   "intro": "",
+   "entry_url": "https://mirzaatharbaig.github.io/rent-or-buy-us/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Calculators",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "32b0025264205d9d21655ba1820381591e635420883d10840ab9bad9da52fa80",
+   "in_private_library": false
+  },
+  {
+   "title": "Source Code",
+   "intro": "",
+   "entry_url": "https://github.com/MirzaAtharBaig/rent-or-buy-us",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Calculators",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d447a36c053b982d2a00651c69aa48be9f17ac28f500e57e44d46ae0fc4c2494",
+   "in_private_library": false
+  },
+  {
+   "title": "TidyCalcs",
+   "intro": "",
+   "entry_url": "https://www.tidycalcs.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Calculators",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "4f30e4e4114dd38ad3f3650b48a76e82760c93f3e1a17600fafe8b9af112c59c",
+   "in_private_library": false
+  },
+  {
+   "title": "Just Cancel",
+   "intro": "",
+   "entry_url": "https://www.justcancel.io",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Subscription management & Shopping",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "161838a4c275cb1817dc45fe6a490d4649118495e6dc0a3356da8e9060c7d658",
+   "in_private_library": false
+  },
+  {
+   "title": "SubTrack",
+   "intro": "",
+   "entry_url": "https://subtrack.makbar.dev",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Subscription management & Shopping",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "2d0348200a3ab83d624109b7f4962c5d356c7f47269905c2cccfdd0989795fa2",
+   "in_private_library": false
+  },
+  {
+   "title": "https://emirmrkaljevic.github.io/truediscount/",
+   "intro": "",
+   "entry_url": "https://github.com/emirmrkaljevic/truediscount/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Subscription management & Shopping",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "b9b9d139219e2d9b43f745ce1ced85cc73bb824630ad583ec0f6bda05a4a17c8",
+   "in_private_library": false
+  },
+  {
+   "title": "Ghostfolio",
+   "intro": "",
+   "entry_url": "https://ghostfol.io",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Portfolio tracking",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "308a627134a6138667a14630411598d857b43a44b288f832edb55bf8c423c985",
+   "in_private_library": false
+  },
+  {
+   "title": "Foliofox",
+   "intro": "",
+   "entry_url": "https://www.foliofox.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Portfolio tracking",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "60a6f3b96b10075aa6a195ec6fefd090e51cb14c3981f70474e3ada9670cd109",
+   "in_private_library": false
+  },
+  {
+   "title": "VestingGap",
+   "intro": "",
+   "entry_url": "https://vestinggap.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Portfolio tracking",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "f4c7c0323b4b7bf101b992f5d0f614469765ab4de8c16f48db7777a81314c930",
+   "in_private_library": false
+  },
+  {
+   "title": "Bogleheads",
+   "intro": "",
+   "entry_url": "http://www.bogleheads.org/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Learning",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "7d53a06e79b033c864546834dfc01392dc04c2a93fb1240311c455aa6e90a1da",
+   "in_private_library": false
+  },
+  {
+   "title": "Tax guide",
+   "intro": "",
+   "entry_url": "http://fairmark.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Learning",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "55875ac848856525e2639b476ebf008d82daa7a35ce0cbd85aa9b451bab937c6",
+   "in_private_library": false
+  },
+  {
+   "title": "Khan Academy Personal Finance Course",
+   "intro": "",
+   "entry_url": "https://www.khanacademy.org/college-careers-more/personal-finance",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Learning",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "121af233a5e5107f97f4479f0d2339fbbadee1ee38851a2aac43ec5dfbf8158e",
+   "in_private_library": false
+  },
+  {
+   "title": "AngelList",
+   "intro": "",
+   "entry_url": "https://angel.co/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Private market investing (only for accredited investors)",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "ae93a0501b4b111350a388212740b6b86703531877e4ce397922fee2c6bd9217",
+   "in_private_library": false
+  },
+  {
+   "title": "OneVest",
+   "intro": "",
+   "entry_url": "https://onevest.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Private market investing (only for accredited investors)",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "92aebd10283ef9f7721b9b687bd6e3d5c5711313da568d981e947c804715932e",
+   "in_private_library": false
+  },
+  {
+   "title": "WeFunder",
+   "intro": "",
+   "entry_url": "https://wefunder.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Private market investing (only for accredited investors)",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "bd09e7e150bcf03b4bd6d321011d6679ab936ebbd192bf3c8317657c3f02c084",
+   "in_private_library": false
+  },
+  {
+   "title": "SharesPost",
+   "intro": "",
+   "entry_url": "http://sharespost.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Private market secondary transactions (only for accredited investors)",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "8d9166dc72f205f26500492faef30590342dae1dc0b1b629ac8d9c388f2f00f6",
+   "in_private_library": false
+  },
+  {
+   "title": "Equity Zen",
+   "intro": "",
+   "entry_url": "https://equityzen.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Private market secondary transactions (only for accredited investors)",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "00b77b3c69bd7758cc478e4b249197e5d089772bfad08c1b6d98cfa82bf21ec2",
+   "in_private_library": false
+  },
+  {
+   "title": "Fundrise",
+   "intro": "",
+   "entry_url": "https://fundrise.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Real Estate",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "8ff5f0fac01169b0189445790786e7ff92f8777c4db969fbde8e26003b8edcfe",
+   "in_private_library": false
+  },
+  {
+   "title": "AlphaFlow",
+   "intro": "",
+   "entry_url": "https://www.alphaflow.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Real Estate",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "2114bddbc088c2cdb0c6dad86379e16fce06dbff48542e21e6c5689bb60c1fd6",
+   "in_private_library": false
+  },
+  {
+   "title": "RealtyShares",
+   "intro": "",
+   "entry_url": "https://www.realtyshares.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Real Estate",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d0d7350b35148618d08553ed8fa51a24e958958d4933cd4bc495675e539cb2cc",
+   "in_private_library": false
+  },
+  {
+   "title": "The Quiet-Broke Index",
+   "intro": "",
+   "entry_url": "https://jeevesagency.github.io/quiet-broke-index/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Cost of Living",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "54efeec67b812e2295599f4ee5f8e7a186b7344b1a66fa283580207e17a8f987",
+   "in_private_library": false
+  },
+  {
+   "title": "Calcoras",
+   "intro": "",
+   "entry_url": "https://www.calcoras.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Cost of Living",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "dbb7acfc2912e771dd3a0575d3f0dc0c966466349bae80f14298e5ea6ba46bf8",
+   "in_private_library": false
+  },
+  {
+   "title": "PlainSums",
+   "intro": "",
+   "entry_url": "https://plainsums.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Cost of Living",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d9033cb560a414aa3d78a122b13f7e8bd51d79018447d2cc2d8fbd0ad11082d2",
+   "in_private_library": false
+  },
+  {
+   "title": "Roth Conversion Calculator",
+   "intro": "",
+   "entry_url": "https://stepuplaw.com/roth-conversion-calculator",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Taxes and retirement withdrawals",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "73dd5c1d396b262726cf1fb7c8d6e4965d706cd85fc81d867afcb90bbd16cdf7",
+   "in_private_library": false
+  },
+  {
+   "title": "Inherited IRA RMD Calculator",
+   "intro": "",
+   "entry_url": "https://stepuplaw.com/inherited-ira-rmd-calculator",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Taxes and retirement withdrawals",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "525d3e2f2fce80868bfed8c50bb62dba0a754a6d853457efb5b824aeef6bb54a",
+   "in_private_library": false
+  },
+  {
+   "title": "State Estate Tax Calculator",
+   "intro": "",
+   "entry_url": "https://stepuplaw.com/state-estate-tax-calculator",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "Taxes and retirement withdrawals",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "6a6a8f1b08013657e551d667a75a40137bbc29dfaa36d82eeb2ba10bfed6e085",
+   "in_private_library": false
+  },
+  {
+   "title": "Fee X",
+   "intro": "",
+   "entry_url": "https://www.feex.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "401K analyzers",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "434dd5f17da26cec097a36921daa1b97c8d4fe0dab72fddf88f0c092f73ab3cc",
+   "in_private_library": false
+  },
+  {
+   "title": "Blooom",
+   "intro": "",
+   "entry_url": "http://www.blooom.com/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "401K analyzers",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "822fe40e5bc8e070fa0f4ab4b9b90b8a70cd46f8ca8b566f619467fe484db65e",
+   "in_private_library": false
+  },
+  {
+   "title": "The Calculator World",
+   "intro": "",
+   "entry_url": "https://thecalculatorworld.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "International - non-US",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "aec1e92b4d520da699e8cdaf6542cc1a5f83ac116220f8ede8354c763a43802a",
+   "in_private_library": false
+  },
+  {
+   "title": "FinPlann",
+   "intro": "",
+   "entry_url": "https://finplann.com",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "International - non-US",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d2c582d1df0f8bda28ceaf3aa5367068e7ca59505dbc3471dd5a749a03c16a30",
+   "in_private_library": false
+  },
+  {
+   "title": "Finance Simulator",
+   "intro": "",
+   "entry_url": "https://finance.chriscoffin.design/",
+   "source": "ashishb-personal-finance-awesome",
+   "adapter": "public-collection",
+   "upstream_section": "International - non-US",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d75ec41f33127e6cb638f9fc03bdb9d4655953a8ecc6e6b4564cc4f6f62bf62b",
+   "in_private_library": false
+  },
+  {
+   "title": "![Awesome",
+   "intro": "",
+   "entry_url": "https://awesome.re/badge.svg",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "未分类",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "3caf7e3d7f2981c759ecb96736ed138014670c7d180ba48b8c30c8ccce71b810",
+   "in_private_library": false
+  },
+  {
+   "title": "Recipes",
+   "intro": "",
+   "entry_url": "https://github.com/panozzaj/recipes",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Collections",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "2f13640021e3c0fb9ea43fb4df5ab848283cdab9a75985fa1c881cd2d1f7d6cd",
+   "in_private_library": false
+  },
+  {
+   "title": "Food Recipes",
+   "intro": "",
+   "entry_url": "https://github.com/obfuscurity/food-recipes",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Collections",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "e1aadefb10d236c6a6fdbb7815890b39aa9b27845dbef2e2e7d61800814fe7f5",
+   "in_private_library": false
+  },
+  {
+   "title": "Recipes",
+   "intro": "",
+   "entry_url": "https://github.com/dolph/recipes",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Collections",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "909ef4fc478d20c503783e02030ef61884d421d536b5287c31934b886883c989",
+   "in_private_library": false
+  },
+  {
+   "title": "Recipe El Fuego Viviente",
+   "intro": "",
+   "entry_url": "https://github.com/aweijnitz/recipe-el_fuego_viviente",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Condiments & Sauces",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "3bd1ac40d7a1f36d76efffc616e43cbc4dc81a52125ecceb7e67d6c98b254494",
+   "in_private_library": false
+  },
+  {
+   "title": "pizza-dough",
+   "intro": "",
+   "entry_url": "https://github.com/hendricius/pizza-dough",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Dishes",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "4325a011e57eb902618c840638512d2d39661c6f3b6e698622c70280cab482a6",
+   "in_private_library": false
+  },
+  {
+   "title": "tacofancy",
+   "intro": "",
+   "entry_url": "https://github.com/sinker/tacofancy",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Dishes",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "8a450b0c7c184fe434c5d2246b2b2b786827feb13b7aecdaa33650a3ed12c7f6",
+   "in_private_library": false
+  },
+  {
+   "title": "Sexy Chicken Schnitzel",
+   "intro": "",
+   "entry_url": "https://gist.github.com/buggymcbugfix/602f34214a37d972993830c2c9526cf0",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Dishes",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "b8ea8494381ef64c2f4824f173d98fbe498ecd434064df7acbaaae7e5e061246",
+   "in_private_library": false
+  },
+  {
+   "title": "The Sourdough Framework",
+   "intro": "",
+   "entry_url": "https://github.com/hendricius/the-sourdough-framework",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Baking",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "4ff7bdf399944402fd58f406faa5cc5db2054e8a4db369d2a9890255a2b79a66",
+   "in_private_library": false
+  },
+  {
+   "title": "Open Source Bagels",
+   "intro": "",
+   "entry_url": "https://github.com/andrewkern/bagels",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Baking",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "f7a2976eecafcc61039cf0d19376369f3c7417d90eba4e50c5048aabb548537d",
+   "in_private_library": false
+  },
+  {
+   "title": "Open Source Dough Sheeter",
+   "intro": "",
+   "entry_url": "https://github.com/sjop/doughsheeter",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Baking",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "68c3b3dd42c1b41327e8e15558325498adb5ab6d241d96b45a8010cfe7d21bde",
+   "in_private_library": false
+  },
+  {
+   "title": "Bar Assistant",
+   "intro": "",
+   "entry_url": "https://github.com/karlomikus/bar-assistant",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Drinks & Cocktails",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "1458eab80316e9b05efc1dd1428d3f568dcff888ae744c27ed849307371e9049",
+   "in_private_library": false
+  },
+  {
+   "title": "Brewtarget",
+   "intro": "",
+   "entry_url": "https://github.com/Brewtarget/brewtarget",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Drinks & Cocktails",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "e362ba037e33981d8a456a2c31014982d1b101b884af5a3999d5330107119a85",
+   "in_private_library": false
+  },
+  {
+   "title": "CocktailBerry",
+   "intro": "",
+   "entry_url": "https://github.com/AndreWohnsland/CocktailBerry",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Drinks & Cocktails",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "7cbdbad41739cc93ab7755e33ffbf7507b82ad532c9b767e796b563178cddefa",
+   "in_private_library": false
+  },
+  {
+   "title": "Chowdown",
+   "intro": "",
+   "entry_url": "https://github.com/clarklab/chowdown",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Tools",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d67163fc0fdc946018a1a248eb6bc44eca19328d6a1bc33e0a068596b6f37e95",
+   "in_private_library": false
+  },
+  {
+   "title": "CookCLI",
+   "intro": "",
+   "entry_url": "https://github.com/cooklang/cookcli",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Tools",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "32c28d9fea13c7d0988d55736c22673b39c85b3efcc9e44a3e1836c5dfd389d9",
+   "in_private_library": false
+  },
+  {
+   "title": "Domingo Fermenter Software",
+   "intro": "",
+   "entry_url": "https://github.com/domingoclub/fermenter-software",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Tools",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "81e7d8cfca68d48c2272cff401ad99bc85a5c1f2698871a07b495ef817531db0",
+   "in_private_library": false
+  },
+  {
+   "title": "Cooklang",
+   "intro": "",
+   "entry_url": "https://github.com/cooklang/spec",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Developer Resources",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "d58cec199c45de40c5087ce88d3fd327fd15d01087a7f3d28c8da783d2afe634",
+   "in_private_library": false
+  },
+  {
+   "title": "cooklang-rs",
+   "intro": "",
+   "entry_url": "https://github.com/cooklang/cooklang-rs",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Developer Resources",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "e08a5cc7476ea9d094c341357906747e1d2be01c59728f44d47a91eed0c77fa7",
+   "in_private_library": false
+  },
+  {
+   "title": "Cook-It Android XML Template",
+   "intro": "",
+   "entry_url": "https://github.com/dytlabs/Cook-It-Android-XML-Template",
+   "source": "bbbenji-awesome-recipes",
+   "adapter": "public-collection",
+   "upstream_section": "Developer Resources",
+   "category": "life",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "life",
+   "tags": [
+    "life"
+   ],
+   "content_hash": "61cec34423a5b9653302b2194e426ad9a23952fd861673702b0b0b33a5edf1dd",
+   "in_private_library": false
+  },
+  {
+   "title": "home",
+   "intro": "",
+   "entry_url": "https://body.build",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Awesome health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "10ec41e2908d60bc03ca29a2947880b8e17823ffbf1b085e17a207de07511ace",
+   "in_private_library": false
+  },
+  {
+   "title": "GH",
+   "intro": "",
+   "entry_url": "https://github.com/Dieterbe/body.build",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Awesome health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "6b83007ea2d40a351ea7f2dc49ecd3c42b585d98c35d58f225bb781066394dc2",
+   "in_private_library": false
+  },
+  {
+   "title": "GH",
+   "intro": "",
+   "entry_url": "https://github.com/thomaschampagne/elevate",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Awesome health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "004b9e8663937705cdc6d30f1e98c5a3e034f93d0b1422dc9ceffa6858ab4e19",
+   "in_private_library": false
+  },
+  {
+   "title": "GH",
+   "intro": "",
+   "entry_url": "https://github.com/Willames-Jr/fivetone_log",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Interesting health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "fec0c0a07a69c632b11fbfcb6eb19adb0dc8422bcfa7e7edffa314db17f62cd4",
+   "in_private_library": false
+  },
+  {
+   "title": "f-droid",
+   "intro": "",
+   "entry_url": "https://f-droid.org/packages/com.willamesjr.fivetlog/",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Interesting health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "831af4864cbedfe44ac551ec0fbb3b7c5f628b1d157d06f77eb65d30ad32da40",
+   "in_private_library": false
+  },
+  {
+   "title": "home",
+   "intro": "",
+   "entry_url": "https://buffbook.org",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Interesting health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "01f81a59ee2e4734476a1d016b47e9a16065dae93fd25dc53ab36dd84c7be234",
+   "in_private_library": false
+  },
+  {
+   "title": "fitness",
+   "intro": "",
+   "entry_url": "https://github.com/topics/fitness",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Finding more health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "b52fb489adc607b372fbbf26a9523f91f365465183c25f51b12de0c7a92dcc6b",
+   "in_private_library": false
+  },
+  {
+   "title": "fitness-app",
+   "intro": "",
+   "entry_url": "https://github.com/topics/fitness-app",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Finding more health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "d757fc3457e6475296682f9b416faa3be1c210c475e32b2a259d1960176bc3f5",
+   "in_private_library": false
+  },
+  {
+   "title": "gym",
+   "intro": "",
+   "entry_url": "https://github.com/topics/gym",
+   "source": "dieterbe-awesome-health-fitness-oss",
+   "adapter": "public-collection",
+   "upstream_section": "Finding more health & fitness Free/Open Source projects",
+   "category": "health",
+   "collected_at": "2026-12-23",
+   "verify_status": "collected-pending-processing",
+   "conditions": "",
+   "expires": null,
+   "suggested_node": "health",
+   "tags": [
+    "health"
+   ],
+   "content_hash": "ced1f28bdaf1d1accebc575c1d1b223a9eb9b6732e17f713fbb9f5879e581fb3",
    "in_private_library": false
   }
  ]
