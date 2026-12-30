@@ -1,0 +1,362 @@
+{
+  "batch_id": "nhsa-public-health-benefits-official-20261230",
+  "status": "collected-pending-processing",
+  "checked_at": "2026-12-30T10:23:00Z",
+  "entries": [
+    {
+      "title": "国家医保局药品比价和找药：全国定点药店价格、供药信息查询",
+      "intro": "需要购买已确定的药品时，可以先查周边定点药店报价，再查询全国定点医院及药店近期有无医保结算记录，减少不必要的支出和跑腿。",
+      "entry_url": "https://www.nhsa.gov.cn/art/2026/4/19/art_14_20255.html",
+      "source": "nhsa-public-health-benefits-official",
+      "adapter": "public-collection",
+      "upstream_section": "医保就医购药降本服务",
+      "category": "health",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "准确核对相同通用名、同规格、剂型及厂家后比较报价；当地比价小程序功能存在地区差异，库存价格以药店实际为准；医保找药显示近一月结算记录而不保证实时在库。处方药须按医生处方和有效购药规定办理，不因低价自行停换药。",
+      "expires": null,
+      "suggested_node": "health/医保参保、结算与报销",
+      "tags": [
+        "life",
+        "医保",
+        "购药",
+        "官方",
+        "全国"
+      ],
+      "content_hash": "5231f50612dbbc9b5ee757ef3377678bdd72cac036df2a70d12469af8a79853a",
+      "in_private_library": false
+    },
+    {
+      "title": "医保钱包2.0：职工医保个人账户跨省共济给近亲属",
+      "intro": "职工医保个人账户余额可以通过医保钱包设立共济额度给外省参保近亲属使用，帮助分担符合范围的个人支付费用。",
+      "entry_url": "https://www.nhsa.gov.cn/art/2026/12/20/art_14_23699.html",
+      "source": "nhsa-public-health-benefits-official",
+      "adapter": "public-collection",
+      "upstream_section": "医保就医购药降本服务",
+      "category": "health",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "双方参保状态符合条件，由共济人建立真实亲属关系并授权设置额度。2026-12-20官方转载山西医保局指南说明12月8日起取消1000元最低余额限制；可用额度仍以本人账户显示及实时经办规则为准。医保钱包不是现金转账，不可提现；定点机构及参保缴费渠道开通情况以实际为准。",
+      "expires": null,
+      "suggested_node": "health/医保参保、结算与报销",
+      "tags": [
+        "life",
+        "医保",
+        "购药",
+        "官方",
+        "全国"
+      ],
+      "content_hash": "c9e683cee732f1f2103741b7d03c177395329dcc1f41e5e63993b940ea146bfe",
+      "in_private_library": false
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "health-national-drug-price-inventory-lookup",
+      "title": "国家医保局药品比价和找药：全国定点药店价格、供药信息查询",
+      "product": "医保药品比价小程序及医保找药",
+      "vendor": "国家医疗保障局、各省医保局",
+      "intro": "需要购买已确定的药品时，可以先查周边定点药店报价，再查询全国定点医院及药店近期有无医保结算记录，减少不必要的支出和跑腿。",
+      "quota": "31个省（自治区、直辖市）及新疆生产建设兵团已上线药品比价；医保找药覆盖全国定点医药机构、按近日1个月的结算记录每日更新。无固定折扣、无现金补助、不是额外免费药。",
+      "applicability": "需要查询正规定点机构价格或供药信息的参保群众；全国中国大陆地区。",
+      "conditions": "准确核对相同通用名、同规格、剂型及厂家后比较报价；当地比价小程序功能存在地区差异，库存价格以药店实际为准；医保找药显示近一月结算记录而不保证实时在库。处方药须按医生处方和有效购药规定办理，不因低价自行停换药。",
+      "entry_url": "https://www.nhsa.gov.cn/art/2026/4/19/art_14_20255.html",
+      "source_urls": [
+        "https://www.nhsa.gov.cn/art/2026/4/19/art_14_20255.html",
+        "https://www.nhsa.gov.cn/art/2026/7/3/art_14_21281.html",
+        "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html",
+        "https://www.nhsa.gov.cn/art/2025/2/22/art_52_15757.html"
+      ],
+      "claim_path": [
+        "在微信、支付宝或国家医保服务平台APP进入所在地医保专区，打开药品比价功能；也可按国家医保局官方指南进入相应小程序",
+        "输入药品通用名或名称，核对同厂家、规格、剂型等信息，比较附近定点零售药店价格与库存，电话确认后到店",
+        "需要跨地区找药时，打开国家医保局公众号“服务—医保找药”，或国家医保服务平台相应入口，选择地区查看近期有医保结算记录的医院和药店；先联系确认供货情况"
+      ],
+      "evidence_summary": [
+        "2026-04-19 国家医保局介绍全国31省及兵团比价小程序、三步操作和地区功能差别。",
+        "2026-07-03 国家医保局发布医保找药上线及操作图解，明示近一个月结算记录、每日更新、无法保证现货。",
+        "2026-12-25 国家医保局吹风会确认找药、比价和自助查询仍运行。",
+        "2025-02-22 国家医保局发布比价操作指南，介绍无需注册的地方比价渠道及规格、价格、距离查询。"
+      ],
+      "risk": "低：查询无额外支付要求，不代表药品免费；处方和用药由医生、药师确认，勿向非正规药店或代购转账。",
+      "aliases": [
+        "医保药品比价",
+        "药品比价",
+        "医保找药",
+        "医保比价"
+      ],
+      "notes": "官方图文指引可达；APP/小程序内实际库存查询未测试，未推荐具体药品、未购买或提供医疗诊断。",
+      "category": "health",
+      "node_l2": "医保参保、结算与报销",
+      "category_label": "医疗保障",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://www.nhsa.gov.cn/art/2026/4/19/art_14_20255.html",
+      "source_domain": "www.nhsa.gov.cn",
+      "geography": {
+        "country": "CN",
+        "scope": "中国大陆全国"
+      },
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对官方公开规则及办理说明；未办理或验证个人资格，不作资格证明。",
+      "card_risk": "低：查询无额外支付要求，不代表药品免费；处方和用药由医生、药师确认，勿向非正规药店或代购转账。",
+      "card_risk_detail": "低：查询无额外支付要求，不代表药品免费；处方和用药由医生、药师确认，勿向非正规药店或代购转账。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "认准国家医保服务平台或当地医保官方入口；不相信第三方代办或出售医保权益。",
+      "scam_safe_action": "只从国家医保局或官方省级医保入口使用、核对真实信息，不交验证码给他人。",
+      "node_path": [
+        "医疗保障",
+        "医保参保、结算与报销"
+      ],
+      "daily_areas": [],
+      "in_private_library": false,
+      "source_site": "www.nhsa.gov.cn",
+      "expires": "持续服务，未公布固定截止日；具体以官方实时规则为准",
+      "expires_at": null,
+      "verify_status_code": "pending_verification",
+      "entry_note": "官方指引是说明来源，不是实际交易入口；需按真实官方渠道操作。",
+      "source_checked_at": "2026-12-30"
+    },
+    {
+      "id": "health-medical-wallet-interprovincial-family-sharing",
+      "title": "医保钱包2.0：职工医保个人账户跨省共济给近亲属",
+      "product": "医保钱包2.0个人账户跨省共济",
+      "vendor": "国家医疗保障局",
+      "intro": "职工医保个人账户余额可以通过医保钱包设立共济额度给外省参保近亲属使用，帮助分担符合范围的个人支付费用。",
+      "quota": "2026-10-16各省和兵团上线2.0；2026-11-28全国上线跨省结算，覆盖所有统筹地区。额度为共济人本人可用个人账户余额，不是政府新增补贴；可按规定用于就医购药个人负担，以及已开通相应缴费功能地区的医保等个人参保缴费。",
+      "applicability": "共济人为正常参保职工医保人员；被共济人为外省参保职工或居民医保的近亲属，含配偶、父母、子女、兄弟姐妹、祖父母、外祖父母、孙子女及外孙子女。未参保亲属不能办理。",
+      "conditions": "双方参保状态符合条件，由共济人建立真实亲属关系并授权设置额度。2026-12-20官方转载山西医保局指南说明12月8日起取消1000元最低余额限制；可用额度仍以本人账户显示及实时经办规则为准。医保钱包不是现金转账，不可提现；定点机构及参保缴费渠道开通情况以实际为准。",
+      "entry_url": "https://www.nhsa.gov.cn/art/2026/12/20/art_14_23699.html",
+      "source_urls": [
+        "https://www.nhsa.gov.cn/art/2026/10/21/art_14_23191.html",
+        "https://www.nhsa.gov.cn/art/2026/12/7/art_14_23608.html",
+        "https://www.nhsa.gov.cn/art/2026/12/20/art_14_23699.html",
+        "https://www.nhsa.gov.cn/art/2026/10/19/art_14_23157.html"
+      ],
+      "claim_path": [
+        "在国家医保服务平台APP或支付宝小程序登录进入“医保钱包”，也可持身份证到本人参保地医保经办窗口",
+        "共济人从管理共济关系发起绑定，填真实近亲属材料并完成承诺、身份验证",
+        "关系绑定后发起共济申请，为指定亲属设置额度；金额由共济人自行确认",
+        "近亲属按规则在支持医保钱包的定点医药机构支付个人负担部分；需要代缴参保费用时先核对所在地区是否开通及是否已经缴费。需要收回未用额度，按官方指南解除绑定"
+      ],
+      "evidence_summary": [
+        "2026-10-21 国家医保局第一期问答明确主体条件、近亲属范围、线上线下办理及不能共济原因。",
+        "2026-12-07 国家医保局确认11月28日全国所有统筹地区上线跨省就医购药功能。",
+        "2026-12-20 国家医保局转载山西医保局2.0指南，给出关系、额度设置、解绑和12月8日余额规则更新；设置后如需收回未用额应解绑。",
+        "2026-10-19 国家医保局确认2.0自10月16日起全国上线、办理渠道及使用范围拓展。"
+      ],
+      "risk": "中：使用本人医保个人账户资金，非免费领取；设置后不能直接撤销，收回未用额度需解除关系；只分享给真实近亲属，勿向陌生人交身份信息或验证码。",
+      "aliases": [
+        "医保钱包",
+        "跨省共济",
+        "医保个人账户共济",
+        "职工医保个人账户跨省共济"
+      ],
+      "notes": "没有代登录、绑定或划转任何医保资金；不承诺每家机构支持、任何地区都已开通参保缴费或直接到账。旧10月的参保缴费覆盖状态与12月跨省就医的全国开通不是同一事项。",
+      "category": "health",
+      "node_l2": "医保参保、结算与报销",
+      "category_label": "医疗保障",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://www.nhsa.gov.cn/art/2026/10/21/art_14_23191.html",
+      "source_domain": "www.nhsa.gov.cn",
+      "geography": {
+        "country": "CN",
+        "scope": "中国大陆全国"
+      },
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对官方公开规则及办理说明；未办理或验证个人资格，不作资格证明。",
+      "card_risk": "中：使用本人医保个人账户资金，非免费领取；设置后不能直接撤销，收回未用额度需解除关系；只分享给真实近亲属，勿向陌生人交身份信息或验证码。",
+      "card_risk_detail": "中：使用本人医保个人账户资金，非免费领取；设置后不能直接撤销，收回未用额度需解除关系；只分享给真实近亲属，勿向陌生人交身份信息或验证码。",
+      "card_risk_level": "medium",
+      "scam_level": "medium",
+      "scam_kind": "impersonation",
+      "scam_tip": "认准国家医保服务平台或当地医保官方入口；不相信第三方代办或出售医保权益。",
+      "scam_safe_action": "只从国家医保局或官方省级医保入口使用、核对真实信息，不交验证码给他人。",
+      "node_path": [
+        "医疗保障",
+        "医保参保、结算与报销"
+      ],
+      "daily_areas": [],
+      "in_private_library": false,
+      "source_site": "www.nhsa.gov.cn",
+      "expires": "持续服务，未公布固定截止日；具体以官方实时规则为准",
+      "expires_at": null,
+      "verify_status_code": "pending_verification",
+      "entry_note": "官方指引是说明来源，不是实际交易入口；需按真实官方渠道操作。",
+      "source_checked_at": "2026-12-30"
+    }
+  ],
+  "http_evidence": [
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/4/19/art_14_20255.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2026/4/19/art_14_20255.html",
+      "status": 200,
+      "bytes": 14090,
+      "sha256": "d67ec8d62219ee52a9797734a43a83f08e161e9d21c06edf69962d2bb4e22776",
+      "title": "国家医疗保障局 医保动态 您买药“比价三家”了吗？——医保“比价小程序”便民实惠",
+      "keywords": [
+        "比价",
+        "库存",
+        "微信",
+        "支付宝",
+        "31个省"
+      ]
+    },
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/7/3/art_14_21281.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2026/7/3/art_14_21281.html",
+      "status": 200,
+      "bytes": 16294,
+      "sha256": "b47d575104d7597cf210225d87523df19095530356a21925ebd069215b7f8aff",
+      "title": "国家医疗保障局 医保动态 “医保找药”功能上线，购药更省心",
+      "keywords": [
+        "定点零售药店",
+        "库存",
+        "医保找药",
+        "微信",
+        "支付宝"
+      ]
+    },
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2026/12/25/art_14_23757.html",
+      "status": 200,
+      "bytes": 63561,
+      "sha256": "0094d94c23fe7f7e1794b9c6c0a8b09e93e3d78b25bce8ab554b067562b0292e",
+      "title": "国家医疗保障局 医保动态 国新办举行吹风会 介绍新版国家医保药品目录有关情况",
+      "keywords": [
+        "比价",
+        "定点零售药店",
+        "库存",
+        "医保找药",
+        "微信",
+        "支付宝",
+        "31个省"
+      ]
+    },
+    {
+      "url": "https://www.nhsa.gov.cn/art/2025/2/22/art_52_15757.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2025/2/22/art_52_15757.html",
+      "status": 200,
+      "bytes": 15358,
+      "sha256": "030c62709b9f5a789b144e29337da5086c8c465350f0c30da6624452a0ef166e",
+      "title": "国家医疗保障局 医保动态 医保药品“比价神器”上线！操作指南来了→",
+      "keywords": [
+        "比价",
+        "库存",
+        "微信",
+        "支付宝"
+      ]
+    },
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/10/21/art_14_23191.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2026/10/21/art_14_23191.html",
+      "status": 200,
+      "bytes": 17835,
+      "sha256": "2c70e09064cd2b9e83f827fdff1b27e9ccd20a270881dfa00b152593c3cb6f54",
+      "title": "国家医疗保障局 医保动态 医保钱包跨省共济问答第一期",
+      "keywords": [
+        "定点零售药店",
+        "微信",
+        "支付宝",
+        "医保钱包",
+        "跨省共济",
+        "近亲属"
+      ]
+    },
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/12/7/art_14_23608.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2026/12/7/art_14_23608.html",
+      "status": 200,
+      "bytes": 10976,
+      "sha256": "2d69b3592a3122e79a45fbb5b618e9afbea47bc2b686f4d470e66a39c9ab66bb",
+      "title": "国家医疗保障局 医保动态 医保个人账户跨省共济全面支持跨省就医购药使用",
+      "keywords": [
+        "微信",
+        "医保钱包",
+        "跨省共济",
+        "11月28日",
+        "近亲属"
+      ]
+    },
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/12/20/art_14_23699.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2026/12/20/art_14_23699.html",
+      "status": 200,
+      "bytes": 20238,
+      "sha256": "d1cf5dbcc8b57a13a522b1b3f534413fd5d68cd7c12656eb8ac20578a8169396",
+      "title": "国家医疗保障局 医保动态 医保钱包（职工医保个人账户跨省共济）操作指南→",
+      "keywords": [
+        "定点零售药店",
+        "微信",
+        "医保钱包",
+        "跨省共济",
+        "12月8日",
+        "1000元",
+        "近亲属"
+      ]
+    },
+    {
+      "url": "https://www.nhsa.gov.cn/art/2026/10/19/art_14_23157.html",
+      "effective_url": "https://www.nhsa.gov.cn/art/2026/10/19/art_14_23157.html",
+      "status": 200,
+      "bytes": 11191,
+      "sha256": "d04c0a6d1ecc7abe096b6567453b90e343fe4dca78e6b4282d8e0e59a8d744bf",
+      "title": "国家医疗保障局 医保动态 医保个人账户跨省共济全国落地",
+      "keywords": [
+        "微信",
+        "支付宝",
+        "医保钱包",
+        "跨省共济",
+        "近亲属"
+      ]
+    }
+  ],
+  "dedupe": {
+    "live_count": 632,
+    "live_sha256": "ca959bc7ec6beff30099a468902a6d08b5b6ffb5eaad262a5321d81632a3c54f",
+    "collection_entries_count": 1495,
+    "collection_entries_blob": "0b52786192fb6e7897200cafa75910e7679a5ef5",
+    "collection_queue_count": 1486,
+    "collection_queue_blob": "b3209449d4d3c7158b09b5540ed322e7bf80793f",
+    "collection_match": [],
+    "public_id_alias_url_overlap": 0,
+    "public_dedup": [
+      {
+        "id": "health-national-drug-price-inventory-lookup",
+        "alias_matches_in_public_full_json": []
+      },
+      {
+        "id": "health-medical-wallet-interprovincial-family-sharing",
+        "alias_matches_in_public_full_json": []
+      }
+    ],
+    "related": [
+      "nhsa-service-platform（总平台入口；不是本批具体服务）",
+      "cross-province-medical-settlement（异地就医统筹费用直接结算；不是近亲属个人账户共济）"
+    ],
+    "limitations": "公开/go遮挡真实跳转目标；02仍须核私库canonical链接"
+  },
+  "limits": "八个官方说明页面已访问；尚未验证私人canonical链接、未进行医疗或医保交易、未批准或发布。来源说明非直接领取。"
+}
