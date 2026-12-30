@@ -1,5 +1,5 @@
 {
- "count": 1480,
+ "count": 1483,
  "note": "Candidates for processing into the private library. Processing = dedupe, verify entry, tag, assign node.",
  "entries": [
   {
@@ -28132,6 +28132,75 @@
     "免费"
    ],
    "content_hash": "592636c13f3f9af22731d106c2204a26328b795b4e66d21a09549c408354056e",
+   "in_private_library": false
+  },
+  {
+   "title": "杭州公交地铁月累计9/7/5折、换乘最高减2元",
+   "intro": "经常乘坐杭州地铁、常规公交或水上巴士，可以用指定交通卡或交通码累计消费并叠加换乘优惠。",
+   "entry_url": "https://www.hhtz.gov.cn/art/2025/7/15/art_1486030_59077300.html",
+   "source": "municipal-transit-official",
+   "adapter": "public-collection",
+   "upstream_section": "公共交通优惠",
+   "category": "life",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "指定载体为交通卡公司发行的交通码、杭州通通用卡、杭州通旅游消费卡、杭州成人市民卡电子钱包。跨区段不计累计，也无相关优惠；仅两次地铁出行不享该换乘减免；不把普通地铁乘车码误作交通码。",
+   "expires": null,
+   "suggested_node": "transport/公交地铁优惠",
+   "tags": [
+    "life",
+    "交通",
+    "官方",
+    "浙江省",
+    "杭州市"
+   ],
+   "content_hash": "e1f55c629801db7d97f5cc76b9616114701dd64057760463dcfe515c895dc7ee",
+   "in_private_library": false
+  },
+  {
+   "title": "深圳通公交分段8/7.5/6.5折、普通地铁9.5折、换乘减0.4元",
+   "intro": "经常乘深圳公交或地铁的乘客可以使用深圳通卡获取票价折扣及符合条件的换乘减免。",
+   "entry_url": "https://jtys.sz.gov.cn/zwgk/ztzl/ggqsydw/jt/szt/ywxx/cjwt/content/post_10814266.html",
+   "source": "municipal-transit-official",
+   "adapter": "public-collection",
+   "upstream_section": "公共交通优惠",
+   "category": "life",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "使用普通深圳通实体卡或符合政策的深圳发行手机交通卡；深圳通二维码与实体/虚拟交通卡的地铁及换乘规则不同，此处不承诺乘车码享地铁9.5折。",
+   "expires": null,
+   "suggested_node": "transport/公交地铁优惠",
+   "tags": [
+    "life",
+    "交通",
+    "官方",
+    "广东省",
+    "深圳市"
+   ],
+   "content_hash": "ac2ec777ac640a0490c0c6d150b34efb0830c1c4fad5b689ab3c682fffd6d3a1",
+   "in_private_library": false
+  },
+  {
+   "title": "武汉通交通联合卡：武汉公交8折、地铁9折",
+   "intro": "武汉通交通联合互通卡既支持当地公交、地铁等，也可按异地规则在互联互通城市乘车。",
+   "entry_url": "https://jtj.wuhan.gov.cn/jtzx/zwdt/202609/t20260921_2851360.shtml",
+   "source": "municipal-transit-official",
+   "adapter": "public-collection",
+   "upstream_section": "公共交通优惠",
+   "category": "life",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "办理带国家交通联合标识的武汉通卡，线下自营或授权网点发行，最低充值10元、余额上限1000元；销售版和押金版购卡费用不同，实际以官方网点为准。",
+   "expires": null,
+   "suggested_node": "transport/公交地铁优惠",
+   "tags": [
+    "life",
+    "交通",
+    "官方",
+    "湖北省",
+    "武汉市"
+   ],
+   "content_hash": "f4f5529f61eb39ec024172cedf28c5dc7c106a97cfb657ea6c31e5c92d8e6d02",
    "in_private_library": false
   }
  ]

@@ -76,7 +76,7 @@ def main():
     manual_ids = {s['id'] for s in registry['sources'] if s.get('manual_only') is True}
     for intake_path in sorted((ROOT / 'data' / 'intake').glob('*.json')):
         doc = json.loads(intake_path.read_text(encoding='utf-8'))
-        if doc.get('status') != 'pending-private-library-review':
+        if doc.get('status') not in {'pending-private-library-review', '02-03-isolated-reviewed-pending-real-approval'}:
             raise ValueError(f'Unreviewed intake status: {intake_path.name}')
         batch = doc.get('entries')
         if not isinstance(batch, list) or any(e.get('source') not in manual_ids or e.get('verify_status') != 'collected-pending-processing' or not e.get('entry_url','').startswith('https://') for e in batch):

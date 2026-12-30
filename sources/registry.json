@@ -182,6 +182,21 @@
    "cursor": null,
    "content_hash": "3e1c1766d43d45a94ea89c2e55d375910d1f42779ec4499bed04b493622f2e64",
    "consecutive_failures": 0
+  },
+  {
+   "id": "municipal-transit-official",
+   "repo": null,
+   "url": "https://www.hhtz.gov.cn/",
+   "license": "仅公开事实、官方链接和自写摘要，不复制原文",
+   "scope": "杭深武汉公共交通明确价格折扣与载体条件",
+   "absorbed": "3条真实公开候选，待02/03审核",
+   "checked_at": "2026-12-30",
+   "adapter": "public-collection",
+   "manual_only": true,
+   "last_run_at": "2026-12-30",
+   "cursor": null,
+   "content_hash": "be938a6d4150a309e300a5232ca73a5bf9c6f5548e64ce17d22c75c134410e86",
+   "consecutive_failures": 0
   }
  ]
 }
