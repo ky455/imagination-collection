@@ -1,5 +1,5 @@
 {
- "count": 1477,
+ "count": 1480,
  "note": "Candidates for processing into the private library. Processing = dedupe, verify entry, tag, assign node.",
  "entries": [
   {
@@ -28063,6 +28063,75 @@
     "student"
    ],
    "content_hash": "90e4b8a8b7eb48419a99c19da9a45f31efe5651e2db777d0af630a310de2618f",
+   "in_private_library": false
+  },
+  {
+   "title": "就业在线：全国免费公共求职招聘服务",
+   "intro": "务工、换工作和毕业求职均可使用的全国求职平台，汇聚各地就业服务机构发布的信息，不需要付费中介找岗位。",
+   "entry_url": "https://www.jobonline.cn/",
+   "source": "mohrss-public-employment-official",
+   "adapter": "public-collection",
+   "upstream_section": "公共就业服务",
+   "category": "life",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "岗位条件以发布单位为准；投递简历等服务可能需登录、身份核验。无需购买代投服务。",
+   "expires": null,
+   "suggested_node": "career/公共就业服务与求职（建议新子节点）",
+   "tags": [
+    "life",
+    "就业",
+    "求职",
+    "官方",
+    "免费"
+   ],
+   "content_hash": "69cbe7ddf2b8f2f4ba07f5aa27edce29aa616a8ca7b008a5d15bd6626ee081fd",
+   "in_private_library": false
+  },
+  {
+   "title": "失业登记：全国统一免费办理（本人可跨地申请）",
+   "intro": "失业后可通过全国统一入口登记就业需求，由有关公共就业服务机构联系提供岗位推介等服务；不是直接领取失业保险金。",
+   "entry_url": "https://www.12333.gov.cn/rsbggfwwt/api/itemLibrary/category/getBasicInfosKstb?HPPROTID=e6b0e37a&basicInfosId=179f50c2359d423e6c257514777a31b7&page=1",
+   "source": "mohrss-public-employment-official",
+   "adapter": "public-collection",
+   "upstream_section": "公共就业服务",
+   "category": "life",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "可选户籍地、常住地、就业地或参保地办理；办事指南列明身份证件或社会保障卡，线上具体材料以系统为准。",
+   "expires": null,
+   "suggested_node": "career/社保与劳动权益保障",
+   "tags": [
+    "life",
+    "就业",
+    "求职",
+    "官方",
+    "免费"
+   ],
+   "content_hash": "76ebbb549ffb7bd1415090c7f658496457784ce99afa7ad32594f01128175865",
+   "in_private_library": false
+  },
+  {
+   "title": "全国就业公共服务地图：查询附近免费就业服务机构",
+   "intro": "找附近的公共就业服务机构，查看联系方式、开放时间、服务内容并导航，减少为找工作奔波的时间和中介成本。",
+   "entry_url": "https://tyjrswj.beijing.gov.cn/fwzl/jycy/202610/t20261010_4896074.html",
+   "source": "mohrss-public-employment-official",
+   "adapter": "public-collection",
+   "upstream_section": "公共就业服务",
+   "category": "life",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "通过腾讯地图、百度地图或高德地图的应用渠道进入；具体机构开放时间和服务以点位和当地机构为准。",
+   "expires": null,
+   "suggested_node": "life/政务与公共服务入口",
+   "tags": [
+    "life",
+    "就业",
+    "求职",
+    "官方",
+    "免费"
+   ],
+   "content_hash": "592636c13f3f9af22731d106c2204a26328b795b4e66d21a09549c408354056e",
    "in_private_library": false
   }
  ]

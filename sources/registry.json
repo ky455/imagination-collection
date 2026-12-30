@@ -167,6 +167,21 @@
    "cursor": null,
    "content_hash": "797943a107b68d3534ddbfef921c3a218189712288b6fa029fcf49b76ea28c02",
    "consecutive_failures": 0
+  },
+  {
+   "id": "mohrss-public-employment-official",
+   "repo": null,
+   "url": "https://www.12333.gov.cn/",
+   "license": "仅公开事实、官方链接和自写摘要，不复制原文；具体官方条款以对应来源为准",
+   "scope": "全国公共就业服务三项：免费求职、失业登记、就业服务地图",
+   "absorbed": "3条真实公开候选，待02/03审核，不是已上线福利",
+   "checked_at": "2026-12-30",
+   "adapter": "public-collection",
+   "manual_only": true,
+   "last_run_at": "2026-12-30",
+   "cursor": null,
+   "content_hash": "3e1c1766d43d45a94ea89c2e55d375910d1f42779ec4499bed04b493622f2e64",
+   "consecutive_failures": 0
   }
  ]
 }

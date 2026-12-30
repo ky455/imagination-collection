@@ -71,6 +71,18 @@ def main():
                 if r.get(k):
                     library_urls.add(norm(r[k]))
 
+    # Explicitly registered public manual intake remains in the regenerated queue.
+    registry = json.loads((ROOT / 'sources' / 'registry.json').read_text(encoding='utf-8'))
+    manual_ids = {s['id'] for s in registry['sources'] if s.get('manual_only') is True}
+    for intake_path in sorted((ROOT / 'data' / 'intake').glob('*.json')):
+        doc = json.loads(intake_path.read_text(encoding='utf-8'))
+        if doc.get('status') != 'pending-private-library-review':
+            raise ValueError(f'Unreviewed intake status: {intake_path.name}')
+        batch = doc.get('entries')
+        if not isinstance(batch, list) or any(e.get('source') not in manual_ids or e.get('verify_status') != 'collected-pending-processing' or not e.get('entry_url','').startswith('https://') for e in batch):
+            raise ValueError(f'Invalid manual intake: {intake_path.name}')
+        batches.append(batch)
+
     seen, entries = {}, []
     for batch in batches:
         for e in batch:
