@@ -1,5 +1,5 @@
 {
-  "count": 1491,
+  "count": 1494,
   "note": "Candidates for processing into the private library. Processing = dedupe, verify entry, tag, assign node.",
   "entries": [
     {
@@ -28382,6 +28382,75 @@
         "官方"
       ],
       "content_hash": "3f95bc47af202597c3185aaa4c726a5de11d8438c838cb08fc647cd002cb7f0d",
+      "in_private_library": false
+    },
+    {
+      "title": "广东：灵活就业社保补贴（广州官方经办指引补充）",
+      "intro": "经广东人社部门认定的就业困难人员或毕业2年内高校毕业生，灵活就业且自行参加职工养老和职工医保，可按当地规定申请社保补贴。广州已公开2026年最新版操作指南。",
+      "entry_url": "https://rsj.gz.gov.cn/zwdt/gzdt/content/post_11122103.html",
+      "source": "guangzhou-shanghai-employment-subsidy-official",
+      "adapter": "public-collection",
+      "upstream_section": "地方灵活就业社保补贴办理",
+      "category": "workers-freelance-smb",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "先向公共就业服务机构以灵活就业类型登记；登记后实际缴纳社保费的时段才算补贴；首次申请应在就业登记之日起1年内向参保地人社部门提出；省直灵活就业社会保险参保人向就业地人社部门申请。提交基本身份证明、毕业证书（就业困难人员免）、灵活就业状况承诺（工作地点/时间/内容/收入）及医保缴费记录；按经办要求补充核验材料。",
+      "expires": "2031-06-17",
+      "suggested_node": "workers-freelance-smb/自由职业与灵活就业",
+      "tags": [
+        "life",
+        "地方社保",
+        "灵活就业",
+        "官方",
+        "待审"
+      ],
+      "content_hash": "660301831cf99680de4a67ff39e16456345db55556940ee98fe2a31779088788",
+      "in_private_library": false
+    },
+    {
+      "title": "上海：离校2年内未就业高校毕业生灵活就业社保补贴（最低基数50%，累计24月）",
+      "intro": "符合毕业时间、未就业与首次在沪灵活就业等条件的高校毕业生，可在缴纳本市职工社保后申请专属补贴。",
+      "entry_url": "https://www.shanghai.gov.cn/nw17239/20260817/ec08fdb6f8d54560a1001eb21a702739.html",
+      "source": "guangzhou-shanghai-employment-subsidy-official",
+      "adapter": "public-collection",
+      "upstream_section": "地方灵活就业社保补贴办理",
+      "category": "workers-freelance-smb",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "办理灵活就业登记并缴纳本市基本养老、医疗保险；非上海户籍上海高校毕业生需有效上海市居住证。携身份证、居住证（如适用）、高校毕业证、申请表及指定银行的实名借记卡（补贴默认发社保卡，已办理社保卡无需另交该银行卡材料）。不能把其他外地毕业生或所有灵活就业人员一概纳入。",
+      "expires": "2028-09-30",
+      "suggested_node": "workers-freelance-smb/自由职业与灵活就业",
+      "tags": [
+        "life",
+        "地方社保",
+        "灵活就业",
+        "官方",
+        "待审"
+      ],
+      "content_hash": "002ff652e4be151b5c129a3522e115b3041d984bc3534994f3bc1c4dae40bf78",
+      "in_private_library": false
+    },
+    {
+      "title": "铁路12306：误购新票30分钟内限时免退票费",
+      "intro": "买错了日期、车次等车票信息，符合铁路规定的线上新购票，可以在支付成功后的短时窗口内免退票费。它不是所有火车票永久免退票费。",
+      "entry_url": "https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/orderWarmTips.html?tabIndex=6",
+      "source": "railway12306-refund-rules-official",
+      "adapter": "public-collection",
+      "upstream_section": "铁路误购限时免退票费",
+      "category": "transport",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "2026年2月2日及以后乘车的境内列车，或始发/终到香港西九龙的跨境列车；本人购票账户使用12306网站、官方App或支付宝小程序以电子支付或积分支付完成新购；购票支付成功后30分钟内且距票面发车时间至少4小时；该账户当天尚未用过误购免费退票名额。",
+      "expires": null,
+      "suggested_node": "transport/铁路服务与交通优待",
+      "tags": [
+        "life",
+        "交通出行",
+        "铁路",
+        "官方",
+        "全国"
+      ],
+      "content_hash": "7a1dddd4538b84783b17e7cab2642b882ab90e65678c7c6e7a2b21b6f44dadad",
       "in_private_library": false
     }
   ]

@@ -1,0 +1,395 @@
+{
+  "batch_id": "guangzhou-shanghai-employment-subsidy-official-20261230",
+  "status": "collected-pending-processing",
+  "entries": [
+    {
+      "title": "广东：灵活就业社保补贴（广州官方经办指引补充）",
+      "intro": "经广东人社部门认定的就业困难人员或毕业2年内高校毕业生，灵活就业且自行参加职工养老和职工医保，可按当地规定申请社保补贴。广州已公开2026年最新版操作指南。",
+      "entry_url": "https://rsj.gz.gov.cn/zwdt/gzdt/content/post_11122103.html",
+      "source": "guangzhou-shanghai-employment-subsidy-official",
+      "adapter": "public-collection",
+      "upstream_section": "地方灵活就业社保补贴办理",
+      "category": "workers-freelance-smb",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "先向公共就业服务机构以灵活就业类型登记；登记后实际缴纳社保费的时段才算补贴；首次申请应在就业登记之日起1年内向参保地人社部门提出；省直灵活就业社会保险参保人向就业地人社部门申请。提交基本身份证明、毕业证书（就业困难人员免）、灵活就业状况承诺（工作地点/时间/内容/收入）及医保缴费记录；按经办要求补充核验材料。",
+      "expires": "2031-06-17",
+      "suggested_node": "workers-freelance-smb/自由职业与灵活就业",
+      "tags": [
+        "life",
+        "地方社保",
+        "灵活就业",
+        "官方",
+        "待审"
+      ],
+      "content_hash": "660301831cf99680de4a67ff39e16456345db55556940ee98fe2a31779088788",
+      "in_private_library": false
+    },
+    {
+      "title": "上海：离校2年内未就业高校毕业生灵活就业社保补贴（最低基数50%，累计24月）",
+      "intro": "符合毕业时间、未就业与首次在沪灵活就业等条件的高校毕业生，可在缴纳本市职工社保后申请专属补贴。",
+      "entry_url": "https://www.shanghai.gov.cn/nw17239/20260817/ec08fdb6f8d54560a1001eb21a702739.html",
+      "source": "guangzhou-shanghai-employment-subsidy-official",
+      "adapter": "public-collection",
+      "upstream_section": "地方灵活就业社保补贴办理",
+      "category": "workers-freelance-smb",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "办理灵活就业登记并缴纳本市基本养老、医疗保险；非上海户籍上海高校毕业生需有效上海市居住证。携身份证、居住证（如适用）、高校毕业证、申请表及指定银行的实名借记卡（补贴默认发社保卡，已办理社保卡无需另交该银行卡材料）。不能把其他外地毕业生或所有灵活就业人员一概纳入。",
+      "expires": "2028-09-30",
+      "suggested_node": "workers-freelance-smb/自由职业与灵活就业",
+      "tags": [
+        "life",
+        "地方社保",
+        "灵活就业",
+        "官方",
+        "待审"
+      ],
+      "content_hash": "002ff652e4be151b5c129a3522e115b3041d984bc3534994f3bc1c4dae40bf78",
+      "in_private_library": false
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "workers-027",
+      "title": "广东：灵活就业社保补贴（广州官方经办指引补充）",
+      "operation": "enhance_existing",
+      "merge_target_id": "workers-027",
+      "parent_id": "workers-004",
+      "product": "广东灵活就业社保补贴（广州办理示例）",
+      "vendor": "广东省人力资源社会保障部门、广州市人社局",
+      "geography": {
+        "country": "CN",
+        "province": "广东省",
+        "regional_detail": "广州市办理路径，仅为广东省内地域示例；其他地市以当地经办及金额为准"
+      },
+      "intro": "经广东人社部门认定的就业困难人员或毕业2年内高校毕业生，灵活就业且自行参加职工养老和职工医保，可按当地规定申请社保补贴。广州已公开2026年最新版操作指南。",
+      "quota": "广东2026修订清单规定每人每月300元标准，有条件地市可适当提高但不超过本人实际缴费额2/3；广州2026-11-25申领答复未列具体本地金额，广州金额须以当地区人社有效指导清单及实际审核为准，不能承诺固定300或800元。省级期限口径：通常最长3年；符合距法定退休年龄不足5年规定可延至退休、最长5年，初次核定年龄为准。高校毕业生累计社保补贴上限按省级清单为3年；中央专项资金口径另有2年上限，因此实际以当地政策与核定资金渠道为准。",
+      "applicability": "广东省人社部门认定的就业困难人员，或者毕业2年内高校毕业生；本人有真实灵活就业，且以灵活就业身份参加企业职工养老保险与职工医疗保险两项。不是所有个体或自由职业人群自动享有。",
+      "conditions": "先向公共就业服务机构以灵活就业类型登记；登记后实际缴纳社保费的时段才算补贴；首次申请应在就业登记之日起1年内向参保地人社部门提出；省直灵活就业社会保险参保人向就业地人社部门申请。提交基本身份证明、毕业证书（就业困难人员免）、灵活就业状况承诺（工作地点/时间/内容/收入）及医保缴费记录；按经办要求补充核验材料。",
+      "entry_url": "https://rsj.gz.gov.cn/zwdt/gzdt/content/post_11122103.html",
+      "source_urls": [
+        "https://rsj.gz.gov.cn/zwdt/gzdt/content/post_11122103.html",
+        "https://www.gz.gov.cn/zt/ljgaqngcwqwl/zccs/content/post_10903377.html",
+        "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_10949160.html",
+        "https://rsj.gz.gov.cn/gkmlpt/content/11/11125/post_11125415.html",
+        "https://sbs.mof.gov.cn/zxzyzf/jybzzj/202601/t20260119_3982161.htm"
+      ],
+      "claim_path": [
+        "打开广州人社局2026-11-25常见问题，先核对上述资格及先登记后缴费规则",
+        "在广东政务服务网搜索“灵活就业社保补贴申领”，点在线办理并选择参保地所属区（街/镇），以个人账号登录，填写申报、上传材料；也可前往参保地区公共就业服务机构窗口。省直参保人选就业地",
+        "省级毕业生清单另列广东公共就业服务云平台“个人办事—补贴申办—灵活就业社保补贴”路径；按属地提示申请，等待审核后查询最终金额及发放"
+      ],
+      "evidence_summary": [
+        "2026-11-25广州人社局FAQ依据粤人社规〔2026〕20号第一（一）（3）给出资格、登记后缴费时段、1年首次申请和参保地/省直例外、材料及广东政务服务网具体路径，未公布广州市定额。",
+        "2026-06-17广东省人社/财政厅正式指导清单：省级300元、地方调整不超过实缴2/3，通常3年、法定退休前特殊延长，政策有效5年。",
+        "广州市政府发布的广东省2026毕业生扶持清单复核省级标准、期限及广东公共就业服务云平台具体事项路径。",
+        "广州2026-11-27公开市级就业补助资金管理办法第六条仅要求以定期更新的市级指导清单为准；此文件不是直接申领渠道或当地具体金额证据。",
+        "2026中央就业补助资金管理办法第七条对离校2年内高校毕业生规定不超过实缴2/3、最长2年；省级执行与中央资金口径不得混淆，补贴仍由地方经办审核。"
+      ],
+      "risk": "低：先实际灵活就业参保、符合重点群体资格再申请。不得虚构就业状态、购买补贴资格或相信付费代办。广州实际补贴金额未独立核定。",
+      "expires": "广东2026清单自2026-06-17实施、有效5年；个人首次申请限登记后1年，实际期满及市级调整另核",
+      "expires_at": "2031-06-17",
+      "aliases": [
+        "广州灵活就业社保补贴",
+        "广州市灵活就业社保补贴",
+        "广东灵活就业社保补贴"
+      ],
+      "notes": "明确合并更新workers-027，保留广东全省范围，补充广州办理实例；旧条目300元/月起口径改为省级标准+允许市级调整。不得直接新建广州重复公开条目。广东市级明确补贴金额和期限由02或经办核最后口径。",
+      "category": "workers-freelance-smb",
+      "category_label": "个体/自由职业/小微",
+      "node_l2": "自由职业与灵活就业",
+      "node_path": [
+        "个体/自由职业/小微",
+        "自由职业与灵活就业"
+      ],
+      "daily_areas": [],
+      "source_level": "官方",
+      "source_level_code": "official",
+      "source_url": "https://rsj.gz.gov.cn/zwdt/gzdt/content/post_11122103.html",
+      "source_domain": "rsj.gz.gov.cn",
+      "source_site": "rsj.gz.gov.cn",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "claim_url": "",
+      "claim_link_type": "relay",
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对公开官方规则及办理说明；尚未实际办理或验证个人资格。",
+      "card_risk": "低：先实际灵活就业参保、符合重点群体资格再申请。不得虚构就业状态、购买补贴资格或相信付费代办。广州实际补贴金额未独立核定。",
+      "card_risk_detail": "低：先实际灵活就业参保、符合重点群体资格再申请。不得虚构就业状态、购买补贴资格或相信付费代办。广州实际补贴金额未独立核定。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "不向私人中介购买申请资格，不虚构就业或缴费记录，仅使用官方政务经办。",
+      "scam_safe_action": "申请前查实资格、属地规则、缴纳社保和材料，不支付代办保证金。",
+      "in_private_library": false,
+      "verify_status_code": "pending_verification",
+      "entry_note": "官方公开说明是规则出处，并非实际申领入口。",
+      "source_checked_at": "2026-12-30"
+    },
+    {
+      "id": "workers-shanghai-flexible-grad-social-subsidy",
+      "title": "上海：离校2年内未就业高校毕业生灵活就业社保补贴（最低基数50%，累计24月）",
+      "operation": "new_regional_detail",
+      "merge_target_id": null,
+      "parent_id": "workers-004",
+      "product": "离校未就业高校毕业生灵活就业社会保险补贴",
+      "vendor": "上海市人力资源和社会保障局、各区就业促进中心",
+      "geography": {
+        "country": "CN",
+        "province": "上海市",
+        "city": "上海市",
+        "scope": "上海市政策：沪籍高校毕业生或非沪籍上海高校毕业生"
+      },
+      "intro": "符合毕业时间、未就业与首次在沪灵活就业等条件的高校毕业生，可在缴纳本市职工社保后申请专属补贴。",
+      "quota": "按缴费当月职工社会保险缴费基数下限计算的社保费用的50%，并非本人任意选择较高基数实缴费用的50%；按实际登记参保缴费月数累计不超过24个月。",
+      "applicability": "离校2年内未就业高校毕业生，含上海户籍高校毕业生及非沪籍上海高校毕业生，在上海初次就业为灵活就业并参加本市城镇职工基本养老和医疗保险。",
+      "conditions": "办理灵活就业登记并缴纳本市基本养老、医疗保险；非上海户籍上海高校毕业生需有效上海市居住证。携身份证、居住证（如适用）、高校毕业证、申请表及指定银行的实名借记卡（补贴默认发社保卡，已办理社保卡无需另交该银行卡材料）。不能把其他外地毕业生或所有灵活就业人员一概纳入。",
+      "entry_url": "https://www.shanghai.gov.cn/nw17239/20260817/ec08fdb6f8d54560a1001eb21a702739.html",
+      "source_urls": [
+        "https://www.shanghai.gov.cn/nw17239/20260817/ec08fdb6f8d54560a1001eb21a702739.html",
+        "https://rsj.sh.gov.cn/tjypx_17728/20231026/t0035_1419082.html",
+        "https://rsj.sh.gov.cn/tmsztc_17502/20251009/t0035_1435942.html"
+      ],
+      "claim_path": [
+        "按上海政府2026-08-17指引，通过随申办等线上平台或街道/乡镇社区事务受理中心办灵活就业和社保登记",
+        "按规定实际缴纳上海职工养老和医疗保险，备齐身份证、毕业证、专用补贴申请表等材料",
+        "沪籍高校毕业生向户籍地所在区就业促进中心申请；非沪籍上海高校毕业生向在沪居住地所在区就业促进中心申请并提供居住证；经办审核后发至本人社保卡或指定账户"
+      ],
+      "evidence_summary": [
+        "上海市政府2026-08-17发布宝山区办事介绍，明确适用、补贴50%最低基数、24个月及逐项材料和实际区级办理地点。",
+        "沪人社规〔2023〕25号第2条确认全国学历对应身份范围、上海首就业、最低基数算法与24个月；第5条明确2023-10-01实施至2028-09-30。",
+        "上海市人社局2025-09-18便民答复再次确认实际登记缴费月份、统一补贴事宜及属地就业促进中心。"
+      ],
+      "risk": "低：必须真实登记并实际缴纳两项职工社保，金额按最低基数和获批月份而非直接领现金。认准各区就业促进中心，不交中介费或报虚假就业。",
+      "expires": "沪人社规〔2023〕25号2023-10-01生效，2028-09-30有效期届满；个人累计不超24个月",
+      "expires_at": "2028-09-30",
+      "aliases": [
+        "上海灵活就业社保补贴",
+        "上海：灵活就业社保补贴",
+        "上海高校毕业生灵活就业社保补贴",
+        "上海：离校2年内未就业高校毕业生灵活就业社保补贴"
+      ],
+      "notes": "区域子项对照全国框架workers-004，现有北京/广东已建地区示例，上海未见。与career全国上限条目不同，是限定沪籍及在沪毕业人群的具体地方核定算法。",
+      "category": "workers-freelance-smb",
+      "category_label": "个体/自由职业/小微",
+      "node_l2": "自由职业与灵活就业",
+      "node_path": [
+        "个体/自由职业/小微",
+        "自由职业与灵活就业"
+      ],
+      "daily_areas": [],
+      "source_level": "官方",
+      "source_level_code": "official",
+      "source_url": "https://www.shanghai.gov.cn/nw17239/20260817/ec08fdb6f8d54560a1001eb21a702739.html",
+      "source_domain": "www.shanghai.gov.cn",
+      "source_site": "www.shanghai.gov.cn",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "claim_url": "",
+      "claim_link_type": "relay",
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对公开官方规则及办理说明；尚未实际办理或验证个人资格。",
+      "card_risk": "低：必须真实登记并实际缴纳两项职工社保，金额按最低基数和获批月份而非直接领现金。认准各区就业促进中心，不交中介费或报虚假就业。",
+      "card_risk_detail": "低：必须真实登记并实际缴纳两项职工社保，金额按最低基数和获批月份而非直接领现金。认准各区就业促进中心，不交中介费或报虚假就业。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "不向私人中介购买申请资格，不虚构就业或缴费记录，仅使用官方政务经办。",
+      "scam_safe_action": "申请前查实资格、属地规则、缴纳社保和材料，不支付代办保证金。",
+      "in_private_library": false,
+      "verify_status_code": "pending_verification",
+      "entry_note": "官方公开说明是规则出处，并非实际申领入口。",
+      "source_checked_at": "2026-12-30"
+    }
+  ],
+  "http_evidence": [
+    {
+      "url": "https://rsj.gz.gov.cn/zwdt/gzdt/content/post_11122103.html",
+      "effective_url": "https://rsj.gz.gov.cn/zwdt/gzdt/content/post_11122103.html",
+      "status": 200,
+      "bytes": 24969,
+      "sha256": "cc61a926faccbacfa172d64b72c7e8978a07efdb6bfbca6d45bf917b2d148f09",
+      "title": "灵活就业社保补贴常见问题-广州市人力资源和社会保障局网站",
+      "keywords": [
+        "灵活就业",
+        "社保补贴",
+        "社会保险补贴",
+        "广东政务服务网"
+      ]
+    },
+    {
+      "url": "https://www.gz.gov.cn/zt/ljgaqngcwqwl/zccs/content/post_10903377.html",
+      "effective_url": "https://www.gz.gov.cn/zt/ljgaqngcwqwl/zccs/content/post_10903377.html",
+      "status": 200,
+      "bytes": 154230,
+      "sha256": "2b9329b7e807c6bba576182c5cf37e1f3b211b51a884ddf3fbc9f931d0ac28fb",
+      "title": "广东省人力资源和社会保障厅 广东省财政厅关于印发《广东省就业创业补贴补助申请办理指导清单（2026年修订版）》的通知- 广州市人民政府门户网站",
+      "keywords": [
+        "灵活就业",
+        "社保补贴",
+        "社会保险补贴",
+        "300元",
+        "三分之二",
+        "50%",
+        "有效期5年"
+      ]
+    },
+    {
+      "url": "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_10949160.html",
+      "effective_url": "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_10949160.html",
+      "status": 200,
+      "bytes": 99564,
+      "sha256": "39fb5c6f309aa0ab0b996f4b1a390998cb7958ddc0a852e52d5370aafc644354",
+      "title": "广东省高校毕业生就业创业扶持政策清单 - 广州市人民政府门户网站",
+      "keywords": [
+        "灵活就业",
+        "社保补贴",
+        "300元",
+        "50%",
+        "广东公共就业服务云平台"
+      ]
+    },
+    {
+      "url": "https://rsj.gz.gov.cn/gkmlpt/content/11/11125/post_11125415.html",
+      "effective_url": "https://rsj.gz.gov.cn/gkmlpt/content/11/11125/post_11125415.html",
+      "status": 200,
+      "bytes": 66584,
+      "sha256": "b79abd669d00b914f125c5f955e95489f1c260c73c5d18a4d70f5990516c6681",
+      "title": "广州市人力资源和社会保障局  广州市财政局关于印发《广州市市级财政就业补助资金管理办法》的通知",
+      "keywords": []
+    },
+    {
+      "url": "https://www.shanghai.gov.cn/nw17239/20260817/ec08fdb6f8d54560a1001eb21a702739.html",
+      "effective_url": "https://www.shanghai.gov.cn/nw17239/20260817/ec08fdb6f8d54560a1001eb21a702739.html",
+      "status": 200,
+      "bytes": 12174,
+      "sha256": "d118505c0dea9dd7a7059c633308d89af677c31c72b9f3b3e04743ca73c85938",
+      "title": "@灵活就业的高校毕业生，这份社保补贴政策介绍别错过",
+      "keywords": [
+        "灵活就业",
+        "社保补贴",
+        "社会保险补贴",
+        "50%",
+        "24个月",
+        "就业促进中心"
+      ]
+    },
+    {
+      "url": "https://rsj.sh.gov.cn/tjypx_17728/20231026/t0035_1419082.html",
+      "effective_url": "https://rsj.sh.gov.cn/tjypx_17728/20231026/t0035_1419082.html",
+      "status": 200,
+      "bytes": 16384,
+      "sha256": "a1ebd58dc220b424e92c4ff2820671c0ecd713e1f783384779d2a97ea11cd6ed",
+      "title": "上海市人力资源和社会保障局 上海市财政局关于进一步做好灵活就业人员就业创业工作有关事项的补充通知_就业培训_上海市人力资源和社会保障局",
+      "keywords": [
+        "灵活就业",
+        "社会保险补贴",
+        "50%",
+        "24个月",
+        "2028年9月30日",
+        "就业促进中心"
+      ]
+    },
+    {
+      "url": "https://rsj.sh.gov.cn/tmsztc_17502/20251009/t0035_1435942.html",
+      "effective_url": "https://rsj.sh.gov.cn/tmsztc_17502/20251009/t0035_1435942.html",
+      "status": 200,
+      "bytes": 10704,
+      "sha256": "305cff6eea1dec71e4eaf7c0d7daab8f6cf2d99406116907253582968e9b78e6",
+      "title": "毕业后灵活就业，这笔社保补贴记得申请！_民声直通车_上海市人力资源和社会保障局",
+      "keywords": [
+        "灵活就业",
+        "社保补贴",
+        "社会保险补贴",
+        "50%",
+        "24个月",
+        "就业促进中心"
+      ]
+    },
+    {
+      "url": "https://sbs.mof.gov.cn/zxzyzf/jybzzj/202601/t20260119_3982161.htm",
+      "effective_url": "https://sbs.mof.gov.cn/zxzyzf/jybzzj/202601/t20260119_3982161.htm",
+      "status": 200,
+      "bytes": 41013,
+      "sha256": "401be57591c33607098381a46290168f533c70de4b8d6b5a9e80e8f9cfe58f71",
+      "title": "财政部 人力资源社会保障部关于印发《就业补助资金管理办法》的通知",
+      "keywords": [
+        "灵活就业",
+        "社会保险补贴",
+        "50%"
+      ]
+    }
+  ],
+  "merge_plan": {
+    "source_pool_entries": 1500,
+    "queue_entries": 1491,
+    "collection_main_entries_blob": "aadbe7e47a61fe4d6d27432c9af9a34f35c1ab63",
+    "collection_main_queue_blob": "998593c053da819b3b1dbc857eb107c29917ad68",
+    "collection_main_match": [],
+    "live_count": 632,
+    "live_sha256": "eec3e7bbb7e20794aae2044168b676e5facc06141eee2ebb9655529b0f5ac246",
+    "existing_related": [
+      {
+        "id": "workers-027",
+        "title": "广东：灵活就业社保补贴（区域示例）",
+        "quota": "300元/月起（按广东当年清单标准）",
+        "conditions": "就业困难人员等群体；办理灵活就业登记并缴费",
+        "notes": "区域示例条目，对应全国框架条目 workers-004；同一清单含企业吸纳社保补贴等，见 workers-028；入口未定位",
+        "entry_url": ""
+      },
+      {
+        "id": "workers-004",
+        "title": "灵活就业社保补贴（全国框架）",
+        "quota": "补贴比例与金额由地方定（如北京不超过最低缴费额2/3、最长3年；广东300元/月起，均为区域示例）",
+        "conditions": "一般限就业困难人员、离校2年内未就业毕业生等重点群体；需办理灵活就业登记并缴费",
+        "notes": "全国无统一金额；北京、广东为区域示例，见 workers-026、workers-027；广东2026清单另见 入口未定位",
+        "entry_url": ""
+      },
+      {
+        "id": "workers-026",
+        "title": "北京：灵活就业社保补贴（区域示例）",
+        "quota": "不超过以灵活就业人员身份缴纳社会保险费最低缴费额（标准口径）的2/3，最长3年",
+        "conditions": "就业困难人员、离校2年内未就业毕业生等；办理灵活就业登记并缴费",
+        "notes": "区域示例条目，对应全国框架条目 workers-004；入口未定位",
+        "entry_url": ""
+      },
+      {
+        "id": "flexible-employment-social-subsidy",
+        "title": "灵活就业人员社保补贴最高缴费2/3",
+        "quota": "补贴不超过实际缴纳社会保险费的2/3，最长2年（就业困难人员等可延长情形以各地为准）",
+        "conditions": "离校2年内未就业高校毕业生等实现灵活就业并以个人身份缴纳社保的",
+        "notes": "2026年政策清单口径；向户籍地/就业地人社部门申领",
+        "entry_url": "https://imagination.wang/go/flexible-employment-social-subsidy?src=web"
+      }
+    ],
+    "new_shanghai_same_title_scope_match": [],
+    "merge_actions": [
+      {
+        "operation": "enrich_existing",
+        "target": "workers-027",
+        "new_public_count": 0,
+        "rule": "Preserve stable ID and Guangdong scope; replace old 300元/月起 wording by verified province standard and amount caveat; add verified Guangzhou specific application example. Use provincial guide as evidence and canonical local entry as verified; if UI lacks region distinction keep source labels."
+      },
+      {
+        "operation": "add_regional_child",
+        "target": "workers-shanghai-flexible-grad-social-subsidy",
+        "parent": "workers-004",
+        "new_public_count": 1,
+        "rule": "Check private real link and node. If a duplicate Shanghai child exists enrich instead."
+      }
+    ],
+    "limitations": "Public relay hides actual underlying source links; 02 must check private canonical URLs and latest baseline. Central funding 2y vs Guangdong province 3y scope differs; flag for relation review not blindly rewrite central frame."
+  },
+  "limits": "广州既有workers-027地区增强，不用省级金额虚构广州定额；上海独立地方政策，本批未批准/申领/发布。"
+}

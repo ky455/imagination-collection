@@ -1,0 +1,249 @@
+{
+  "batch_id": "railway12306-refund-rules-official-20261230",
+  "status": "collected-pending-processing",
+  "entries": [
+    {
+      "title": "铁路12306：误购新票30分钟内限时免退票费",
+      "intro": "买错了日期、车次等车票信息，符合铁路规定的线上新购票，可以在支付成功后的短时窗口内免退票费。它不是所有火车票永久免退票费。",
+      "entry_url": "https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/orderWarmTips.html?tabIndex=6",
+      "source": "railway12306-refund-rules-official",
+      "adapter": "public-collection",
+      "upstream_section": "铁路误购限时免退票费",
+      "category": "transport",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "2026年2月2日及以后乘车的境内列车，或始发/终到香港西九龙的跨境列车；本人购票账户使用12306网站、官方App或支付宝小程序以电子支付或积分支付完成新购；购票支付成功后30分钟内且距票面发车时间至少4小时；该账户当天尚未用过误购免费退票名额。",
+      "expires": null,
+      "suggested_node": "transport/铁路服务与交通优待",
+      "tags": [
+        "life",
+        "交通出行",
+        "铁路",
+        "官方",
+        "全国"
+      ],
+      "content_hash": "7a1dddd4538b84783b17e7cab2642b882ab90e65678c7c6e7a2b21b6f44dadad",
+      "in_private_library": false
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "railway-12306-mistaken-purchase-free-refund",
+      "title": "铁路12306：误购新票30分钟内限时免退票费",
+      "vendor": "中国国家铁路集团有限公司",
+      "product": "铁路12306旅客误购限时免费退票",
+      "category": "transport",
+      "category_label": "交通出行",
+      "node_l2": "铁路服务与交通优待",
+      "intro": "买错了日期、车次等车票信息，符合铁路规定的线上新购票，可以在支付成功后的短时窗口内免退票费。它不是所有火车票永久免退票费。",
+      "quota": "符合条件的误购订单不收取退票费；每个购票账户每自然日最多办理1个订单。电子支付按原支付渠道退票款，积分支付返还原渠道积分且有效期不变。",
+      "applicability": "铁路12306注册购票账户；符合下述线上新购票、支付方式、列车范围及两个时间条件的真实误购订单。不要求旅客具备学生或重点旅客身份。",
+      "conditions": "2026年2月2日及以后乘车的境内列车，或始发/终到香港西九龙的跨境列车；本人购票账户使用12306网站、官方App或支付宝小程序以电子支付或积分支付完成新购；购票支付成功后30分钟内且距票面发车时间至少4小时；该账户当天尚未用过误购免费退票名额。",
+      "exclusions": [
+        "改签车票",
+        "计次·定期票",
+        "铁路e卡通",
+        "预约购票",
+        "候补购票",
+        "空铁联运",
+        "铁水联运",
+        "团体票",
+        "现金方式",
+        "未在铁路12306官方线上渠道办理的新购订单"
+      ],
+      "expires": "2026年1月19日推出，适用于乘车日期自2026年2月2日起的符合条件车票；官方说明未给出固定结束日期，不等于永久适用。",
+      "expires_at": null,
+      "geography": {
+        "scope": "境内列车，加始发或终到香港西九龙的跨境列车；不推及其他国际列车"
+      },
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "source_domain": "mobile.12306.cn",
+      "source_url": "https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/orderWarmTips.html?tabIndex=6",
+      "source_urls": [
+        "https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/orderWarmTips.html?tabIndex=6",
+        "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260605_4687851.html",
+        "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202601/t20260119_530713.html",
+        "https://kyfw.12306.cn/otn/gonggao/windowRefund.html",
+        "https://www.shanghai.gov.cn/nw17239/20260121/ad22520ef47b436499bf8b2b3c2ad937.html"
+      ],
+      "entry_url_candidate": "https://www.12306.cn/",
+      "entry_url_status": "仅候选官方入口，不是当前免退资格或执行入口；实际登录和按钮未查看，02须重验后才可映射。",
+      "claim_path": [
+        {
+          "action": "购票后尽快核对订单的乘车日期、车次、支付成功时间及实际车站发车时间。",
+          "observable": "对照订单时间分别判断30分钟和4小时时限，不是任一项满足即可。",
+          "sources": [
+            1,
+            2
+          ]
+        },
+        {
+          "action": "确认票种属于电子或积分新购、列车范围符合、且当天购票账户还没有使用该误购名额。",
+          "observable": "预约、候补、改签等排除类型不能据此期待免退费。",
+          "sources": [
+            1,
+            3
+          ]
+        },
+        {
+          "action": "由原购票账户在12306官方网站/App/官方支付宝小程序查找对应购票订单的退票业务。自行查看页面显示的退费金额和订单范围，只有确认无误且确定要取消才自行办理；本候选未验证当前按钮名称或实际页面。",
+          "observable": "官方规则允许符合条件的线上自助免退费；实际订单能否办理及费用显示仍由官方系统判断。",
+          "sources": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "action": "若不满足误购免退条件，先阅读普通退票或对应票种规则，不要借改签绕过费用；需要时从官方客服12306核实后决定。",
+          "observable": "普通退票适用不同费率；积分兑换票通常不支持普通退票，香港西九龙跨境普通退票另有规则。",
+          "sources": [
+            1,
+            4
+          ]
+        },
+        {
+          "action": "若自行完成退票，核对原渠道应退票款或积分是否返还；不要向所谓退款客服交银行卡验证码或转账。",
+          "observable": "官方报道确认电子票款退回原渠道，积分按原渠道返回且有效期不变；本文不承诺即时到账或实测成功。",
+          "sources": [
+            2,
+            3
+          ]
+        }
+      ],
+      "ordinary_refund_comparison": {
+        "scope": "境内普通适用票种，在票面乘车站的开车时间之前办理；不把这些费率套用于跨境、积分兑换等特殊票种",
+        "tiers": [
+          {
+            "remaining": "≥8天",
+            "fee": "不收退票费"
+          },
+          {
+            "remaining": "≥48小时且<8天",
+            "fee": "票面价5%"
+          },
+          {
+            "remaining": "≥24小时且<48小时",
+            "fee": "票面价10%"
+          },
+          {
+            "remaining": "<24小时且开车前",
+            "fee": "票面价20%"
+          }
+        ],
+        "minimum_fee": "通常最低2元，票价低于2元时按票面价计；无退票费档不受此下限影响。",
+        "exceptions": "原票不足8天，改签至8天以上再退也可收5%；改签或变更到站后乘车日期在春运期间，再退票可能按20%核收；开车后改签及积分兑换普通退票有独立限制。铁路责任等特殊情形另有规则，按当期官方说明。",
+        "quota_note": "上海市政府2026年1月转述铁路说明称，原本已经处于普通免费退票时限的操作不占用误购免费退票次数。",
+        "window_note": "线下售票窗口当场发现误购应当场向售票人员提出，不能使用线上30分钟政策推断柜台所有退票均免费。"
+      },
+      "card_risk": "该免退票费服务不是另行付费项目；原车票仍属于已付款订单。不要为测试或获取退款新买车票。",
+      "scam_tip": "仅由原购票账户通过铁路12306官方渠道核对；拒绝退款手续费、代办、陌生链接及索要验证码。",
+      "aliases": [
+        "铁路12306误购限时免费退票",
+        "买错火车票免费退",
+        "30分钟误购退票",
+        "火车票误购免退票费"
+      ],
+      "unknowns": [
+        "未登录、未购买、未改签、未撤销或申请退票，因而不确认当前App的按钮标签、资格判断反馈、实际到账时间或某个订单是否可退。",
+        "未核实部分订单、多人订单、跨日支付退票等细分界面的操作处理，不自行扩大一单规则。",
+        "12306主规则页面为脚本渲染，HTTP200；已读取其当前HTML明确引用的公开业务脚本，政策关键字与搜索索引和政府原文互相吻合。未实际运行登录后的订单页面。"
+      ],
+      "review_status": "pending_manual_review",
+      "in_private_library": false,
+      "verified_claim": false,
+      "source_admission_allowed": false,
+      "publication_allowed": false,
+      "verify_status_code": "pending_verification",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对公开官方规则及办理说明；尚未实际办理或验证个人资格。",
+      "entry_note": "官方公开说明是规则出处，并非实际申领入口。",
+      "source_checked_at": "2026-12-30"
+    }
+  ],
+  "http_evidence": [
+    {
+      "key": "primary",
+      "url": "https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/orderWarmTips.html?tabIndex=6",
+      "http": "200\thttps://mobile.12306.cn/otsmobile/h5/otsbussiness/info/orderWarmTips.html?tabIndex=6\ttext/html; charset=utf-8",
+      "bytes": 6757,
+      "sha256": "83c112781a06344d69075d388b1ecc8e1cb51da89bf9036491b0b2e496288e41",
+      "contains_literal_mistake": false,
+      "contains_literal_30": false
+    },
+    {
+      "key": "beijing",
+      "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260605_4687851.html",
+      "http": "200\thttps://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202606/t20260605_4687851.html\ttext/html; charset=utf-8",
+      "bytes": 34761,
+      "sha256": "59e579f10edf2a3f489cd412895515bc1b1246c57a24e201402a62e9ca7078fa",
+      "contains_literal_mistake": true,
+      "contains_literal_30": true
+    },
+    {
+      "key": "moj",
+      "url": "https://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202601/t20260119_530713.html",
+      "http": "200\thttps://legalinfo.moj.gov.cn/zhfxfzzx/fzzxyw/202601/t20260119_530713.html\ttext/html",
+      "bytes": 60521,
+      "sha256": "307a32aad147f6d0d11633cb73e1a7b190e28ef964f7995f7d046c8b5b0e63d6",
+      "contains_literal_mistake": true,
+      "contains_literal_30": true
+    },
+    {
+      "key": "ordinary",
+      "url": "https://kyfw.12306.cn/otn/gonggao/windowRefund.html",
+      "http": "200\thttps://kyfw.12306.cn/otn/gonggao/windowRefund.html\ttext/html;charset=UTF-8",
+      "bytes": 13004,
+      "sha256": "9316583bce812d418361a6268f07714d3ebd6c53fb143252c15243161099fa58",
+      "contains_literal_mistake": true,
+      "contains_literal_30": false
+    },
+    {
+      "key": "shanghai",
+      "url": "https://www.shanghai.gov.cn/nw17239/20260121/ad22520ef47b436499bf8b2b3c2ad937.html",
+      "http": "200\thttps://www.shanghai.gov.cn/nw17239/20260121/ad22520ef47b436499bf8b2b3c2ad937.html\ttext/html; charset=utf-8",
+      "bytes": 11460,
+      "sha256": "217fb78214f86ddbb0a763f84fb8ba0c9b1e54a6434dfc4eabddb536750b3d64",
+      "contains_literal_mistake": true,
+      "contains_literal_30": true
+    }
+  ],
+  "primary_script_receipt": {
+    "key": "primary-linked-js",
+    "url": "https://mobile.12306.cn/otsmobile/h5/otsbussiness/info/js/orderWarmTips.37b49e5.js",
+    "http": "200",
+    "bytes": 108108,
+    "sha256": "2453c261df8e48c0be3002dce2ec93a2a4abd1b941ad4a846dfa86b1281c7a09",
+    "all_required_policy_terms_present": true,
+    "html_references_bundle": true,
+    "method": "read linked static public asset for literal official policy rendering; no login/claim"
+  },
+  "dedupe": {
+    "public_record_count": 632,
+    "public_guide_count": 1120,
+    "base_data_sha256": "a9ba5b3ff14b17f07892cc7aea69241918e49f268c118c5085f0dcb12f2a27e6",
+    "base_guides_sha256": "5863bd3dce8181d8cb731a684731a6f79b4613f7ac0a7d68cd4528a68378770b",
+    "exact_id_exists": false,
+    "railway_refund_record_hits": [],
+    "railway_refund_guide_hits": [],
+    "existing_related_ids": [
+      "railway-student-ticket",
+      "12306-student-ticket",
+      "railway-changxing-points",
+      "railway-special-passenger"
+    ],
+    "private_url_dedupe": "pending 02; public /go conceals underlying true record URL",
+    "source_http_200": 5,
+    "candidate_sha256": "d4fbb34fcbe67cfdfa6f6898818bdbfff962d6c3e3c5ca328304c216e781e35f",
+    "primary_linked_js_http_200": true,
+    "primary_linked_js_sha256": "2453c261df8e48c0be3002dce2ec93a2a4abd1b941ad4a846dfa86b1281c7a09"
+  },
+  "limits": "确认官方规则不等于订单符合；未购买或退票、未批准发布，不把失效时限冒称永久。"
+}

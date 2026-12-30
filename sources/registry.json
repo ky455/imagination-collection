@@ -242,6 +242,36 @@
       "cursor": null,
       "content_hash": "83c7e19cabbfcfe2e12b743f31eb12e75df2f0fb7b388a4c3533fa097e370543",
       "consecutive_failures": 0
+    },
+    {
+      "id": "guangzhou-shanghai-employment-subsidy-official",
+      "repo": null,
+      "url": "https://rsj.gz.gov.cn/",
+      "license": "只保存公开事实、自写摘要、官方链接及校验证据，不复制受保护正文",
+      "scope": "广州/上海灵活就业社保补贴官方规则",
+      "absorbed": "2候选，广东既有条目增强+上海新候选，待核",
+      "checked_at": "2026-12-30",
+      "adapter": "public-collection",
+      "manual_only": true,
+      "last_run_at": "2026-12-30",
+      "cursor": null,
+      "content_hash": "cc61a926faccbacfa172d64b72c7e8978a07efdb6bfbca6d45bf917b2d148f09",
+      "consecutive_failures": 0
+    },
+    {
+      "id": "railway12306-refund-rules-official",
+      "repo": null,
+      "url": "https://www.12306.cn/",
+      "license": "只保存公开事实、自写摘要、官方链接及校验证据，不复制受保护正文",
+      "scope": "12306误购限时免退票费规则",
+      "absorbed": "1官方候选，待核",
+      "checked_at": "2026-12-30",
+      "adapter": "public-collection",
+      "manual_only": true,
+      "last_run_at": "2026-12-30",
+      "cursor": null,
+      "content_hash": "83c112781a06344d69075d388b1ecc8e1cb51da89bf9036491b0b2e496288e41",
+      "consecutive_failures": 0
     }
   ]
 }
