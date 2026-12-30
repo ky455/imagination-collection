@@ -1,6 +1,6 @@
 {
   "batch_id": "municipal-transit-official-20261230",
-  "status": "pending-private-library-review",
+  "status": "02-03-isolated-reviewed-pending-real-approval",
   "checked_at": "2026-12-30T09:33:00Z",
   "entries": [
     {
@@ -10,10 +10,10 @@
       "source": "municipal-transit-official",
       "adapter": "public-collection",
       "upstream_section": "公共交通优惠",
-      "category": "life",
+      "category": "transport",
       "collected_at": "2026-12-30",
       "verify_status": "collected-pending-processing",
-      "conditions": "指定载体为交通卡公司发行的交通码、杭州通通用卡、杭州通旅游消费卡、杭州成人市民卡电子钱包。跨区段不计累计，也无相关优惠；仅两次地铁出行不享该换乘减免；不把普通地铁乘车码误作交通码。",
+      "conditions": "指定载体为交通卡公司发行的交通码、杭州通通用卡、杭州通旅游消费卡、杭州成人市民卡电子钱包。跨区段不计累计，也无相关优惠；仅两次地铁出行不享该换乘减免；不把普通地铁乘车码误作交通码。 最高2元仅限公交或水上巴士转地铁，不泛指所有换乘。",
       "expires": null,
       "suggested_node": "transport/公交地铁优惠",
       "tags": [
@@ -33,10 +33,10 @@
       "source": "municipal-transit-official",
       "adapter": "public-collection",
       "upstream_section": "公共交通优惠",
-      "category": "life",
+      "category": "transport",
       "collected_at": "2026-12-30",
       "verify_status": "collected-pending-processing",
-      "conditions": "使用普通深圳通实体卡或符合政策的深圳发行手机交通卡；深圳通二维码与实体/虚拟交通卡的地铁及换乘规则不同，此处不承诺乘车码享地铁9.5折。",
+      "conditions": "使用普通深圳通实体卡或符合政策的深圳发行手机交通卡；深圳通二维码与实体/虚拟交通卡的地铁及换乘规则不同，此处不承诺乘车码享地铁9.5折。 2023年FAQ所列公交不同线路、公交转地铁、地铁转公交90分钟减0.4元的其他方向须再核当前规则；不作为已确认的当前折扣。",
       "expires": null,
       "suggested_node": "transport/公交地铁优惠",
       "tags": [
@@ -56,10 +56,10 @@
       "source": "municipal-transit-official",
       "adapter": "public-collection",
       "upstream_section": "公共交通优惠",
-      "category": "life",
+      "category": "transport",
       "collected_at": "2026-12-30",
       "verify_status": "collected-pending-processing",
-      "conditions": "办理带国家交通联合标识的武汉通卡，线下自营或授权网点发行，最低充值10元、余额上限1000元；销售版和押金版购卡费用不同，实际以官方网点为准。",
+      "conditions": "办理带国家交通联合标识的武汉通卡，线下自营或授权网点发行，最低充值10元、最高充值限额1000元（每次线下充值为10元整数倍，具体规则以网点为准）；销售版和押金版购卡费用不同，实际以官方网点为准。",
       "expires": null,
       "suggested_node": "transport/公交地铁优惠",
       "tags": [
@@ -82,10 +82,10 @@
       "product": "杭州公共交通月度累乘和换乘优惠",
       "vendor": "杭州地铁、杭州城市通交通卡公司",
       "intro": "经常乘坐杭州地铁、常规公交或水上巴士，可以用指定交通卡或交通码累计消费并叠加换乘优惠。",
-      "quota": "自然月累计不足50元按9折，满50元至不足100元按7折，满100元按5折；同一合规卡码3至90分钟换乘可享一次最高2元减免（部分优惠类卡最高1元）。",
+      "quota": "自然月累计不足50元按9折，满50元至不足100元按7折，满100元按5折；公交或水上巴士→地铁，同一合规卡码3至90分钟，可享一次最高2元减免（部分优惠类卡最高1元）。",
       "applicability": "杭州市内指定线路普通乘客及通勤人员；不以杭州户籍为条件。",
-      "conditions": "指定载体为交通卡公司发行的交通码、杭州通通用卡、杭州通旅游消费卡、杭州成人市民卡电子钱包。跨区段不计累计，也无相关优惠；仅两次地铁出行不享该换乘减免；不把普通地铁乘车码误作交通码。",
-      "entry_url": null,
+      "conditions": "指定载体为交通卡公司发行的交通码、杭州通通用卡、杭州通旅游消费卡、杭州成人市民卡电子钱包。跨区段不计累计，也无相关优惠；仅两次地铁出行不享该换乘减免；不把普通地铁乘车码误作交通码。 最高2元仅限公交或水上巴士转地铁，不泛指所有换乘。",
+      "entry_url": "",
       "source_urls": [
         "https://www.hhtz.gov.cn/col/col1486030/art/2026/art_9ffbe2254c4e4965b904aaff9332ac0a.html",
         "https://www.hhtz.gov.cn/art/2025/7/15/art_1486030_59077300.html"
@@ -93,7 +93,7 @@
       "claim_path": [
         "进入杭州地铁票务规则说明，核对指定交通码",
         "用杭州公共交通APP或杭州市民卡APP申领交通码并充值，也可用符合条件的指定交通卡",
-        "每次使用同一卡码在指定线路刷卡扫码；换乘3至90分钟内使用相同载体"
+        "每次使用同一卡码在指定线路刷卡扫码；公交或水上巴士转地铁3至90分钟内使用相同载体，核实是否适用最高2元。"
       ],
       "evidence_summary": [
         "2026-06-25 滨江区政府发布杭州地铁优惠细则，包含阶梯累计、换乘时段和最高额、跨区限制。",
@@ -112,12 +112,11 @@
       "category_label": "交通出行",
       "source_level": "官方",
       "source_level_code": "official",
-      "verified_at": "2026-12-30",
       "verify_status": "待核实",
       "expires": "常态政策；官方未列固定截止日，以实际乘车规则为准",
       "expires_at": null,
-      "claim_link_type": "none",
-      "claim_url": null,
+      "claim_link_type": "relay",
+      "claim_url": "",
       "source_url": "https://www.hhtz.gov.cn/col/col1486030/art/2026/art_9ffbe2254c4e4965b904aaff9332ac0a.html",
       "source_domain": "www.hhtz.gov.cn",
       "geography": {
@@ -125,13 +124,13 @@
         "province": "浙江省",
         "city": "杭州市"
       },
-      "review_status": "candidate-needs-02-review",
+      "review_status": "pending_manual_review",
       "verified_claim": false,
       "promo_disclosure": "",
       "has_entry": false,
       "authenticity_level": "pending",
-      "authenticity_label": "待审核",
-      "authenticity_note": "官方出处可达；未实际乘车、办卡或支付。公开办理路径待02/03复核。",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对官方出处，未实际购卡充值乘车，不作为实际办理证明",
       "card_risk": "低：需要实付乘车费或预存余额，不保证无开卡费用；通过官方发行渠道办理，核对充值和退余额规则。",
       "card_risk_detail": "低：需要实付乘车费或预存余额，不保证无开卡费用；通过官方发行渠道办理，核对充值和退余额规则。",
       "card_risk_level": "low",
@@ -149,7 +148,15 @@
       "in_private_library": false,
       "source_site": "www.hhtz.gov.cn",
       "evidence_status": "official_source_verified",
-      "entry_note": "官方票务规则仅作证据，不作为领取或付款入口；实际使用须符合各市载体及乘车条件。"
+      "entry_note": "票务说明或售卡网点指南，非网上领取入口；使用官方服务渠道",
+      "verify_status_code": "pending_verification",
+      "source_checked_at": "2026-12-30",
+      "pipeline_replay": {
+        "candidate_id": "e79f9bd7f121c299a853fde0b31833bd91e6fd313fda79a79c4269e12b5993d9",
+        "origin": "legacy",
+        "result": "pending",
+        "scope": "isolated actual Collector validation; no production import"
+      }
     },
     {
       "id": "shenzhen-transit-card-discount",
@@ -159,10 +166,10 @@
       "product": "深圳通实体卡及合规手机卡优惠",
       "vendor": "深圳市交通运输局、深圳通",
       "intro": "经常乘深圳公交或地铁的乘客可以使用深圳通卡获取票价折扣及符合条件的换乘减免。",
-      "quota": "地铁普通车厢9.5折；公交票价首3元部分8折、3至6元部分7.5折、6元以上部分6.5折；符合条件的90分钟换乘额外减0.4元/次。",
+      "quota": "地铁普通车厢9.5折；公交票价首3元部分8折、3至6元部分7.5折、6元以上部分6.5折；2026年政府网页明确公交、有轨电车或云巴转地铁普通车厢的符合条件换乘减0.4元/次。",
       "applicability": "深圳市内普通公交及普通地铁车厢乘客，不限定深圳户籍。",
-      "conditions": "使用普通深圳通实体卡或符合政策的深圳发行手机交通卡；深圳通二维码与实体/虚拟交通卡的地铁及换乘规则不同，此处不承诺乘车码享地铁9.5折。",
-      "entry_url": null,
+      "conditions": "使用普通深圳通实体卡或符合政策的深圳发行手机交通卡；深圳通二维码与实体/虚拟交通卡的地铁及换乘规则不同，此处不承诺乘车码享地铁9.5折。 2023年FAQ所列公交不同线路、公交转地铁、地铁转公交90分钟减0.4元的其他方向须再核当前规则；不作为已确认的当前折扣。",
+      "entry_url": "",
       "source_urls": [
         "https://jtys.sz.gov.cn/zwgk/ztzl/ggqsydw/jt/szt/ywxx/cjwt/content/post_10814268.html",
         "https://jtys.sz.gov.cn/zwgk/ztzl/ggqsydw/jt/szt/ywxx/cjwt/content/post_10814266.html",
@@ -171,7 +178,7 @@
       "claim_path": [
         "进入深圳市交通运输局深圳通售卡及充值指引",
         "在深圳通APP普卡商城或指定网点选购普通卡，按官方渠道充值",
-        "刷同一符合政策的深圳通卡进出站；公交/地铁换乘在规定时段内使用同一卡"
+        "刷同一符合政策的深圳通卡进出站；公交、有轨电车或云巴转地铁普通车厢按规定时段及同一卡条件核对优惠。"
       ],
       "evidence_summary": [
         "2023-01-10 深圳市交通运输局列明普通地铁9.5折、公交阶梯分段和90分钟换乘额。",
@@ -190,12 +197,11 @@
       "category_label": "交通出行",
       "source_level": "官方",
       "source_level_code": "official",
-      "verified_at": "2026-12-30",
       "verify_status": "待核实",
       "expires": "常态政策；官方未列固定截止日，以实际乘车规则为准",
       "expires_at": null,
-      "claim_link_type": "none",
-      "claim_url": null,
+      "claim_link_type": "relay",
+      "claim_url": "",
       "source_url": "https://jtys.sz.gov.cn/zwgk/ztzl/ggqsydw/jt/szt/ywxx/cjwt/content/post_10814268.html",
       "source_domain": "jtys.sz.gov.cn",
       "geography": {
@@ -203,13 +209,13 @@
         "province": "广东省",
         "city": "深圳市"
       },
-      "review_status": "candidate-needs-02-review",
+      "review_status": "pending_manual_review",
       "verified_claim": false,
       "promo_disclosure": "",
       "has_entry": false,
       "authenticity_level": "pending",
-      "authenticity_label": "待审核",
-      "authenticity_note": "官方出处可达；未实际乘车、办卡或支付。公开办理路径待02/03复核。",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对官方出处，未实际购卡充值乘车，不作为实际办理证明",
       "card_risk": "低：需支付实际车费；实体卡可能收押金或售卡费用，需预存余额；勿购买私人共享卡。",
       "card_risk_detail": "低：需支付实际车费；实体卡可能收押金或售卡费用，需预存余额；勿购买私人共享卡。",
       "card_risk_level": "low",
@@ -227,7 +233,15 @@
       "in_private_library": false,
       "source_site": "jtys.sz.gov.cn",
       "evidence_status": "official_source_verified",
-      "entry_note": "官方票务规则仅作证据，不作为领取或付款入口；实际使用须符合各市载体及乘车条件。"
+      "entry_note": "票务说明或售卡网点指南，非网上领取入口；使用官方服务渠道",
+      "verify_status_code": "pending_verification",
+      "source_checked_at": "2026-12-30",
+      "pipeline_replay": {
+        "candidate_id": "d73ff326bca7860f4104cae8ac58b7975d1e13826436c00dff32535c88c42bca",
+        "origin": "legacy",
+        "result": "pending",
+        "scope": "isolated actual Collector validation; no production import"
+      }
     },
     {
       "id": "wuhan-transit-interoperable-card-discount",
@@ -239,8 +253,8 @@
       "intro": "武汉通交通联合互通卡既支持当地公交、地铁等，也可按异地规则在互联互通城市乘车。",
       "quota": "武汉市内公交8折、地铁9折；异地折扣由当地政策决定，不保证在异地同折。",
       "applicability": "在武汉搭乘公交、地铁的普通乘客；可兼顾异地出行需求。",
-      "conditions": "办理带国家交通联合标识的武汉通卡，线下自营或授权网点发行，最低充值10元、余额上限1000元；销售版和押金版购卡费用不同，实际以官方网点为准。",
-      "entry_url": null,
+      "conditions": "办理带国家交通联合标识的武汉通卡，线下自营或授权网点发行，最低充值10元、最高充值限额1000元（每次线下充值为10元整数倍，具体规则以网点为准）；销售版和押金版购卡费用不同，实际以官方网点为准。",
+      "entry_url": "",
       "source_urls": [
         "https://jtj.wuhan.gov.cn/jtzx/zwdt/202609/t20260921_2851360.shtml",
         "https://www.wuhan.gov.cn/hdjl/rdhy/202609/t20260921_2851391.shtml"
@@ -266,12 +280,11 @@
       "category_label": "交通出行",
       "source_level": "官方",
       "source_level_code": "official",
-      "verified_at": "2026-12-30",
       "verify_status": "待核实",
       "expires": "常态政策；官方未列固定截止日，以实际乘车规则为准",
       "expires_at": null,
-      "claim_link_type": "none",
-      "claim_url": null,
+      "claim_link_type": "relay",
+      "claim_url": "",
       "source_url": "https://jtj.wuhan.gov.cn/jtzx/zwdt/202609/t20260921_2851360.shtml",
       "source_domain": "jtj.wuhan.gov.cn",
       "geography": {
@@ -279,13 +292,13 @@
         "province": "湖北省",
         "city": "武汉市"
       },
-      "review_status": "candidate-needs-02-review",
+      "review_status": "pending_manual_review",
       "verified_claim": false,
       "promo_disclosure": "",
       "has_entry": false,
       "authenticity_level": "pending",
-      "authenticity_label": "待审核",
-      "authenticity_note": "官方出处可达；未实际乘车、办卡或支付。公开办理路径待02/03复核。",
+      "authenticity_label": "待核实",
+      "authenticity_note": "政府官网转载发行方公开新闻，原始媒体来源保留；未实际办卡、充值或乘车。",
       "card_risk": "低：储值及卡片费用/押金；非免费乘车。未纳入已结束的12月21至23日免费开卡促销。",
       "card_risk_detail": "低：储值及卡片费用/押金；非免费乘车。未纳入已结束的12月21至23日免费开卡促销。",
       "card_risk_level": "low",
@@ -303,7 +316,15 @@
       "in_private_library": false,
       "source_site": "jtj.wuhan.gov.cn",
       "evidence_status": "official_source_verified",
-      "entry_note": "官方票务规则仅作证据，不作为领取或付款入口；实际使用须符合各市载体及乘车条件。"
+      "entry_note": "票务说明或售卡网点指南，非网上领取入口；使用官方服务渠道",
+      "verify_status_code": "pending_verification",
+      "source_checked_at": "2026-12-30",
+      "pipeline_replay": {
+        "candidate_id": "8e9893ea4fb26fda85aac8d51c16a60bdd2f22ebe739dd0b65daac6e88733511",
+        "origin": "legacy",
+        "result": "pending",
+        "scope": "isolated actual Collector validation; no production import"
+      }
     }
   ],
   "http_evidence": [
@@ -505,5 +526,16 @@
     "public_alias_id_entry_overlap": 0,
     "limitations": "Public site uses relay URL. Private canonical URL dedupe required; source-pool full contents independently checked."
   },
-  "limits": "公开官方票务、7处来源HTTP 200；候选权益非已办理、非已上线，需02/03真库去重与节点/领取路径审核。"
+  "limits": "官方证据核对完成、652真库精确去重无冲突；修正杭州和深圳换乘方向、武汉充值限额；三项均待人工审核，禁止把票务说明当领取入口。",
+  "review_02_03": {
+    "private_truth_count": 652,
+    "existing_transport_count": 17,
+    "registered_node": "transport/公交地铁优惠",
+    "exact_duplicates": 0,
+    "official_sources": 7,
+    "isolated_first_import": 3,
+    "repeat_import": 0,
+    "rejected": 0,
+    "published": 0
+  }
 }
