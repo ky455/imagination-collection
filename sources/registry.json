@@ -227,6 +227,21 @@
       "cursor": null,
       "content_hash": "d67ec8d62219ee52a9797734a43a83f08e161e9d21c06edf69962d2bb4e22776",
       "consecutive_failures": 0
+    },
+    {
+      "id": "public-child-welfare-official",
+      "repo": null,
+      "url": "https://www.jinan.gov.cn/",
+      "license": "仅公开官方政策事实、链接和自写摘要，不复制原文",
+      "scope": "全国孤儿助学及济南本地事实无人抚养儿童教育和生活保障",
+      "absorbed": "3条真实候选，其中1条为既有全国条目的待审属地增强",
+      "checked_at": "2026-12-30",
+      "adapter": "public-collection",
+      "manual_only": true,
+      "last_run_at": "2026-12-30",
+      "cursor": null,
+      "content_hash": "83c7e19cabbfcfe2e12b743f31eb12e75df2f0fb7b388a4c3533fa097e370543",
+      "consecutive_failures": 0
     }
   ]
 }

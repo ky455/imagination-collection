@@ -1,0 +1,450 @@
+{
+  "batch_id": "public-child-welfare-official-20261230-05",
+  "status": "collected-pending-processing",
+  "checked_at": "2026-12-30T10:41:00Z",
+  "entries": [
+    {
+      "title": "全国“福彩圆梦”孤儿助学：每学年1万元",
+      "intro": "成年后仍在符合要求学校连续全日制就读的孤儿可申请专门助学金，帮助承担就学生活支出。",
+      "entry_url": "https://www.hunan.gov.cn/zqt/zcsd/202504/t20250409_33635088.html",
+      "source": "public-child-welfare-official",
+      "adapter": "public-collection",
+      "upstream_section": "困境儿童教育与生活保障",
+      "category": "aid",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "提交项目申请表、身份证户口簿及录取通知书或最新学籍证明/学信网电子报告；被收养残疾孤儿另提交收养登记证和残疾证明。每学年开始第一个月内按要求复核；新学历阶段重新申请。保留学籍或休学期间暂停，复学按规定续发。不承诺父母在18岁后双亡或事实无人抚养身份自动符合国家项目（地方扩围另核）。",
+      "expires": null,
+      "suggested_node": "aid/在校学生资助",
+      "tags": [
+        "life",
+        "儿童福利",
+        "民政",
+        "官方"
+      ],
+      "content_hash": "291b6a5b5b7cdef1941b216ac3378090f2c2f1778fa0d24f548d6a1819883593",
+      "in_private_library": false
+    },
+    {
+      "title": "济南事实无人抚养儿童助学工程：每学年1万元",
+      "intro": "已获事实无人抚养儿童资格的济南学生成年后继续符合规定的全日制学业，可以申请独立于孤儿助学的地方教育补助。",
+      "entry_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html",
+      "source": "public-child-welfare-official",
+      "adapter": "public-collection",
+      "upstream_section": "困境儿童教育与生活保障",
+      "category": "aid",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "申请人持身份证、录取通知书原件或学籍证明到户籍地民政部门办理。应征入伍、因病休学期间暂停；取消学籍、退学、开除学籍取消发放资格；非济南居民不直接套用此标准。",
+      "expires": null,
+      "suggested_node": "aid/在校学生资助",
+      "tags": [
+        "life",
+        "儿童福利",
+        "民政",
+        "官方"
+      ],
+      "content_hash": "cdf451be08eb089d06879c96c03ab3fde064193fce6af6196f256623df037e82",
+      "in_private_library": false
+    },
+    {
+      "title": "济南事实无人抚养儿童基本生活保障：2026年每月2228元标准",
+      "intro": "父母确实无法履行监护抚养责任且符合认定条件的济南未成年人，可以申领有明确属地办理路径的基本生活保障。",
+      "entry_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_0d0c351b44804745b3c83b26d5460ec7.html",
+      "source": "public-child-welfare-official",
+      "adapter": "public-collection",
+      "upstream_section": "困境儿童教育与生活保障",
+      "category": "aid",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "由监护人、受委托近亲属或按规定由村居委提出申请；提供事实无人抚养儿童基本生活补贴申请表、户籍、身份及父母情形证明等材料。以属地民政部门认定为准；保障情形改变时及时报告，不能冒领。不以某个地市标准覆盖全国。",
+      "expires": null,
+      "suggested_node": "aid/特殊群体补贴与社会救助",
+      "tags": [
+        "life",
+        "儿童福利",
+        "民政",
+        "官方"
+      ],
+      "content_hash": "3f95bc47af202597c3185aaa4c726a5de11d8438c838cb08fc647cd002cb7f0d",
+      "in_private_library": false
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "aid-national-orphan-fucai-education-grant",
+      "title": "全国“福彩圆梦”孤儿助学：每学年1万元",
+      "product": "福彩圆梦·孤儿助学工程",
+      "vendor": "民政部和地方各级民政部门",
+      "node_l2": "在校学生资助",
+      "geography": {
+        "country": "CN",
+        "scope": "中国大陆全国国家项目"
+      },
+      "intro": "成年后仍在符合要求学校连续全日制就读的孤儿可申请专门助学金，帮助承担就学生活支出。",
+      "quota": "符合条件者每学年1万元；按月或季度打入受助人本人银行账户。批准后计发至当前学历阶段学制期满，每学年复核，不是一次性无条件发放。",
+      "applicability": "18周岁前已获孤儿身份、未被收养，18周岁后在中国境内普通高中、中职或普通高校连续全日制就读，包括符合全国研究生招生计划的全日制硕士生。已被收养的残疾孤儿符合连续就学条件亦纳入。非全日制、博士阶段不属于本国家项目列明范围。",
+      "conditions": "提交项目申请表、身份证户口簿及录取通知书或最新学籍证明/学信网电子报告；被收养残疾孤儿另提交收养登记证和残疾证明。每学年开始第一个月内按要求复核；新学历阶段重新申请。保留学籍或休学期间暂停，复学按规定续发。不承诺父母在18岁后双亡或事实无人抚养身份自动符合国家项目（地方扩围另核）。",
+      "entry_url": "https://www.hunan.gov.cn/zqt/zcsd/202504/t20250409_33635088.html",
+      "source_urls": [
+        "https://www.hunan.gov.cn/zqt/zcsd/202504/t20250409_33635088.html",
+        "https://mzt.fujian.gov.cn/gk/tzgg/202507/t20250704_6961888.htm",
+        "https://jnmz.jinan.gov.cn/col/col99431/art/2026/art_a02be12f290e403ba7326abbd20605a5.html"
+      ],
+      "claim_path": [
+        "查看湖南省政府转载的民政部2025实施办法与申请材料",
+        "社会散居孤儿向孤儿身份认定地乡镇/街道民政工作部门申请；被收养残疾孤儿向本人户籍地乡镇/街道提出；福利机构收留抚养孤儿向机构主管民政部门申请",
+        "提交身份与学籍等材料，等待民政审核；通过后按规定发放到本人账户，每学年完成学籍复核"
+      ],
+      "evidence_summary": [
+        "湖南省政府转载民政部2025-04-01民发〔2025〕13号，明确18岁前身份、受助范围、金额、申请地点和后续管理。",
+        "福建省民政厅转载同一国家文件并部署地区实际实施，确认2019暂行办法废止。",
+        "济南民政局2026第三季度工作进展确认本年秋季仍实际开展和发放孤儿助学，未读取任何受助个人名单。"
+      ],
+      "aliases": [
+        "福彩圆梦",
+        "孤儿助学工程",
+        "孤儿助学金"
+      ],
+      "risk": "低：官方审核后支付本人账户，无需购买彩票、交押金或向代办提供银行卡验证码；材料只交民政部门。",
+      "notes": "与线上已有孤儿基本生活费不同，本批为成年后继续合规就学的专门项目；不将地方放宽范围当全国条件。",
+      "category": "aid",
+      "category_label": "助学资助",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://www.hunan.gov.cn/zqt/zcsd/202504/t20250409_33635088.html",
+      "source_domain": "www.hunan.gov.cn",
+      "source_site": "www.hunan.gov.cn",
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对公开官方政策、办理说明；未进行实际申请或个人资格核验。",
+      "card_risk": "低：官方审核后支付本人账户，无需购买彩票、交押金或向代办提供银行卡验证码；材料只交民政部门。",
+      "card_risk_detail": "低：官方审核后支付本人账户，无需购买彩票、交押金或向代办提供银行卡验证码；材料只交民政部门。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "认准属地民政部门和政务官方入口，不交押金或额外代办费，不泄露验证码。",
+      "scam_safe_action": "使用真实身份与学籍材料，资金以正式审核发放为准。",
+      "node_path": [
+        "助学资助",
+        "在校学生资助"
+      ],
+      "daily_areas": [],
+      "in_private_library": false,
+      "expires": "现行政策，未见固定终止日；按资格年度/就读状态动态复核。",
+      "expires_at": null,
+      "verify_status_code": "pending_verification",
+      "entry_note": "公开官方指引不等于直接领取。按属地民政部门要求核实。",
+      "source_checked_at": "2026-12-30"
+    },
+    {
+      "id": "aid-jinan-factually-unparented-education-grant",
+      "title": "济南事实无人抚养儿童助学工程：每学年1万元",
+      "product": "济南市事实无人抚养儿童助学工程",
+      "vendor": "济南市民政部门",
+      "node_l2": "在校学生资助",
+      "geography": {
+        "country": "CN",
+        "province": "山东省",
+        "city": "济南市",
+        "scope": "济南市户籍地方项目"
+      },
+      "intro": "已获事实无人抚养儿童资格的济南学生成年后继续符合规定的全日制学业，可以申请独立于孤儿助学的地方教育补助。",
+      "quota": "每人每学年1万元，就读期间按月或季度打入本人银行卡；入学未满18岁者从满18岁当月起发放，入学已满18岁者从入学当月起发放。",
+      "applicability": "济南市户籍，已认定为事实无人抚养儿童身份，年满18周岁后在普通全日制本科、专科、高职或中等职业学校就读的中专、大专、本科学生及硕士研究生。",
+      "conditions": "申请人持身份证、录取通知书原件或学籍证明到户籍地民政部门办理。应征入伍、因病休学期间暂停；取消学籍、退学、开除学籍取消发放资格；非济南居民不直接套用此标准。",
+      "entry_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html",
+      "source_urls": [
+        "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html",
+        "https://www.jinan.gov.cn/col/col118356/art/2026/art_536962554b5c470c8c719235aaa7ebb5.html"
+      ],
+      "claim_path": [
+        "查看济南市政府2026儿童福利问答中“事实无人抚养儿童助学工程”条目",
+        "向户籍所在地县级民政部门或乡镇/街道政府提出申请，按要求提供个人身份证及录取或学籍材料",
+        "由民政部门认定，通过后按月或季度发放至本人银行卡，学籍状态变化及时报告"
+      ],
+      "evidence_summary": [
+        "济南市政府2026详细问答明确18周岁后继续就读资格、当地户籍、1万元金额、办理材料与发放暂停条件。",
+        "济南市民政局2026-01-09便民答复再次确认成年后符合条件全日制在校（不含博士）可申请本地每学年1万元。"
+      ],
+      "aliases": [
+        "济南事实无人抚养儿童助学",
+        "济南市事实无人抚养儿童助学"
+      ],
+      "risk": "低：身份审核与学籍真实是前提；不交中介费，不购买“资助名额”。本人银行卡仅向正式受理部门提供。",
+      "notes": "地方助学与国家项目孤儿身份不同，不全国化，不假定叠加领取。",
+      "category": "aid",
+      "category_label": "助学资助",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html",
+      "source_domain": "www.jinan.gov.cn",
+      "source_site": "www.jinan.gov.cn",
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对公开官方政策、办理说明；未进行实际申请或个人资格核验。",
+      "card_risk": "低：身份审核与学籍真实是前提；不交中介费，不购买“资助名额”。本人银行卡仅向正式受理部门提供。",
+      "card_risk_detail": "低：身份审核与学籍真实是前提；不交中介费，不购买“资助名额”。本人银行卡仅向正式受理部门提供。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "认准属地民政部门和政务官方入口，不交押金或额外代办费，不泄露验证码。",
+      "scam_safe_action": "使用真实身份与学籍材料，资金以正式审核发放为准。",
+      "node_path": [
+        "助学资助",
+        "在校学生资助"
+      ],
+      "daily_areas": [],
+      "in_private_library": false,
+      "expires": "现行政策，未见固定终止日；按资格年度/就读状态动态复核。",
+      "expires_at": null,
+      "verify_status_code": "pending_verification",
+      "entry_note": "公开官方指引不等于直接领取。按属地民政部门要求核实。",
+      "source_checked_at": "2026-12-30"
+    },
+    {
+      "id": "aid-jinan-factually-unparented-living-allowance",
+      "title": "济南事实无人抚养儿童基本生活保障：2026年每月2228元标准",
+      "product": "济南市事实无人抚养儿童基本生活补贴",
+      "vendor": "济南市各区县民政部门、乡镇人民政府或街道办事处",
+      "node_l2": "特殊群体补贴与社会救助",
+      "geography": {
+        "country": "CN",
+        "province": "山东省",
+        "city": "济南市",
+        "scope": "济南市户籍；各区县按儿童户籍属地办理"
+      },
+      "intro": "父母确实无法履行监护抚养责任且符合认定条件的济南未成年人，可以申领有明确属地办理路径的基本生活保障。",
+      "quota": "济南2026年度救助清单列明事实无人抚养儿童基本生活标准2228元/人/月。实际发放按审核及相关待遇衔接规则执行，不保证可叠加其他全部补贴。",
+      "applicability": "济南市户籍未成年人，父母双方处于规定重残、重病、服刑或依法限人身自由、失联、被撤销监护资格、被遣送未履行抚养等情形，或父母一方死亡、失踪且另一方符合上述情形。成年后继续符合本地在校续发要求的按地方规则办理。",
+      "conditions": "由监护人、受委托近亲属或按规定由村居委提出申请；提供事实无人抚养儿童基本生活补贴申请表、户籍、身份及父母情形证明等材料。以属地民政部门认定为准；保障情形改变时及时报告，不能冒领。不以某个地市标准覆盖全国。",
+      "entry_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_0d0c351b44804745b3c83b26d5460ec7.html",
+      "source_urls": [
+        "https://www.jinan.gov.cn/col/col118356/art/2026/art_0d0c351b44804745b3c83b26d5460ec7.html",
+        "https://www.jinan.gov.cn/col/col118356/art/2026/art_6641198ca1714df9a17c69daea83cd03.html",
+        "https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/jpolicy_file/filedata/2026/07/09/2652814feab04272b2b4579752cf1213.pdf",
+        "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html"
+      ],
+      "claim_path": [
+        "查看济南市政府发布的资格认定说明及儿童福利办理问答；按儿童户籍属地乡镇/街道民政工作部门办理",
+        "按官方指南准备身份、户籍和父母相关情况的证据、申请表；从属地乡镇/街道民政工作部门提交，；如需线上办理，咨询属地政务服务网是否开放",
+        "2026市政府问答列乡镇10个工作日查验、县级民政部门5个工作日确认；审核通过从次月起发放。具体办理时间以属地现行办事指南为准"
+      ],
+      "evidence_summary": [
+        "济南政府2026资格说明列明扩围条件、父母情形及证明材料。",
+        "济南政府2026对社会救助标准问答确认散居孤儿含事实无人抚养儿童生活保障2228元/月。",
+        "济南2026年7月发布救助事项清单第17页，明确2026年执行2228标准、办理渠道及适用范围。",
+        "济南政府2026儿童福利问答确认资格、街道10工作日查验及县级民政5工作日确认、次月发放。"
+      ],
+      "aliases": [
+        "济南事实无人抚养儿童基本生活",
+        "济南市事实无人抚养儿童基本生活"
+      ],
+      "risk": "低：真实身份和困难情形需要审核，实际补贴须核对是否与其他待遇衔接；仅向官方递交隐私资料，拒绝收费代办。",
+      "notes": "已有线上orphan-living-allowance附注含全国事实无人抚养儿童粗略范围，本行仅为济南精确本地标准及官方行政给付事项入口补充；如02认为应增强母条目，按地区细节合并而非再发布国家重复条目。",
+      "category": "aid",
+      "category_label": "助学资助",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verified_at": "2026-12-30",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_0d0c351b44804745b3c83b26d5460ec7.html",
+      "source_domain": "www.jinan.gov.cn",
+      "source_site": "www.jinan.gov.cn",
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对公开官方政策、办理说明；未进行实际申请或个人资格核验。",
+      "card_risk": "低：真实身份和困难情形需要审核，实际补贴须核对是否与其他待遇衔接；仅向官方递交隐私资料，拒绝收费代办。",
+      "card_risk_detail": "低：真实身份和困难情形需要审核，实际补贴须核对是否与其他待遇衔接；仅向官方递交隐私资料，拒绝收费代办。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "认准属地民政部门和政务官方入口，不交押金或额外代办费，不泄露验证码。",
+      "scam_safe_action": "使用真实身份与学籍材料，资金以正式审核发放为准。",
+      "node_path": [
+        "助学资助",
+        "特殊群体补贴与社会救助"
+      ],
+      "daily_areas": [],
+      "in_private_library": false,
+      "expires": "现行政策，未见固定终止日；按资格年度/就读状态动态复核。",
+      "expires_at": null,
+      "verify_status_code": "pending_verification",
+      "entry_note": "公开官方指引不等于直接领取。按属地民政部门要求核实。",
+      "source_checked_at": "2026-12-30",
+      "merge_review": {
+        "relation": "regional_detail_of",
+        "related_existing_id": "orphan-living-allowance",
+        "decision": "待02审核属地增强或独立记录，禁止重复宣发全国项目"
+      }
+    }
+  ],
+  "http_evidence": [
+    {
+      "url": "https://www.hunan.gov.cn/zqt/zcsd/202504/t20250409_33635088.html",
+      "effective_url": "https://www.hunan.gov.cn/zqt/zcsd/202504/t20250409_33635088.html",
+      "status": 200,
+      "bytes": 38060,
+      "sha256": "83c7e19cabbfcfe2e12b743f31eb12e75df2f0fb7b388a4c3533fa097e370543",
+      "title": "民政部关于印发《“福彩圆梦·孤儿助学工程”项目实施办法》的通知\r\n        -政企通-湖南省人民政府门户网站",
+      "keywords": [
+        "福彩圆梦",
+        "孤儿助学",
+        "1万元",
+        "18周岁",
+        "学籍",
+        "民政"
+      ]
+    },
+    {
+      "url": "https://mzt.fujian.gov.cn/gk/tzgg/202507/t20250704_6961888.htm",
+      "effective_url": "https://mzt.fujian.gov.cn/gk/tzgg/202507/t20250704_6961888.htm",
+      "status": 200,
+      "bytes": 39215,
+      "sha256": "baebee038be93f0a0de311c41e7e0551324b5330136d7eef8d14520cc826bcea",
+      "title": "福建省民政厅关于转发《“福彩圆梦·孤儿助学工程”项目 实施办法》的通知\n\t\t\t_\n\t\t\t通知公告\n\t\t\t_\n\t\t\t福建省民政厅",
+      "keywords": [
+        "福彩圆梦",
+        "孤儿助学",
+        "1万元",
+        "18周岁",
+        "学籍",
+        "民政"
+      ]
+    },
+    {
+      "url": "https://jnmz.jinan.gov.cn/col/col99431/art/2026/art_a02be12f290e403ba7326abbd20605a5.html",
+      "effective_url": "https://jnmz.jinan.gov.cn/col/col99431/art/2026/art_a02be12f290e403ba7326abbd20605a5.html",
+      "status": 200,
+      "bytes": 51384,
+      "sha256": "3f8ed1e275230ffa737d00accf0aee5ec0f5a894053a72c4d8e29682b207b0e7",
+      "title": "济南市民政局2026年第三季度政府工作报告工作进展",
+      "keywords": [
+        "孤儿助学",
+        "1万元",
+        "事实无人抚养儿童",
+        "民政"
+      ]
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html",
+      "effective_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html",
+      "status": 200,
+      "bytes": 112112,
+      "sha256": "0b814d3bf625c32104f899423bc47718437fbbc5995d01ea3095636299d57bcc",
+      "title": "问：济南市儿童福利和未成年人保护政策具体内容？",
+      "keywords": [
+        "福彩圆梦",
+        "孤儿助学",
+        "1万元",
+        "18周岁",
+        "事实无人抚养儿童",
+        "学籍",
+        "民政"
+      ]
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_536962554b5c470c8c719235aaa7ebb5.html",
+      "effective_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_536962554b5c470c8c719235aaa7ebb5.html",
+      "status": 200,
+      "bytes": 10076,
+      "sha256": "51d5fd32b15b9d0ab8e68ff0513a4c348e7d03861cf9bf789342b946d365734f",
+      "title": "问：未成年人父母一方死亡，另一方符合重病、重残的情况，能享受什么保障政策？",
+      "keywords": [
+        "1万元",
+        "事实无人抚养儿童",
+        "2228元",
+        "民政"
+      ]
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_0d0c351b44804745b3c83b26d5460ec7.html",
+      "effective_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_0d0c351b44804745b3c83b26d5460ec7.html",
+      "status": 200,
+      "bytes": 14137,
+      "sha256": "69ea918571a001a96256d67543b826d5d8858184668f7c8645c37c3a7e2385ff",
+      "title": "问：济南市扩大事实无人抚养儿童保障范围的具体内容？",
+      "keywords": [
+        "事实无人抚养儿童",
+        "申",
+        "报",
+        "民政"
+      ],
+      "transport": "curl"
+    },
+    {
+      "url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_6641198ca1714df9a17c69daea83cd03.html",
+      "effective_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_6641198ca1714df9a17c69daea83cd03.html",
+      "status": 200,
+      "bytes": 26524,
+      "sha256": "615300527ab64924e56ac91d0a73e1f78f5f521dae720bc035625a6b8bd640af",
+      "title": "问：咨询《关于提高困难群众救助保障标准的通知》具体内容？",
+      "keywords": [
+        "事实无人抚养儿童",
+        "民政"
+      ]
+    },
+    {
+      "url": "https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/jpolicy_file/filedata/2026/07/09/2652814feab04272b2b4579752cf1213.pdf",
+      "effective_url": "https://www.jinan.gov.cn/api-gateway/jpaas-jpolicy-web-server/front/info/jpolicy_file/filedata/2026/07/09/2652814feab04272b2b4579752cf1213.pdf",
+      "status": 200,
+      "bytes": 3985147,
+      "sha256": "4085a2f57fc77c49c37cdfe7c55641f2895ba96462c68344bad797fff0b77b88",
+      "title": "",
+      "keywords": []
+    }
+  ],
+  "dedupe": {
+    "live_count": 632,
+    "live_sha256": "eec3e7bbb7e20794aae2044168b676e5facc06141eee2ebb9655529b0f5ac246",
+    "collection_entries_count": 1497,
+    "collection_queue_count": 1488,
+    "collection_main_sha": "6b606b145e158d85cc6194022873be7882299f5f",
+    "collection_entries_blob": "246cdbd84053282d7f32881a9c3a2541c0b51fd0",
+    "collection_queue_blob": "d33242d2e92c6d8af452c231d5ba9c55bb51a462",
+    "collection_exact_match": [],
+    "public_specific_alias_id_url_overlap": 0,
+    "public_matches": [
+      {
+        "id": "aid-national-orphan-fucai-education-grant",
+        "match": []
+      },
+      {
+        "id": "aid-jinan-factually-unparented-education-grant",
+        "match": []
+      },
+      {
+        "id": "aid-jinan-factually-unparented-living-allowance",
+        "match": []
+      }
+    ],
+    "related_umbrella": [
+      "orphan-living-allowance includes general factually-unparented living grant note; Jinan living record only region-specific actionable supplement",
+      "campus-aid-system general campus financial assistance not specific child welfare programs"
+    ],
+    "limitations": "Public site masks true source /go targets; 02 must verify actual private canonical entry and parent relationship."
+  },
+  "limits": "8个官方证据页实查，未申请或处理儿童/家庭私人记录；第三条为现有母条目属地增强待02去重；官方说明非领取入口，无生产发布。"
+}

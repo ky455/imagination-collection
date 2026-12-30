@@ -1,5 +1,5 @@
 {
-  "count": 1497,
+  "count": 1500,
   "entries": [
     {
       "title": "Node.js",
@@ -28486,6 +28486,72 @@
         "全国"
       ],
       "content_hash": "c9e683cee732f1f2103741b7d03c177395329dcc1f41e5e63993b940ea146bfe",
+      "in_private_library": false
+    },
+    {
+      "title": "全国“福彩圆梦”孤儿助学：每学年1万元",
+      "intro": "成年后仍在符合要求学校连续全日制就读的孤儿可申请专门助学金，帮助承担就学生活支出。",
+      "entry_url": "https://www.hunan.gov.cn/zqt/zcsd/202504/t20250409_33635088.html",
+      "source": "public-child-welfare-official",
+      "adapter": "public-collection",
+      "upstream_section": "困境儿童教育与生活保障",
+      "category": "aid",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "提交项目申请表、身份证户口簿及录取通知书或最新学籍证明/学信网电子报告；被收养残疾孤儿另提交收养登记证和残疾证明。每学年开始第一个月内按要求复核；新学历阶段重新申请。保留学籍或休学期间暂停，复学按规定续发。不承诺父母在18岁后双亡或事实无人抚养身份自动符合国家项目（地方扩围另核）。",
+      "expires": null,
+      "suggested_node": "aid/在校学生资助",
+      "tags": [
+        "life",
+        "儿童福利",
+        "民政",
+        "官方"
+      ],
+      "content_hash": "291b6a5b5b7cdef1941b216ac3378090f2c2f1778fa0d24f548d6a1819883593",
+      "in_private_library": false
+    },
+    {
+      "title": "济南事实无人抚养儿童助学工程：每学年1万元",
+      "intro": "已获事实无人抚养儿童资格的济南学生成年后继续符合规定的全日制学业，可以申请独立于孤儿助学的地方教育补助。",
+      "entry_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_c7e1681639834871942be82483ac6178.html",
+      "source": "public-child-welfare-official",
+      "adapter": "public-collection",
+      "upstream_section": "困境儿童教育与生活保障",
+      "category": "aid",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "申请人持身份证、录取通知书原件或学籍证明到户籍地民政部门办理。应征入伍、因病休学期间暂停；取消学籍、退学、开除学籍取消发放资格；非济南居民不直接套用此标准。",
+      "expires": null,
+      "suggested_node": "aid/在校学生资助",
+      "tags": [
+        "life",
+        "儿童福利",
+        "民政",
+        "官方"
+      ],
+      "content_hash": "cdf451be08eb089d06879c96c03ab3fde064193fce6af6196f256623df037e82",
+      "in_private_library": false
+    },
+    {
+      "title": "济南事实无人抚养儿童基本生活保障：2026年每月2228元标准",
+      "intro": "父母确实无法履行监护抚养责任且符合认定条件的济南未成年人，可以申领有明确属地办理路径的基本生活保障。",
+      "entry_url": "https://www.jinan.gov.cn/col/col118356/art/2026/art_0d0c351b44804745b3c83b26d5460ec7.html",
+      "source": "public-child-welfare-official",
+      "adapter": "public-collection",
+      "upstream_section": "困境儿童教育与生活保障",
+      "category": "aid",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "由监护人、受委托近亲属或按规定由村居委提出申请；提供事实无人抚养儿童基本生活补贴申请表、户籍、身份及父母情形证明等材料。以属地民政部门认定为准；保障情形改变时及时报告，不能冒领。不以某个地市标准覆盖全国。",
+      "expires": null,
+      "suggested_node": "aid/特殊群体补贴与社会救助",
+      "tags": [
+        "life",
+        "儿童福利",
+        "民政",
+        "官方"
+      ],
+      "content_hash": "3f95bc47af202597c3185aaa4c726a5de11d8438c838cb08fc647cd002cb7f0d",
       "in_private_library": false
     }
   ]
