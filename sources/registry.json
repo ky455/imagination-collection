@@ -197,6 +197,21 @@
    "cursor": null,
    "content_hash": "be938a6d4150a309e300a5232ca73a5bf9c6f5548e64ce17d22c75c134410e86",
    "consecutive_failures": 0
+  },
+  {
+   "id": "municipal-utilities-policy-official",
+   "repo": null,
+   "url": "https://www.shanghai.gov.cn/",
+   "license": "仅公开事实、官方链接和自写摘要，不复制原文",
+   "scope": "上海广东深圳多人口家庭水电燃气阶梯价格政策",
+   "absorbed": "3条真实公开候选，02/03独立审核后仍待人工复核",
+   "checked_at": "2026-12-30",
+   "adapter": "public-collection",
+   "manual_only": true,
+   "last_run_at": "2026-12-30",
+   "cursor": null,
+   "content_hash": "48c0dd59646cf6abf5a4dee3bd1f3c1754feb475abdc81b660f686f200d4accc",
+   "consecutive_failures": 0
   }
  ]
 }

@@ -1,0 +1,489 @@
+{
+  "batch_id": "municipal-utilities-policy-official-20261230",
+  "status": "02-03-isolated-reviewed-pending-real-approval",
+  "checked_at": "2026-12-30T10:13:00Z",
+  "entries": [
+    {
+      "title": "上海一户多人口水电气阶梯基数增加",
+      "intro": "同住人口多、家里水电气用量偏高的家庭可按规定扩大阶梯计费基数，避免过早进入高价阶梯。",
+      "entry_url": "https://www.shanghai.gov.cn/xbhygq/20240719/d863d67c59844c0489377c3ae3abad3f.html",
+      "source": "municipal-utilities-policy-official",
+      "adapter": "public-collection",
+      "upstream_section": "多人口家庭水电气降本",
+      "category": "housing",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "按规定提供户口簿、人户分离居住登记回执、居住证等居住证明。每位居民只能在一个住址申请，不可多地址重复享受。受理材料、实际起算和续办根据相应企业规则。",
+      "expires": null,
+      "suggested_node": "housing/水电燃气优惠",
+      "tags": [
+        "life",
+        "住房",
+        "水电气",
+        "官方",
+        "上海市"
+      ],
+      "content_hash": "a108f7b2fb7d4804929b5ff7637053fe16565481a68b15c64954baa1e3f0f481",
+      "in_private_library": false
+    },
+    {
+      "title": "广东一户多人口阶梯电量每月各档增加100度",
+      "intro": "家中多人共同生活使月用电量较高时，可通过调整阶梯电量基数减少过早进入高价档。",
+      "entry_url": "https://www.conghua.gov.cn/gzchfg/gkmlpt/content/10/10313/post_10313154.html",
+      "source": "municipal-utilities-policy-official",
+      "adapter": "public-collection",
+      "upstream_section": "多人口家庭水电气降本",
+      "category": "housing",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "以户口簿、居住证等为依据，可补结婚证、出生证、原户口簿佐证直系亲属关系；登记地址与实际用电地址不同可任选一个办理。省内每人仅一地址享受。选择合表后一年内不得改另一方式；核准次月起执行，原则不超两年，期满续办。 广州从化3工作日等流程仅当地适用，非全省统一受理时限。",
+      "expires": null,
+      "suggested_node": "housing/水电燃气优惠",
+      "tags": [
+        "life",
+        "住房",
+        "水电气",
+        "官方",
+        "广东省"
+      ],
+      "content_hash": "f5970d649d5a1caadba25ee663194e7e330ea54b78e8540e1f4c89ca35227e90",
+      "in_private_library": false
+    },
+    {
+      "title": "深圳一户多人口每超4人、阶梯水量每月增加5立方米/人",
+      "intro": "家有5人以上共同居住且直接向供水企业缴纳水费，可按实申请提高各档阶梯水量基数。",
+      "entry_url": "https://gzw.sz.gov.cn/hdjl/mxq/content/post_12637937.html",
+      "source": "municipal-utilities-policy-official",
+      "adapter": "public-collection",
+      "upstream_section": "多人口家庭水电气降本",
+      "category": "housing",
+      "collected_at": "2026-12-30",
+      "verify_status": "collected-pending-processing",
+      "conditions": "开户人或获授权人办理，提供开户人身份证、所有实际居民身份证明；深户身份证或户口常住人口登记卡，非深户身份证及与用水地址一致的居住登记查询凭证。非开户人加授权委托与本人身份证，按规定填写申请及真实性承诺；每人仅一个用水地址享受。 集体户仅流程和责任参照，不可直接套家庭定额；深汕管理办法参照，2025市区价格通知明确排除深汕。",
+      "expires": null,
+      "suggested_node": "housing/水电燃气优惠",
+      "tags": [
+        "life",
+        "住房",
+        "水电气",
+        "官方",
+        "广东省"
+      ],
+      "content_hash": "452839032e48fa4cccce0510c80c02208a2cf502a4fa575de0734b5b856190c8",
+      "in_private_library": false
+    }
+  ],
+  "review_candidates": [
+    {
+      "id": "housing-shanghai-multiperson-utility-tier",
+      "title": "上海一户多人口水电气阶梯基数增加",
+      "vendor": "上海市发展和改革委员会、供水供电供气企业",
+      "product": "阶梯水电气一户多人口申请",
+      "province": "上海市",
+      "city": "上海市",
+      "scope": "上海市",
+      "intro": "同住人口多、家里水电气用量偏高的家庭可按规定扩大阶梯计费基数，避免过早进入高价阶梯。",
+      "quota": "同一住址满5人的家庭可申请每户每年阶梯水量增加100立方米、每月阶梯电量增加100千瓦时、每年阶梯气量增加150立方米；满7人还可选择执行居民阶梯平均价格。不是免费水电气。",
+      "applicability": "上海市同一住址共同居住5人及以上家庭，含持符合要求的合法长期居住证明的境外人士。",
+      "conditions": "按规定提供户口簿、人户分离居住登记回执、居住证等居住证明。每位居民只能在一个住址申请，不可多地址重复享受。受理材料、实际起算和续办根据相应企业规则。",
+      "entry_url": "",
+      "source_urls": [
+        "https://www.shanghai.gov.cn/nw49248/20200920/15f042adfcdc48e29124235a8e6f7dc2_65665.html",
+        "https://www.shanghai.gov.cn/xbhygq/20240719/d863d67c59844c0489377c3ae3abad3f.html",
+        "https://www.shanghai.gov.cn/nw18454/20250228/88fca497dbb6443090efc450098ead46.html"
+      ],
+      "claim_path": [
+        "打开上海市政府公布的办理攻略，搜索一网通办或随申办中的“阶梯水电气一户多人口申请”",
+        "按页面选择对应水、电、气户号，依据系统提示提供同住人员身份及居住材料",
+        "提交申请并查看核定结果；也可到供水、供电、供气企业营业窗口办理，到期及时续办"
+      ],
+      "evidence_summary": [
+        "2020年9月1日起执行的沪发改价管〔2020〕19号确定5人/7人两种规则、三类基数及申请地限制。",
+        "2024-07-19上海市政府介绍一网通办、随申办的实际业务入口。",
+        "2025-02-27上海水务部门公开确认服务仍在持续优化且新增线上申请和续办。"
+      ],
+      "expires": "政策自2020-09-01起，未载固定截止日；单次核定期限以企业通知为准。",
+      "expires_at": null,
+      "risk": "低：增加的是低档阶梯基数，不是免费用量。涉及同住身份材料，只通过官方办理；选平均价之前核对实际账单。",
+      "aliases": [
+        "上海一户多人口水电气",
+        "上海一户多人口",
+        "上海阶梯水电气",
+        "上海水电气阶梯"
+      ],
+      "notes": "官网公开政策与线上办理说明可达；未登陆、提交身份资料、核定或变更用户账单。",
+      "category": "housing",
+      "node_l2": "水电燃气优惠",
+      "category_label": "住房",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://www.shanghai.gov.cn/nw49248/20200920/15f042adfcdc48e29124235a8e6f7dc2_65665.html",
+      "source_domain": "www.shanghai.gov.cn",
+      "geography": {
+        "country": "CN",
+        "province": "上海市",
+        "city": "上海市",
+        "scope": "上海市"
+      },
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对官方政策出处和适用条件；未实际办理，不作为资格证明。阶梯计费基数非免费额度。",
+      "card_risk": "低：增加的是低档阶梯基数，不是免费用量。涉及同住身份材料，只通过官方办理；选平均价之前核对实际账单。",
+      "card_risk_detail": "低：增加的是低档阶梯基数，不是免费用量。涉及同住身份材料，只通过官方办理；选平均价之前核对实际账单。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "按真实居住人数在官方平台申请，不相信收费代办或虚报人口减免。",
+      "scam_safe_action": "自身身份材料仅在官方渠道提交，核实核定时间和续办要求。",
+      "node_path": [
+        "住房",
+        "水电燃气优惠"
+      ],
+      "daily_areas": [
+        "住"
+      ],
+      "in_private_library": false,
+      "source_site": "www.shanghai.gov.cn",
+      "verify_status_code": "pending_verification",
+      "source_checked_at": "2026-12-30",
+      "entry_note": "官方政策及办理说明为来源，不是网上领取入口；按供水电气企业官方渠道办理。",
+      "pipeline_replay": {
+        "candidate_id": "4bfb12ad6be0943d8c8dfc1849b8b5b3618172e324ae37394a808ae483e0bbe6",
+        "origin": "legacy",
+        "result": "pending",
+        "scope": "isolated actual collector/schema/hash; not production import"
+      }
+    },
+    {
+      "id": "housing-guangdong-multiperson-electricity-tier",
+      "title": "广东一户多人口阶梯电量每月各档增加100度",
+      "vendor": "广东省发展改革委、广东电网、深圳供电局",
+      "product": "居民阶梯电价一户多人口优惠",
+      "province": "广东省",
+      "city": null,
+      "scope": "广东省（具体渠道按供电企业属地）",
+      "intro": "家中多人共同生活使月用电量较高时，可通过调整阶梯电量基数减少过早进入高价档。",
+      "quota": "满5人可申请每户每月各档阶梯电量基数分别增加100千瓦时；增加后夏季各档0—360、361—700、701以上，非夏季0—300、301—500、501以上。满7人也可选择合表居民电价；非免费电量。",
+      "applicability": "广东省执行居民阶梯电价的同住家庭，累计5人及以上。",
+      "conditions": "以户口簿、居住证等为依据，可补结婚证、出生证、原户口簿佐证直系亲属关系；登记地址与实际用电地址不同可任选一个办理。省内每人仅一地址享受。选择合表后一年内不得改另一方式；核准次月起执行，原则不超两年，期满续办。 广州从化3工作日等流程仅当地适用，非全省统一受理时限。",
+      "entry_url": "",
+      "source_urls": [
+        "https://fgw.gz.gov.cn/tzgg/content/post_9058563.html",
+        "https://www.conghua.gov.cn/gzchfg/gkmlpt/content/10/10313/post_10313154.html"
+      ],
+      "claim_path": [
+        "打开广东省发改委规则及广州从化区2025居民水电气问答",
+        "广东电网地区在南网在线APP或微信小程序选择“一户多人口”，绑定户号并按要求添加居住人信息；深圳等地区以当地供电企业入口为准",
+        "提交资格材料并查看审核结果；按实际账单选择阶梯或符合条件的合表价；到期前续办"
+      ],
+      "evidence_summary": [
+        "粤发改价格函〔2023〕553号明确基数增加、亲属佐证及登记/实际地址任选，其他事项继续按2021年规则。",
+        "2025广州从化发改问答再次说明5人、7人、次月起执行、期限规则和南网在线办理路径。"
+      ],
+      "expires": "政策未载固定终止日；单次核定原则不超过两年，按到期提示续办",
+      "expires_at": null,
+      "risk": "低：非免费电量；合表选择一年内不能改另一方式，先比较家庭实际用电；仅通过官方供电公司处理身份信息。",
+      "aliases": [
+        "广东一户多人口",
+        "广东阶梯电量",
+        "广东阶梯电价"
+      ],
+      "notes": "2025版问答办理路径为广州实例，未概括为所有地市完全相同；未实际办理，优惠依真实审核。",
+      "category": "housing",
+      "node_l2": "水电燃气优惠",
+      "category_label": "住房",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://fgw.gz.gov.cn/tzgg/content/post_9058563.html",
+      "source_domain": "www.conghua.gov.cn",
+      "geography": {
+        "country": "CN",
+        "province": "广东省",
+        "city": null,
+        "scope": "广东省（具体渠道按供电企业属地）"
+      },
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对官方政策出处和适用条件；未实际办理，不作为资格证明。阶梯计费基数非免费额度。",
+      "card_risk": "低：非免费电量；合表选择一年内不能改另一方式，先比较家庭实际用电；仅通过官方供电公司处理身份信息。",
+      "card_risk_detail": "低：非免费电量；合表选择一年内不能改另一方式，先比较家庭实际用电；仅通过官方供电公司处理身份信息。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "按真实居住人数在官方平台申请，不相信收费代办或虚报人口减免。",
+      "scam_safe_action": "自身身份材料仅在官方渠道提交，核实核定时间和续办要求。",
+      "node_path": [
+        "住房",
+        "水电燃气优惠"
+      ],
+      "daily_areas": [
+        "住"
+      ],
+      "in_private_library": false,
+      "source_site": "www.conghua.gov.cn",
+      "verify_status_code": "pending_verification",
+      "source_checked_at": "2026-12-30",
+      "entry_note": "官方政策及办理说明为来源，不是网上领取入口；按供水电气企业官方渠道办理。",
+      "pipeline_replay": {
+        "candidate_id": "b5af9e9340b209cf7783f8991ea88f59ff361de92838928c33842dbaa34ae48e",
+        "origin": "legacy",
+        "result": "pending",
+        "scope": "isolated actual collector/schema/hash; not production import"
+      }
+    },
+    {
+      "id": "housing-shenzhen-multiperson-water-quota",
+      "title": "深圳一户多人口每超4人、阶梯水量每月增加5立方米/人",
+      "vendor": "深圳市水务局、辖区供水企业",
+      "product": "居民家庭户生活用水定额调整",
+      "province": "广东省",
+      "city": "深圳市",
+      "scope": "深圳市（深汕特别合作区参照定额管理办法）",
+      "intro": "家有5人以上共同居住且直接向供水企业缴纳水费，可按实申请提高各档阶梯水量基数。",
+      "quota": "以4人家庭为基础，超过4人部分每增加1人，各档水量每月增加5立方米；深圳市区6人家庭月增加10立方米，首档22→32；深汕不套用该市区价格通知。非免费水量，不满或超过一月抄表按天比例。",
+      "applicability": "深圳市行政区域内与供水企业直接签订供用水合同、实际居住超过4人的居民家庭户；集体户及深汕特别合作区参照管理办法。",
+      "conditions": "开户人或获授权人办理，提供开户人身份证、所有实际居民身份证明；深户身份证或户口常住人口登记卡，非深户身份证及与用水地址一致的居住登记查询凭证。非开户人加授权委托与本人身份证，按规定填写申请及真实性承诺；每人仅一个用水地址享受。 集体户仅流程和责任参照，不可直接套家庭定额；深汕管理办法参照，2025市区价格通知明确排除深汕。",
+      "entry_url": "",
+      "source_urls": [
+        "https://swj.sz.gov.cn/gkmlpt/content/10/10474/post_10474694.html",
+        "https://gzw.sz.gov.cn/hdjl/mxq/content/post_12637937.html",
+        "https://fgw.sz.gov.cn/gkmlpt/content/12/12179/post_12179724.html"
+      ],
+      "claim_path": [
+        "打开深圳国资委2026年水务集团答复及深圳市水务局2023定额管理办法",
+        "通过深圳环境水务集团官方微信公众号、“深水情”小程序、供水企业指定网站或营业厅按要求申报",
+        "供水企业受理后10工作日内核定，核定后首次抄表日起生效；单次最长24个月，届满前60日内申请续期"
+      ],
+      "evidence_summary": [
+        "深圳水务局管理办法第2、4、6—11、17条明载条件、额度、证件、10工作日、24个月及有效期。",
+        "2026年深圳国资委公开水务集团答复，说明官方微信小程序办理、6口家庭首档从22到32方例。",
+        "深发改〔2025〕354号水价通知2025年7月1日起实施，明确继续执行一户多人口增额政策。"
+      ],
+      "expires": "政策自2023-03-01起有效5年，个户核定最长24个月，届满前60日内续期。2028-02-29为提前政策复核时间，不代表政策公布截止日。",
+      "expires_at": null,
+      "risk": "低：增额而非免费水；申报不实可撤销并追缴水费，人口变化及时申报，身份材料仅提供给官方供水企业。",
+      "aliases": [
+        "深圳一户多人口用水",
+        "深圳用水定额",
+        "深圳阶梯水量",
+        "深圳一户多人口"
+      ],
+      "notes": "2025水价调整不影响2023办法增额；未宣称申领成功或无条件适用。2028年3月起若无续期文件应下架复核。",
+      "category": "housing",
+      "node_l2": "水电燃气优惠",
+      "category_label": "住房",
+      "source_level": "官方",
+      "source_level_code": "official",
+      "verify_status": "待核实",
+      "claim_link_type": "relay",
+      "claim_url": "",
+      "source_url": "https://swj.sz.gov.cn/gkmlpt/content/10/10474/post_10474694.html",
+      "source_domain": "gzw.sz.gov.cn",
+      "geography": {
+        "country": "CN",
+        "province": "广东省",
+        "city": "深圳市",
+        "scope": "深圳市（深汕特别合作区参照定额管理办法）"
+      },
+      "review_status": "pending_manual_review",
+      "verified_claim": false,
+      "promo_disclosure": "",
+      "has_entry": false,
+      "authenticity_level": "pending",
+      "authenticity_label": "待核实",
+      "authenticity_note": "已核对官方政策出处和适用条件；未实际办理，不作为资格证明。阶梯计费基数非免费额度。",
+      "card_risk": "低：增额而非免费水；申报不实可撤销并追缴水费，人口变化及时申报，身份材料仅提供给官方供水企业。",
+      "card_risk_detail": "低：增额而非免费水；申报不实可撤销并追缴水费，人口变化及时申报，身份材料仅提供给官方供水企业。",
+      "card_risk_level": "low",
+      "scam_level": "low",
+      "scam_kind": "impersonation",
+      "scam_tip": "按真实居住人数在官方平台申请，不相信收费代办或虚报人口减免。",
+      "scam_safe_action": "自身身份材料仅在官方渠道提交，核实核定时间和续办要求。",
+      "node_path": [
+        "住房",
+        "水电燃气优惠"
+      ],
+      "daily_areas": [
+        "住"
+      ],
+      "in_private_library": false,
+      "source_site": "gzw.sz.gov.cn",
+      "policy_review_due": "2028-02-29",
+      "verify_status_code": "pending_verification",
+      "source_checked_at": "2026-12-30",
+      "entry_note": "官方政策及办理说明为来源，不是网上领取入口；按供水电气企业官方渠道办理。",
+      "pipeline_replay": {
+        "candidate_id": "642a2eef7119f867dda74bb17973d12ada8170a3b12e7fb00c1bdf6826936a57",
+        "origin": "legacy",
+        "result": "pending",
+        "scope": "isolated actual collector/schema/hash; not production import"
+      }
+    }
+  ],
+  "http_evidence": [
+    {
+      "url": "https://www.shanghai.gov.cn/nw49248/20200920/15f042adfcdc48e29124235a8e6f7dc2_65665.html",
+      "effective_url": "https://www.shanghai.gov.cn/nw49248/20200920/15f042adfcdc48e29124235a8e6f7dc2_65665.html",
+      "status": 200,
+      "bytes": 11609,
+      "sha256": "685387d17d90a1a3c171d4fc5eb65c020ae59f41664360936be1d0df62f7befd",
+      "title": "上海市发展和改革委员会关于完善居民水、电、气阶梯价格“一户多人口”政策有关事项的通知",
+      "keywords": [
+        "一户多人口",
+        "100千瓦时",
+        "100立方米",
+        "150立方米",
+        "随申办"
+      ]
+    },
+    {
+      "url": "https://www.shanghai.gov.cn/xbhygq/20240719/d863d67c59844c0489377c3ae3abad3f.html",
+      "effective_url": "https://www.shanghai.gov.cn/xbhygq/20240719/d863d67c59844c0489377c3ae3abad3f.html",
+      "status": 200,
+      "bytes": 23505,
+      "sha256": "53e3e7db2da013c4c16a5f795cd15e363285ad2162e39a4dca058092e89e94a2",
+      "title": "足不出户在线办理燃气居民业务，操作攻略看这里（附热点问答）",
+      "keywords": [
+        "一户多人口",
+        "随申办",
+        "180"
+      ]
+    },
+    {
+      "url": "https://www.shanghai.gov.cn/nw18454/20250228/88fca497dbb6443090efc450098ead46.html",
+      "effective_url": "https://www.shanghai.gov.cn/nw18454/20250228/88fca497dbb6443090efc450098ead46.html",
+      "status": 200,
+      "bytes": 17636,
+      "sha256": "5308f390e2dd852415f2a0fd519417d06d56dd599446ed8485d6b4a09220fa61",
+      "title": "市水务局在2024年度市“一网通办”立功竞赛中斩获佳绩",
+      "keywords": [
+        "一户多人口",
+        "随申办"
+      ]
+    },
+    {
+      "url": "https://fgw.gz.gov.cn/tzgg/content/post_9058563.html",
+      "effective_url": "https://fgw.gz.gov.cn/tzgg/content/post_9058563.html",
+      "status": 200,
+      "bytes": 18974,
+      "sha256": "42b67459fe7164992735a07b7abb91f4d2f54d21acee9be93772be1f82f7a6dd",
+      "title": "广州市发展和改革委员会翻印《广东省发展改革委关于进一步完善居民阶梯电价“一户多人口”政策有关事项的通知》 | 广州市发展和改革委员会网站",
+      "keywords": [
+        "一户多人口",
+        "100千瓦时"
+      ]
+    },
+    {
+      "url": "https://www.conghua.gov.cn/gzchfg/gkmlpt/content/10/10313/post_10313154.html",
+      "effective_url": "https://www.conghua.gov.cn/gzchfg/gkmlpt/content/10/10313/post_10313154.html",
+      "status": 200,
+      "bytes": 127227,
+      "sha256": "ba2de45a6a32ed6abf3b291e7cff3e6f6dd324b3ce79563624bb5150aa9d661a",
+      "title": "从化区居民水电气价格政策(2025版)一问一答",
+      "keywords": [
+        "一户多人口",
+        "100千瓦时",
+        "南网在线",
+        "180"
+      ]
+    },
+    {
+      "url": "https://swj.sz.gov.cn/gkmlpt/content/10/10474/post_10474694.html",
+      "effective_url": "https://swj.sz.gov.cn/gkmlpt/content/10/10474/post_10474694.html",
+      "status": 200,
+      "bytes": 52744,
+      "sha256": "baa262e28d0e457b04ba70327869a2f722913587fd65b89946ba79ba002c871e",
+      "title": "深圳市水务局关于印发深圳市居民家庭户生活用水定额调整管理办法的通知",
+      "keywords": [
+        "5立方米",
+        "24个月",
+        "有效期5年"
+      ]
+    },
+    {
+      "url": "https://gzw.sz.gov.cn/hdjl/mxq/content/post_12637937.html",
+      "effective_url": "https://gzw.sz.gov.cn/hdjl/mxq/content/post_12637937.html",
+      "status": 200,
+      "bytes": 84274,
+      "sha256": "076ba3b2b472175cdd3f83328643a77c52a2e8cf7a1f648446484ae9bf28ed0b",
+      "title": "深圳市环境水务集团党委书记、董事长龚利民参加《民心桥》节目对市民诉求的落实情况-民心桥-深圳市人民政府国有资产监督管理委员会网站",
+      "keywords": [
+        "一户多人口",
+        "5立方米",
+        "深水情"
+      ]
+    },
+    {
+      "url": "https://fgw.sz.gov.cn/gkmlpt/content/12/12179/post_12179724.html",
+      "effective_url": "https://fgw.sz.gov.cn/gkmlpt/content/12/12179/post_12179724.html",
+      "status": 200,
+      "bytes": 41089,
+      "sha256": "4b822cca53c2c85d09be1496611d48e3dd9e60a7c3cecd85859a023e92e07ccb",
+      "title": "深圳市发展和改革委员会关于我市自来水价格调整与政策优化的通知",
+      "keywords": [
+        "一户多人口",
+        "5立方米"
+      ]
+    }
+  ],
+  "dedupe": {
+    "live_count": 632,
+    "live_sha256": "ca959bc7ec6beff30099a468902a6d08b5b6ffb5eaad262a5321d81632a3c54f",
+    "collection_main_entries_count": 1492,
+    "collection_main_entries_blob": "d24c74b7f65cf2d5355865aa18a712d601b598b2",
+    "collection_main_queue_count": 1483,
+    "collection_main_queue_blob": "7f784e4b2fa27e07fe24416ff236748abfa2d231",
+    "collection_main_match": [],
+    "public_alias_id_entry_overlap": 0,
+    "public_results": [
+      {
+        "id": "housing-shanghai-multiperson-utility-tier",
+        "exact_alias_match": []
+      },
+      {
+        "id": "housing-guangdong-multiperson-electricity-tier",
+        "exact_alias_match": []
+      },
+      {
+        "id": "housing-shenzhen-multiperson-water-quota",
+        "exact_alias_match": []
+      }
+    ],
+    "related_different_geography_or_scope": [
+      [
+        "housing-jian-utilities-no-application-discount",
+        "吉安困难群体水电气价格优惠免申即享"
+      ],
+      [
+        "housing-jiangsu-multi-person-electricity",
+        "江苏一户多人口用电基数增加（水气同步有基数优惠）"
+      ]
+    ],
+    "limitations": "Public production relay links hide canonical original URLs; 02 must dedupe private canonical targets."
+  },
+  "review_02_03": {
+    "private_truth_records": 652,
+    "related_housing_records": 25,
+    "registered_node": "housing/水电燃气优惠",
+    "exact_duplicates": 0,
+    "official_sources": 8,
+    "first_import": 3,
+    "repeat_import": 0,
+    "published": 0
+  },
+  "limits": "阶梯计费基数并非免费水电气。深圳政策期限和个户复核分开，所有候选待人工审核，无虚假领取入口。"
+}

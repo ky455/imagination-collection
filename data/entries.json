@@ -1,5 +1,5 @@
 {
- "count": 1492,
+ "count": 1495,
  "entries": [
   {
    "title": "Node.js",
@@ -28371,6 +28371,75 @@
     "武汉市"
    ],
    "content_hash": "f4f5529f61eb39ec024172cedf28c5dc7c106a97cfb657ea6c31e5c92d8e6d02",
+   "in_private_library": false
+  },
+  {
+   "title": "上海一户多人口水电气阶梯基数增加",
+   "intro": "同住人口多、家里水电气用量偏高的家庭可按规定扩大阶梯计费基数，避免过早进入高价阶梯。",
+   "entry_url": "https://www.shanghai.gov.cn/xbhygq/20240719/d863d67c59844c0489377c3ae3abad3f.html",
+   "source": "municipal-utilities-policy-official",
+   "adapter": "public-collection",
+   "upstream_section": "多人口家庭水电气降本",
+   "category": "housing",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "按规定提供户口簿、人户分离居住登记回执、居住证等居住证明。每位居民只能在一个住址申请，不可多地址重复享受。受理材料、实际起算和续办根据相应企业规则。",
+   "expires": null,
+   "suggested_node": "housing/水电燃气优惠",
+   "tags": [
+    "life",
+    "住房",
+    "水电气",
+    "官方",
+    "上海市"
+   ],
+   "content_hash": "a108f7b2fb7d4804929b5ff7637053fe16565481a68b15c64954baa1e3f0f481",
+   "in_private_library": false
+  },
+  {
+   "title": "广东一户多人口阶梯电量每月各档增加100度",
+   "intro": "家中多人共同生活使月用电量较高时，可通过调整阶梯电量基数减少过早进入高价档。",
+   "entry_url": "https://www.conghua.gov.cn/gzchfg/gkmlpt/content/10/10313/post_10313154.html",
+   "source": "municipal-utilities-policy-official",
+   "adapter": "public-collection",
+   "upstream_section": "多人口家庭水电气降本",
+   "category": "housing",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "以户口簿、居住证等为依据，可补结婚证、出生证、原户口簿佐证直系亲属关系；登记地址与实际用电地址不同可任选一个办理。省内每人仅一地址享受。选择合表后一年内不得改另一方式；核准次月起执行，原则不超两年，期满续办。 广州从化3工作日等流程仅当地适用，非全省统一受理时限。",
+   "expires": null,
+   "suggested_node": "housing/水电燃气优惠",
+   "tags": [
+    "life",
+    "住房",
+    "水电气",
+    "官方",
+    "广东省"
+   ],
+   "content_hash": "f5970d649d5a1caadba25ee663194e7e330ea54b78e8540e1f4c89ca35227e90",
+   "in_private_library": false
+  },
+  {
+   "title": "深圳一户多人口每超4人、阶梯水量每月增加5立方米/人",
+   "intro": "家有5人以上共同居住且直接向供水企业缴纳水费，可按实申请提高各档阶梯水量基数。",
+   "entry_url": "https://gzw.sz.gov.cn/hdjl/mxq/content/post_12637937.html",
+   "source": "municipal-utilities-policy-official",
+   "adapter": "public-collection",
+   "upstream_section": "多人口家庭水电气降本",
+   "category": "housing",
+   "collected_at": "2026-12-30",
+   "verify_status": "collected-pending-processing",
+   "conditions": "开户人或获授权人办理，提供开户人身份证、所有实际居民身份证明；深户身份证或户口常住人口登记卡，非深户身份证及与用水地址一致的居住登记查询凭证。非开户人加授权委托与本人身份证，按规定填写申请及真实性承诺；每人仅一个用水地址享受。 集体户仅流程和责任参照，不可直接套家庭定额；深汕管理办法参照，2025市区价格通知明确排除深汕。",
+   "expires": null,
+   "suggested_node": "housing/水电燃气优惠",
+   "tags": [
+    "life",
+    "住房",
+    "水电气",
+    "官方",
+    "广东省"
+   ],
+   "content_hash": "452839032e48fa4cccce0510c80c02208a2cf502a4fa575de0734b5b856190c8",
    "in_private_library": false
   }
  ]
